@@ -1,0 +1,31 @@
+Jitter Estimation Report
+========================
+
+Date           : Sun Oct 12 02:58:48 2025
+Libero version : 2024.2.0.13
+Design         : Shifter
+Family         : PolarFireSoC
+Die            : MPFS025T
+Speed grade    : -1
+Data state     : Production
+All jitter values are peak-to-peak
+
+
+System Jitter Calculation
+-------------------------
+
+Worst aggressor based on load:    CLK
+System jitter (worst aggressor):  0.000 ns
+
+
+Jitter Calculation per Clock Domain
+-----------------------------------
+
+Clock: CLK
+
+ (1) System jitter (worst aggressor):              0.000 ns
+ (2) Input jitter:                                 0.000 ns
+
+     Resulting clock jitter (max of (1) and (2)):  0.000 ns
+
+

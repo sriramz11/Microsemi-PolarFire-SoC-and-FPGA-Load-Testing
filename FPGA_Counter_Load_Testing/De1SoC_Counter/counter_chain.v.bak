@@ -1,0 +1,65 @@
+// File: counter_chain.v
+// This is your TOP-LEVEL module for the load test.
+// It generates NUM_COUNTERS copies of your 'counter' module.
+
+module counter_chain (
+    input CLK_IN,       // Main clock input from the FPGA board
+    input RESET_N,      // Active-low reset button from the board
+    output LAST_TC,     // The TC from the very last counter
+    output [15:0] LED_OUT // Connect to LEDs for verification
+);
+
+    // --- THIS IS THE NUMBER YOU WILL CHANGE ---
+    // Start with 100, then try your estimate.
+    parameter NUM_COUNTERS = 100; 
+
+    // --- Internal Wires ---
+    // An array of wires to connect all the TCs
+    wire [NUM_COUNTERS-1:0] tc_wire;
+    // An array of wires for the count enables
+    wire [NUM_COUNTERS-1:0] en_wire;
+    // An array of wires for all the Q outputs
+    wire [15:0] q_out [NUM_COUNTERS-1:0];
+
+    // --- Chaining Logic ---
+    // The first counter is always enabled to count.
+    assign en_wire[0] = 1'b1;
+
+    // Use a generate-for-loop to chain the rest
+    // en_wire[1] is driven by tc_wire[0]
+    // en_wire[2] is driven by tc_wire[1]
+    // ...and so on.
+    genvar i;
+    generate
+        for (i = 0; i < NUM_COUNTERS - 1; i = i + 1) begin : chain_logic
+            assign en_wire[i+1] = tc_wire[i];
+        end
+    endgenerate
+
+    // Connect the TC of the VERY last counter to an output pin.
+    // This forces the tool to compile everything[cite: 164].
+    assign LAST_TC = tc_wire[NUM_COUNTERS-1];
+
+    // --- Generate Counters ---
+    // This loop creates NUM_COUNTERS copies of your counter.v module.
+    generate
+        for (i = 0; i < NUM_COUNTERS; i = i + 1) begin : counter_gen_block
+            
+            counter U_Counter_Inst (
+                .CP(CLK_IN),
+                .SR(~RESET_N),      // Board reset is active-low, maps to SR
+                .P(16'h0000),       // Not used, tie to 0
+                .PE(1'b1),          // Disabled
+                .CEP(en_wire[i]),   // Connect to our generated enable wire
+                .CET(en_wire[i]),   // Tie both enables together
+                .Q(q_out[i]),       // Connect to Q wire array
+                .TC(tc_wire[i])     // Connect to TC wire array
+            );
+        end
+    endgenerate
+
+    // --- Verification Output ---
+    // Send the output of the *first* counter to the LEDs.
+    assign LED_OUT = q_out[0];
+
+endmodule

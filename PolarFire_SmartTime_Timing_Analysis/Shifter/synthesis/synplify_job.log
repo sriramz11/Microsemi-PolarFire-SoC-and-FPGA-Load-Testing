@@ -1,0 +1,85 @@
+{
+"Synplify Pro (R) Job Log" : {
+	"Date" : "02:36:44    12-Oct-2025",
+	"Working Directory" : "C:/Microschip_Prj/2025/prj1/Shifter/synthesis",
+	"Install" : "C:/Microchip/Libero_SoC_v2024.2/SynplifyPro"
+},
+"synthesis" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "02:36:28",
+   "Runtime" : "16s",
+   "Executable Run Time" : "14s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "02:36:28",
+      "Runtime" : "16s",
+      "Executable Run Time" : "14s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "02:36:28",
+         "Runtime" : "08s",
+         "Executable Run Time" : "06s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "02:36:28",
+            "Runtime" : "03s",
+            "Executable Run Time" : "02s",
+            "compiler" : {
+               "executable" : "bin64/c_hdl.exe",
+               "Run Directory" : "C:/Microschip_Prj/2025/prj1/Shifter/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Has Errors" : "no",
+               "Run Start Time" : "02:36:28",
+               "Run Time" : "03s",
+               "Exe Run Time" : "02s",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin64/syn_nfilter.exe",
+               "Run Directory" : "C:/Microschip_Prj/2025/prj1/Shifter/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Has Errors" : "no",
+               "Run Start Time" : "02:36:31",
+               "Run Time" : "00s",
+               "Exe Run Time" : "00s",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            }
+         },
+         "premap" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "C:/Microschip_Prj/2025/prj1/Shifter/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "1",
+            "Has Errors" : "no",
+            "Run Start Time" : "02:36:31",
+            "Run Time" : "05s",
+            "Exe Run Time" : "04s",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "02:36:36",
+         "Runtime" : "08s",
+         "Executable Run Time" : "08s",
+         "fpga_mapper" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "C:/Microschip_Prj/2025/prj1/Shifter/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "1",
+            "Has Errors" : "no",
+            "Run Start Time" : "02:36:36",
+            "Run Time" : "08s",
+            "Exe Run Time" : "08s",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      }
+   }
+}
+}

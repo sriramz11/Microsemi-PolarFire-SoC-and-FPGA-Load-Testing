@@ -1,0 +1,7 @@
+C:\Microchip\Libero_SoC_v2023.2\SynplifyPro\bin64\syn_nfilter.exe  -link  -top  Top  -multisrs  C:\PF_SoC_Discovery_kit_lab_2023.2\PF_SoC\synthesis\synwork\Top_comp.srs  -osyn  C:\PF_SoC_Discovery_kit_lab_2023.2\PF_SoC\synthesis\synwork\Top_mult.srs  -log  C:\PF_SoC_Discovery_kit_lab_2023.2\PF_SoC\synthesis\synlog\Top_multi_srs_gen.srr 
+relcom:..\..\..\..\Microchip\Libero_SoC_v2023.2\SynplifyPro\bin64\syn_nfilter.exe -link -top Top -multisrs ..\synwork\Top_comp.srs -osyn ..\synwork\Top_mult.srs -log ..\synlog\Top_multi_srs_gen.srr
+rc:0 success:1 runtime:1
+file:..\synwork\Top_comp.srs|io:i|time:1703357195|size:164684|exec:0|csum:431BC6DEA1E37746DB84A6FB76A99DCE
+file:..\synwork\Top_mult.srs|io:o|time:1703357196|size:6389|exec:0|csum:
+file:..\synlog\Top_multi_srs_gen.srr|io:o|time:1703357196|size:1066|exec:0|csum:
+file:..\..\..\..\Microchip\Libero_SoC_v2023.2\SynplifyPro\bin64\syn_nfilter.exe|io:i|time:1691490330|size:10452480|exec:1|csum:C2B49D9CC1CC5913A59BA97F5F9B52BC

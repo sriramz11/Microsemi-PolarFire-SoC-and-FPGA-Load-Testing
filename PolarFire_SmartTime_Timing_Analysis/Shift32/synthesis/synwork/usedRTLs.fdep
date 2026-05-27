@@ -1,0 +1,5 @@
+#List of actual used RTLs.
+
+File                                                                         Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"C:\Microschip_Prj\2025\prj1\Shift32\hdl\shift_reg32.v"                   verilog                      IN PROJECT

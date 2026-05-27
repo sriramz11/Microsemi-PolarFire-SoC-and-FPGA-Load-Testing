@@ -1,0 +1,148 @@
+Compile Report
+Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)
+Date: Sun Oct 26 16:35:20 2025
+
+Device Selection
++------------------------+--------------+
+| Family                 | PolarFireSoC |
+| Device                 | MPFS095T     |
+| Package                | FCSG325      |
+| Speed Grade            | -1           |
+| Core Voltage           | 1.0V         |
+| Part Range             | EXT          |
+| Default I/O technology | LVCMOS 1.8V  |
++------------------------+--------------+
+
+Source Files
++---------+-----------------------------------------------------------------------+
+| Topcell | counter_chain                                                         |
+| Format  | Verilog                                                               |
+| Source  | C:\Microchip_Prj\Module3\counter_polarfire\synthesis\counter_chain.vm |
++---------+-----------------------------------------------------------------------+
+
+Options
++----------------------------------------------------+----+
+| Limit the number of high fanout nets to display to | 10 |
++----------------------------------------------------+----+
+
+Resource Usage
++---------------------------+-------+-------+------------+
+| Type                      | Used  | Total | Percentage |
++---------------------------+-------+-------+------------+
+| 4LUT                      | 57103 | 93516 | 61.06      |
+| DFF                       | 36801 | 93516 | 39.35      |
+| I/O Register              | 0     | 240   | 0.00       |
+| User I/O                  | 19    | 80    | 23.75      |
+| -- Single-ended I/O       | 19    | 80    | 23.75      |
+| -- Differential I/O Pairs | 0     | 40    | 0.00       |
+| uSRAM                     | 0     | 876   | 0.00       |
+| LSRAM                     | 0     | 308   | 0.00       |
+| Math                      | 0     | 292   | 0.00       |
+| H-Chip Global             | 2     | 48    | 4.17       |
+| PLL                       | 0     | 8     | 0.00       |
+| DLL                       | 0     | 8     | 0.00       |
+| Transceiver Lanes         | 0     | 2     | 0.00       |
+| Transceiver PCIe          | 0     | 2     | 0.00       |
+| MSS                       | 0     | 1     | 0.00       |
++---------------------------+-------+-------+------------+
+
+Detailed Logic Resource Usage
++-----------------------+-------+-------+
+| Type                  | 4LUT  | DFF   |
++-----------------------+-------+-------+
+| Fabric Logic          | 57103 | 36801 |
+| uSRAM Interface Logic | 0     | 0     |
+| LSRAM Interface Logic | 0     | 0     |
+| Math Interface Logic  | 0     | 0     |
+| Total Used            | 57103 | 36801 |
++-----------------------+-------+-------+
+
+Detailed Carry Chains Resource Usage
++--------+------+
+| Length | Used |
+| 16     | 2163 |
+| 17     | 137  |
+| Total  | 2300 |
++--------+------+
+
+I/O Function
++-------------------------------+--------------+-------------+-----------------+
+| Type                          | w/o register | w/ register | w/ DDR register |
++-------------------------------+--------------+-------------+-----------------+
+| Input I/O                     | 2            | 0           | 0               |
+| Output I/O                    | 17           | 0           | 0               |
+| Bidirectional I/O             | 0            | 0           | 0               |
+| Differential Input I/O Pairs  | 0            | 0           | 0               |
+| Differential Output I/O Pairs | 0            | 0           | 0               |
++-------------------------------+--------------+-------------+-----------------+
+
+Nets assigned to chip global resources
++--------+---------+---------------------+
+| Fanout | Type    | Name                |
++--------+---------+---------------------+
+| 39062  | INT_NET | Net   : NN_2        |
+|        |         | Driver: I_2/U0_RGB1 |
+|        |         | Source: NETLIST     |
+| 36801  | INT_NET | Net   : NN_1        |
+|        |         | Driver: I_1/U0_RGB1 |
+|        |         | Source: NETLIST     |
++--------+---------+---------------------+
+
+Nets assigned to row global resources
++--------+------+------+
+| Fanout | Type | Name |
++--------+------+------+
++--------+------+------+
+
+High fanout nets
++--------+---------+------------------------------------------------------------+
+| Fanout | Type    | Name                                                       |
++--------+---------+------------------------------------------------------------+
+| 48     | INT_NET | Net   : Q_or_2237[15]                                      |
+|        |         | Driver: counter_gen_block[2193].U_Counter_Inst/Q_or[15]    |
+| 47     | INT_NET | Net   : Q_cry_cy_Y_97[0]                                   |
+|        |         | Driver: counter_gen_block[988].U_Counter_Inst/Q_cry_cy[0]  |
+| 32     | INT_NET | Net   : Q_cry_cy_Y_98[0]                                   |
+|        |         | Driver: counter_gen_block[963].U_Counter_Inst/Q_cry_cy[0]  |
+| 32     | INT_NET | Net   : Q_cry_cy_Y_85[0]                                   |
+|        |         | Driver: counter_gen_block[1089].U_Counter_Inst/Q_cry_cy[0] |
+| 32     | INT_NET | Net   : Q_or_2234[15]                                      |
+|        |         | Driver: counter_gen_block[2194].U_Counter_Inst/Q_or[15]    |
+| 32     | INT_NET | Net   : Q_or_2159[15]                                      |
+|        |         | Driver: counter_gen_block[2264].U_Counter_Inst/Q_or[15]    |
+| 32     | INT_NET | Net   : Q_or_2091[15]                                      |
+|        |         | Driver: counter_gen_block[785].U_Counter_Inst/Q_or[15]     |
+| 32     | INT_NET | Net   : Q_or_2044[15]                                      |
+|        |         | Driver: counter_gen_block[72].U_Counter_Inst/Q_or[15]      |
+| 32     | INT_NET | Net   : Q_or_1993[15]                                      |
+|        |         | Driver: counter_gen_block[1830].U_Counter_Inst/Q_or[15]    |
+| 32     | INT_NET | Net   : Q_or_1592[15]                                      |
+|        |         | Driver: counter_gen_block[952].U_Counter_Inst/Q_or[15]     |
++--------+---------+------------------------------------------------------------+
+
+High fanout nets (through buffer trees)
++--------+---------+------------------------------------------------------------+
+| Fanout | Type    | Name                                                       |
++--------+---------+------------------------------------------------------------+
+| 48     | INT_NET | Net   : Q_or_2237[15]                                      |
+|        |         | Driver: counter_gen_block[2193].U_Counter_Inst/Q_or[15]    |
+| 47     | INT_NET | Net   : Q_cry_cy_Y_97[0]                                   |
+|        |         | Driver: counter_gen_block[988].U_Counter_Inst/Q_cry_cy[0]  |
+| 32     | INT_NET | Net   : Q_cry_cy_Y_98[0]                                   |
+|        |         | Driver: counter_gen_block[963].U_Counter_Inst/Q_cry_cy[0]  |
+| 32     | INT_NET | Net   : Q_cry_cy_Y_85[0]                                   |
+|        |         | Driver: counter_gen_block[1089].U_Counter_Inst/Q_cry_cy[0] |
+| 32     | INT_NET | Net   : Q_or_2234[15]                                      |
+|        |         | Driver: counter_gen_block[2194].U_Counter_Inst/Q_or[15]    |
+| 32     | INT_NET | Net   : Q_or_2159[15]                                      |
+|        |         | Driver: counter_gen_block[2264].U_Counter_Inst/Q_or[15]    |
+| 32     | INT_NET | Net   : Q_or_2091[15]                                      |
+|        |         | Driver: counter_gen_block[785].U_Counter_Inst/Q_or[15]     |
+| 32     | INT_NET | Net   : Q_or_2044[15]                                      |
+|        |         | Driver: counter_gen_block[72].U_Counter_Inst/Q_or[15]      |
+| 32     | INT_NET | Net   : Q_or_1993[15]                                      |
+|        |         | Driver: counter_gen_block[1830].U_Counter_Inst/Q_or[15]    |
+| 32     | INT_NET | Net   : Q_or_1592[15]                                      |
+|        |         | Driver: counter_gen_block[952].U_Counter_Inst/Q_or[15]     |
++--------+---------+------------------------------------------------------------+
+

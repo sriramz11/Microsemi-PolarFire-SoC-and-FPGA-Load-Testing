@@ -1,0 +1,75 @@
+# Microchip Physical design constraints file
+
+# Version: 2024.2 2024.2.0.13
+
+# Design Name: Counter16 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFireSoC , Die: MPFS095T , Package: FCSG325 , Speed grade: -1 
+
+# Date generated: Sun Oct 12 17:51:34 2025 
+
+
+#
+# I/O constraints
+#
+
+set_io -port_name Q\[0\] -DIRECTION OUTPUT -pin_name U20 -fixed false
+set_io -port_name Q\[1\] -DIRECTION OUTPUT -pin_name U21 -fixed false
+set_io -port_name Q\[2\] -DIRECTION OUTPUT -pin_name T18 -fixed false
+set_io -port_name Q\[3\] -DIRECTION OUTPUT -pin_name T17 -fixed false
+set_io -port_name Q\[4\] -DIRECTION OUTPUT -pin_name V18 -fixed false
+set_io -port_name Q\[5\] -DIRECTION OUTPUT -pin_name Y19 -fixed false
+set_io -port_name Q\[6\] -DIRECTION OUTPUT -pin_name B20 -fixed false
+set_io -port_name Q\[7\] -DIRECTION OUTPUT -pin_name AA18 -fixed false
+set_io -port_name Q\[8\] -DIRECTION OUTPUT -pin_name B19 -fixed false
+set_io -port_name Q\[9\] -DIRECTION OUTPUT -pin_name B10 -fixed false
+set_io -port_name Q\[10\] -DIRECTION OUTPUT -pin_name Y15 -fixed false
+set_io -port_name Q\[11\] -DIRECTION OUTPUT -pin_name U15 -fixed false
+set_io -port_name Q\[12\] -DIRECTION OUTPUT -pin_name A10 -fixed false
+set_io -port_name Q\[13\] -DIRECTION OUTPUT -pin_name V17 -fixed false
+set_io -port_name Q\[14\] -DIRECTION OUTPUT -pin_name E10 -fixed false
+set_io -port_name Q\[15\] -DIRECTION OUTPUT -pin_name E21 -fixed false
+set_io -port_name clk -DIRECTION INPUT -pin_name R18 -fixed false
+set_io -port_name en -DIRECTION INPUT -pin_name U17 -fixed false
+set_io -port_name rst -DIRECTION INPUT -pin_name T19 -fixed false
+
+#
+# Core cell constraints
+#
+
+set_location -inst_name Q_Z\[7\] -fixed false -x 1712 -y 151
+set_location -inst_name en_ibuf_RNIM99D8 -fixed false -x 2022 -y 156
+set_location -inst_name Q_Z\[8\] -fixed false -x 1013 -y 100
+set_location -inst_name Q_Z\[0\] -fixed false -x 1427 -y 118
+set_location -inst_name Q_Z\[14\] -fixed false -x 814 -y 19
+set_location -inst_name Q_Z\[11\] -fixed false -x 1529 -y 178
+set_location -inst_name Q_Z\[10\] -fixed false -x 1259 -y 208
+set_location -inst_name Q_Z\[5\] -fixed false -x 1256 -y 142
+set_location -inst_name Q_Z\[12\] -fixed false -x 782 -y 28
+set_location -inst_name Q_Z\[4\] -fixed false -x 1801 -y 124
+set_location -inst_name Q_Z\[1\] -fixed false -x 1006 -y 100
+set_location -inst_name Q_Z\[13\] -fixed false -x 1452 -y 139
+set_location -inst_name Q_Z\[9\] -fixed false -x 798 -y 22
+set_location -inst_name Q_Z\[6\] -fixed false -x 1011 -y 100
+set_location -inst_name I_1/U0_RGB1 -fixed false -x 1598 -y 206
+set_location -inst_name I_1 -fixed false -x 1154 -y 0
+set_location -inst_name Q_Z\[15\] -fixed false -x 1020 -y 100
+set_location -inst_name Q_RNO\[0\] -fixed false -x 952 -y 84
+set_location -inst_name Q_Z\[3\] -fixed false -x 1551 -y 139
+set_location -inst_name Q_Z\[2\] -fixed false -x 1179 -y 109
+set_location -inst_name Q_s_1 -fixed false -x 1005 -y 99
+set_location -inst_name I_1/U0_IOBA -fixed false -x 1598 -y 215
+set_location -inst_name I_1/U0_RGB1_RGB0 -fixed false -x 1598 -y 179
+set_location -inst_name I_1/U0_RGB1_RGB1 -fixed false -x 1598 -y 152
+set_location -inst_name I_1/U0_RGB1_RGB2 -fixed false -x 1604 -y 152
+set_location -inst_name I_1/U0_RGB1_RGB3 -fixed false -x 1598 -y 125
+set_location -inst_name I_1/U0_RGB1_RGB4 -fixed false -x 1604 -y 125
+set_location -inst_name I_1/U0_RGB1_RGB5 -fixed false -x 727 -y 98
+set_location -inst_name I_1/U0_RGB1_RGB6 -fixed false -x 1598 -y 98
+set_location -inst_name I_1/U0_RGB1_RGB7 -fixed false -x 727 -y 17
+set_location -inst_name I_1/U0_GB0 -fixed false -x 1166 -y 1
+set_location -inst_name Q_s_1_CC_0 -fixed false -x 1005 -y 101
+set_location -inst_name Q_s_1_CC_1 -fixed false -x 1008 -y 101
+set_location -inst_name Q_s_1_CC_2 -fixed false -x 1020 -y 101

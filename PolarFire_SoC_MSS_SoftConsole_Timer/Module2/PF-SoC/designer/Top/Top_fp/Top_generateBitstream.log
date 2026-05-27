@@ -1,0 +1,15 @@
+Software Version: 2024.2.0.13
+Opened 'C:\Microchip_Prj\Module2\PF-SoC\designer\Top\Top_fp\Top.pro'
+PDB file 'C:\Microchip_Prj\Module2\PF-SoC\designer\Top\Top.pdb' has been loaded successfully.
+DESIGN : Top;  CHECKSUM : 138D;  PDB_VERSION : 1.9
+Info: Programming Interface selected is JTAG.
+Info: Design version: 0
+File/Folder 'C:\Microchip_Prj\Module2\PF-SoC\designer\Top\Top.ppd' will be overwritten.
+Successfully exported PPD file for currently secured device: 'C:\Microchip_Prj\Module2\PF-SoC\designer\Top\Top.ppd'; file programs Fabric and sNVM.
+Fabric component bitstream digest: 9333aab0d1bf096576028704162a4a1bd0f8ec1ee15a11c0f67fd61697771d8f
+sNVM component bitstream digest: fb8994bd7d2ab270956f3257e634f776578f7fa6a4139c6d87f5a04034ec4acc
+Entire bitstream digest: aa5743222efaa8433d34376153fdd0bcd838c27248719bb9b3ba261c085cd988
+Finished: Sun Oct 19 12:45:04 2025 (Elapsed time 00:00:22)
+
+Project saved.
+Project closed.

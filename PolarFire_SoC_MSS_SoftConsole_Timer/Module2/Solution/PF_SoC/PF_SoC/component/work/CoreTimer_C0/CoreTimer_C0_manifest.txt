@@ -1,0 +1,26 @@
+Microchip Technology Inc. - Microchip Libero Software Release v2023.2 (Version 2023.2.0.8)
+
+Date      :  Sat Dec 23 10:24:59 2023
+Project   :  C:\PF_SoC_Discovery_kit_lab_2023.2\PF_SoC
+Component :  CoreTimer_C0
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/core/coretimer.v
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreTimer_C0/CoreTimer_C0.v
+
+Stimulus files for all Simulation tools:
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/mti/bfmtovec.exe
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/mti/bfmtovec.lin
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/mti/bfmtovec_compile.do
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/mti/wave.do
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/test/user_tb.bfm
+
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/amba_bfm/bfm_ahbtoapb.v
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/amba_bfm/bfm_apb.v
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/amba_bfm/bfm_apbtoapb.v
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/amba_bfm/bfm_main.v
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/amba_bfm/bfm_package.v
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/test/testbench.v
+

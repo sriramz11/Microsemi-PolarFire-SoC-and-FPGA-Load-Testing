@@ -1,0 +1,96 @@
+# Microchip I/O Physical Design Constraints file
+
+# User I/O Constraints file 
+
+# Version: 2023.2 2023.2.0.8
+
+# Family: PolarFireSoC , Die: MPFS095T , Package: FCSG325
+
+# Date generated: Thu Dec 21 13:05:32 2023 
+
+# 
+# User Locked I/O Bank Settings
+# 
+
+# 
+# Unlocked I/O Bank Settings
+# The I/O Bank Settings can be locked by directly editing this file
+# or by making changes in the I/O Attribute Editor
+# 
+
+# 
+# User Locked I/O settings
+# 
+
+set_io -port_name EXT_RST_N  \
+    -pin_name T19            \
+    -fixed true              \
+    -DIRECTION INPUT
+
+
+set_io -port_name GPIO_2_F2M_30  \
+    -pin_name U18                \
+    -fixed true                  \
+    -DIRECTION INPUT
+
+
+set_io -port_name GPIO_2_F2M_31  \
+    -pin_name U17                \
+    -fixed true                  \
+    -DIRECTION INPUT
+
+
+set_io -port_name GPIO_2_M2F_16  \
+    -pin_name T18                \
+    -fixed true                  \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name GPIO_2_M2F_17  \
+    -pin_name V17                \
+    -fixed true                  \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name GPIO_2_M2F_18  \
+    -pin_name U20                \
+    -fixed true                  \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name GPIO_2_M2F_19  \
+    -pin_name U21                \
+    -fixed true                  \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name MMUART_2_RXD_F2M  \
+    -pin_name W21                   \
+    -fixed true                     \
+    -DIRECTION INPUT
+
+
+set_io -port_name MMUART_2_TXD_M2F  \
+    -pin_name Y21                   \
+    -fixed true                     \
+    -DIRECTION OUTPUT
+
+
+
+# 
+# Dedicated Peripheral I/O Settings
+# 
+
+
+# 
+# Unlocked I/O settings
+# The I/Os in this section are unplaced or placed but are not locked
+# the other listed attributes have been applied
+# 
+
+
+#
+#Ports using Dedicated Pins
+
+#
+

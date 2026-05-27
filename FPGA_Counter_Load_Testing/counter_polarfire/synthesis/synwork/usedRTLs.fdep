@@ -1,0 +1,6 @@
+#List of actual used RTLs.
+
+File                                                                                Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"C:\Microchip_Prj\Module3\counter_polarfire\hdl\counter_chain.v"                 verilog                      IN PROJECT
+"C:\Microchip_Prj\Module3\counter_polarfire\hdl\counter.v"                       verilog                      IN PROJECT

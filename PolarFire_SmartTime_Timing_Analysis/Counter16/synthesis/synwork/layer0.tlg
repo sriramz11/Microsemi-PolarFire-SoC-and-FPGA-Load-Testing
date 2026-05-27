@@ -1,0 +1,12 @@
+Selecting top level module Counter16
+@N: CG364 :"C:\Microchip_Prj\Counter16\Counter16\hdl\Counter16.v":21:7:21:15|Synthesizing module Counter16 in library work.
+Running optimization stage 1 on Counter16 .......
+Finished optimization stage 1 on Counter16 (CPU Time 0h:00m:00s, Memory Used current: 97MB peak: 97MB)
+Running optimization stage 2 on Counter16 .......
+Finished optimization stage 2 on Counter16 (CPU Time 0h:00m:00s, Memory Used current: 96MB peak: 97MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\Microchip_Prj\Counter16\Counter16\synthesis\synwork\layer0.duruntime
+
+

@@ -1,0 +1,154 @@
+Compile Report
+Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)
+Date: Wed Oct 15 15:47:39 2025
+
+Device Selection
++------------------------+--------------+
+| Family                 | PolarFireSoC |
+| Device                 | MPFS095T     |
+| Package                | FCSG325      |
+| Speed Grade            | -1           |
+| Core Voltage           | 1.0V         |
+| Part Range             | EXT          |
+| Default I/O technology | LVCMOS 1.8V  |
++------------------------+--------------+
+
+Source Files
++---------+--------------------------------------------------+
+| Topcell | Top                                              |
+| Format  | Verilog                                          |
+| Source  | C:\Microchip_Prj\Module2\PF-SoC\synthesis\Top.vm |
++---------+--------------------------------------------------+
+
+Options
++----------------------------------------------------+----+
+| Limit the number of high fanout nets to display to | 10 |
++----------------------------------------------------+----+
+
+Resource Usage
++---------------------------+------+-------+------------+
+| Type                      | Used | Total | Percentage |
++---------------------------+------+-------+------------+
+| 4LUT                      | 182  | 93516 | 0.19       |
+| DFF                       | 134  | 93516 | 0.14       |
+| I/O Register              | 0    | 240   | 0.00       |
+| User I/O                  | 9    | 80    | 11.25      |
+| -- Single-ended I/O       | 9    | 80    | 11.25      |
+| -- Differential I/O Pairs | 0    | 40    | 0.00       |
+| uSRAM                     | 0    | 876   | 0.00       |
+| LSRAM                     | 0    | 308   | 0.00       |
+| Math                      | 0    | 292   | 0.00       |
+| H-Chip Global             | 2    | 48    | 4.17       |
+| PLL                       | 1    | 8     | 12.50      |
+| DLL                       | 0    | 8     | 0.00       |
+| BANKEN                    | 1    | 5     | 20.00      |
+| CRN_INT                   | 1    | 24    | 4.17       |
+| INIT                      | 1    | 1     | 100.00     |
+| OSC_RC160MHZ              | 1    | 1     | 100.00     |
+| Transceiver Lanes         | 0    | 2     | 0.00       |
+| Transceiver PCIe          | 0    | 2     | 0.00       |
+| ICB_CLKINT                | 2    | 68    | 2.94       |
+| MSS                       | 1    | 1     | 100.00     |
+| MSS I/O                   | 6    | 102   | 5.88       |
++---------------------------+------+-------+------------+
+
+Detailed Logic Resource Usage
++-----------------------+------+-----+
+| Type                  | 4LUT | DFF |
++-----------------------+------+-----+
+| Fabric Logic          | 182  | 134 |
+| uSRAM Interface Logic | 0    | 0   |
+| LSRAM Interface Logic | 0    | 0   |
+| Math Interface Logic  | 0    | 0   |
+| Total Used            | 182  | 134 |
++-----------------------+------+-----+
+
+Detailed Carry Chains Resource Usage
++--------+------+
+| Length | Used |
+| 10     | 1    |
+| 33     | 1    |
+| Total  | 2    |
++--------+------+
+
+I/O Function
++-------------------------------+--------------+-------------+-----------------+
+| Type                          | w/o register | w/ register | w/ DDR register |
++-------------------------------+--------------+-------------+-----------------+
+| Input I/O                     | 4            | 0           | 0               |
+| Output I/O                    | 5            | 0           | 0               |
+| Bidirectional I/O             | 0            | 0           | 0               |
+| Differential Input I/O Pairs  | 0            | 0           | 0               |
+| Differential Output I/O Pairs | 0            | 0           | 0               |
++-------------------------------+--------------+-------------+-----------------+
+
+Nets assigned to chip global resources
++--------+---------+-------------------------------------------------------+
+| Fanout | Type    | Name                                                  |
++--------+---------+-------------------------------------------------------+
+| 135    | INT_NET | Net   : PF_CCC_C0_0_OUT0_FABCLK_0                     |
+|        |         | Driver: PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1      |
+|        |         | Source: NETLIST                                       |
+| 1      | INT_NET | Net   : PF_OSC_C0_0_RCOSC_160MHZ_GL                   |
+|        |         | Driver: PF_OSC_C0_0/PF_OSC_C0_0/I_OSC_160_INT/U0_RGB1 |
+|        |         | Source: NETLIST                                       |
++--------+---------+-------------------------------------------------------+
+
+Nets assigned to row global resources
++--------+------+------+
+| Fanout | Type | Name |
++--------+------+------+
++--------+------+------+
+
+High fanout nets
++--------+---------+---------------------------------------------------------------------+
+| Fanout | Type    | Name                                                                |
++--------+---------+---------------------------------------------------------------------+
+| 119    | INT_NET | Net   : CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff                     |
+|        |         | Driver: CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]               |
+| 34     | INT_NET | Net   : CoreAPB3_C0_0_APBmslave0_PSELx                              |
+|        |         | Driver: CoreAPB3_C0_0/CoreAPB3_C0_0/iPSELS[0]                       |
+| 33     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/LoadEn_Z                      |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/LoadEn                        |
+| 32     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/Counte                        |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/OneShotClr_2_RNI26F0M         |
+| 32     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_28_RNICKUCH_Y |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_28_RNICKUCH   |
+| 32     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/DataOut_1_sqmuxa_Z            |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/DataOut_1_sqmuxa              |
+| 30     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/DataOut_0_sqmuxa_Z            |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/DataOut_0_sqmuxa              |
+| 16     | INT_NET | Net   : CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_INTERNAL_RST_i      |
+|        |         | Driver: CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_D                   |
+| 15     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/un4_CtrlEn_Z                  |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/un4_CtrlEn                    |
+| 12     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/LoadEnReg_Z                   |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/LoadEnReg                     |
++--------+---------+---------------------------------------------------------------------+
+
+High fanout nets (through buffer trees)
++--------+---------+---------------------------------------------------------------------+
+| Fanout | Type    | Name                                                                |
++--------+---------+---------------------------------------------------------------------+
+| 119    | INT_NET | Net   : CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff                     |
+|        |         | Driver: CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15[0]               |
+| 34     | INT_NET | Net   : CoreAPB3_C0_0_APBmslave0_PSELx                              |
+|        |         | Driver: CoreAPB3_C0_0/CoreAPB3_C0_0/iPSELS[0]                       |
+| 33     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/LoadEn_Z                      |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/LoadEn                        |
+| 32     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/Counte                        |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/OneShotClr_2_RNI26F0M         |
+| 32     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_28_RNICKUCH_Y |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_28_RNICKUCH   |
+| 32     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/DataOut_1_sqmuxa_Z            |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/DataOut_1_sqmuxa              |
+| 30     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/DataOut_0_sqmuxa_Z            |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/DataOut_0_sqmuxa              |
+| 16     | INT_NET | Net   : CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_INTERNAL_RST_i      |
+|        |         | Driver: CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_D                   |
+| 15     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/un4_CtrlEn_Z                  |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/un4_CtrlEn                    |
+| 12     | INT_NET | Net   : CoreTimer_C0_0/CoreTimer_C0_0/LoadEnReg_Z                   |
+|        |         | Driver: CoreTimer_C0_0/CoreTimer_C0_0/LoadEnReg                     |
++--------+---------+---------------------------------------------------------------------+
+

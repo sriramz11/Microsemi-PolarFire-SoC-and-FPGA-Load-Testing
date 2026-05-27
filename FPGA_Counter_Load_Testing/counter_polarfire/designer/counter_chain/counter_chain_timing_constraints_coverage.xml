@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<?xml-stylesheet href="rptstyle.xsl" type="text/xsl" ?>
+<doc>
+<text>SmartTime Version 2024.2.0.13</text>
+<text>Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)
+Date: Sun Oct 26 18:09:05 2025 </text>
+<table>
+<header>
+</header>
+<row>
+ <cell>Design</cell>
+ <cell>counter_chain</cell>
+</row>
+<row>
+ <cell>Family</cell>
+ <cell>PolarFireSoC</cell>
+</row>
+<row>
+ <cell>Die</cell>
+ <cell>MPFS095T</cell>
+</row>
+<row>
+ <cell>Package</cell>
+ <cell>FCSG325</cell>
+</row>
+<row>
+ <cell>Temperature Range</cell>
+ <cell>0 - 100 C</cell>
+</row>
+<row>
+ <cell>Voltage Range</cell>
+ <cell>0.97 - 1.03 V</cell>
+</row>
+<row>
+ <cell>Speed Grade</cell>
+ <cell>-1</cell>
+</row>
+</table>
+<text></text>
+<text></text>
+<section>
+<name>Coverage Summary</name>
+<text></text>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Setup</cell>
+ <cell>            0</cell>
+ <cell>       110386</cell>
+ <cell>       110386</cell>
+</row>
+<row>
+ <cell>Recovery</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>           17</cell>
+ <cell>           17</cell>
+</row>
+<row>
+ <cell>Total Setup</cell>
+ <cell>            0</cell>
+ <cell>       110403</cell>
+ <cell>       110403</cell>
+</row>
+<separator/>
+<row>
+ <cell>Hold</cell>
+ <cell>            0</cell>
+ <cell>       110386</cell>
+ <cell>       110386</cell>
+</row>
+<row>
+ <cell>Removal</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>           17</cell>
+ <cell>           17</cell>
+</row>
+<row>
+ <cell>Total Hold</cell>
+ <cell>            0</cell>
+ <cell>       110403</cell>
+ <cell>       110403</cell>
+</row>
+</table>
+<section>
+<name>Clock domain: </name>
+<text>CLK_IN</text>
+<text></text>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Setup</cell>
+ <cell>            0</cell>
+ <cell>       110386</cell>
+ <cell>       110386</cell>
+</row>
+<row>
+ <cell>Recovery</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>           17</cell>
+ <cell>           17</cell>
+</row>
+<row>
+ <cell>Total Setup</cell>
+ <cell>            0</cell>
+ <cell>       110403</cell>
+ <cell>       110403</cell>
+</row>
+<separator/>
+<row>
+ <cell>Hold</cell>
+ <cell>            0</cell>
+ <cell>       110386</cell>
+ <cell>       110386</cell>
+</row>
+<row>
+ <cell>Removal</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>           17</cell>
+ <cell>           17</cell>
+</row>
+<row>
+ <cell>Total Hold</cell>
+ <cell>            0</cell>
+ <cell>       110403</cell>
+ <cell>       110403</cell>
+</row>
+</table>
+<section>
+<name>Enhancement Suggestions</name>
+<text></text>
+<text> - Clock constraint is missing </text>
+<text> - Max input delay constraint missing on port:</text>
+<text>   </text>
+<list>
+ <item>RESET_N</item>
+</list>
+<text></text>
+<text> - Min input delay constraint missing on port:</text>
+<text>   </text>
+<list>
+ <item>RESET_N</item>
+</list>
+<text></text>
+<text></text>
+<text> - Max output delay constraint missing on ports:</text>
+<text>   </text>
+<list>
+ <item>LAST_TC</item>
+ <item>LED_OUT[0]</item>
+ <item>LED_OUT[10]</item>
+ <item>LED_OUT[11]</item>
+ <item>LED_OUT[12]</item>
+ <item>LED_OUT[13]</item>
+ <item>LED_OUT[14]</item>
+ <item>LED_OUT[15]</item>
+ <item>LED_OUT[1]</item>
+ <item>LED_OUT[2]</item>
+ <item>LED_OUT[3]</item>
+ <item>LED_OUT[4]</item>
+ <item>LED_OUT[5]</item>
+ <item>LED_OUT[6]</item>
+ <item>LED_OUT[7]</item>
+ <item>LED_OUT[8]</item>
+ <item>LED_OUT[9]</item>
+</list>
+<text></text>
+<text> - Min output delay constraint missing on ports:</text>
+<text>   </text>
+<list>
+ <item>LAST_TC</item>
+ <item>LED_OUT[0]</item>
+ <item>LED_OUT[10]</item>
+ <item>LED_OUT[11]</item>
+ <item>LED_OUT[12]</item>
+ <item>LED_OUT[13]</item>
+ <item>LED_OUT[14]</item>
+ <item>LED_OUT[15]</item>
+ <item>LED_OUT[1]</item>
+ <item>LED_OUT[2]</item>
+ <item>LED_OUT[3]</item>
+ <item>LED_OUT[4]</item>
+ <item>LED_OUT[5]</item>
+ <item>LED_OUT[6]</item>
+ <item>LED_OUT[7]</item>
+ <item>LED_OUT[8]</item>
+ <item>LED_OUT[9]</item>
+</list>
+<text></text>
+<text></text>
+<text> - Setup unconstrained for the following pins:</text>
+<text>   </text>
+<list>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[0]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[0]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[10]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[10]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[11]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[11]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[12]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[12]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[13]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[13]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[14]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[14]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[15]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[15]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[1]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[1]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[2]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[2]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[3]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[3]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[4]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[4]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[5]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[5]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[6]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[6]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[7]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[7]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[8]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[8]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[9]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[9]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q_fast[0]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q_fast[0]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[0]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[0]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[0]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[10]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[10]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[10]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[11]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[11]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[11]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[12]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[12]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[12]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[13]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[13]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[13]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[14]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[14]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[14]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[15]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[15]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[15]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[1]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[1]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[1]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[2]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[2]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[2]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[3]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[3]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[3]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[4]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[4]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[4]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[5]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[5]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[5]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[6]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[6]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[6]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[7]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[7]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[7]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[8]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[8]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[8]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[9]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[9]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[9]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[0]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[0]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[0]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[10]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[10]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[10]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[11]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[11]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[11]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[12]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[12]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[12]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[13]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[13]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[13]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[14]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[14]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[14]:SLn</item>
+</list>
+<text></text>
+<text> - Hold unconstrained for the following pins:</text>
+<text>   </text>
+<list>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[0]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[0]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[10]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[10]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[11]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[11]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[12]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[12]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[13]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[13]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[14]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[14]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[15]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[15]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[1]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[1]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[2]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[2]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[3]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[3]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[4]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[4]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[5]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[5]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[6]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[6]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[7]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[7]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[8]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[8]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[9]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q[9]:SLn</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q_fast[0]:D</item>
+ <item>counter_gen_block[0].U_Counter_Inst/Q_fast[0]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[0]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[0]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[0]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[10]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[10]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[10]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[11]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[11]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[11]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[12]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[12]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[12]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[13]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[13]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[13]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[14]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[14]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[14]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[15]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[15]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[15]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[1]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[1]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[1]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[2]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[2]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[2]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[3]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[3]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[3]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[4]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[4]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[4]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[5]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[5]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[5]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[6]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[6]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[6]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[7]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[7]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[7]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[8]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[8]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[8]:SLn</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[9]:D</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[9]:EN</item>
+ <item>counter_gen_block[1000].U_Counter_Inst/Q[9]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[0]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[0]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[0]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[10]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[10]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[10]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[11]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[11]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[11]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[12]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[12]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[12]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[13]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[13]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[13]:SLn</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[14]:D</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[14]:EN</item>
+ <item>counter_gen_block[1001].U_Counter_Inst/Q[14]:SLn</item>
+</list>
+<text></text>
+</section>
+</section>
+<section>
+<name>Input to Output</name>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<separator/>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+</table>
+</section>
+</section>
+</doc>

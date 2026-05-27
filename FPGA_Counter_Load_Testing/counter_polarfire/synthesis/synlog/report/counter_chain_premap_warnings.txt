@@ -1,0 +1,1 @@
+@W: MT530 :"c:\microchip_prj\module3\counter_polarfire\hdl\counter.v":14:4:14:9|Found inferred clock counter_chain|CLK_IN which controls 36800 sequential elements including counter_gen_block\[1570\]\.U_Counter_Inst.Q[15:0]. This clock has no specified timing constraint which may adversely impact design performance. 

@@ -1,0 +1,29 @@
+Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)
+
+Date      :  Wed Oct 15 15:36:28 2025
+Project   :  C:\Microchip_Prj\Module2\PF-SoC
+Component :  CoreAPB3_C0
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_muxptob3.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_iaddr_reg.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/work/CoreAPB3_C0/CoreAPB3_C0.v
+
+Stimulus files for all Simulation tools:
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/wave_user.do
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/bfmtovec_compile.tcl
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/bfmtovec.exe
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/bfmtovec.lin
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/mti/scripts/coreapb3_usertb_master.bfm
+
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/coreparameters.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_main.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_ahbtoapb.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_apb.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_apbslaveext.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/amba_bfm/bfm_apbslave.v
+    C:/Microchip_Prj/Module2/PF-SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/test/user/testbench.v
+

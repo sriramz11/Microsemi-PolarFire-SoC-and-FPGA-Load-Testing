@@ -1,0 +1,201 @@
+Configuration Report for PolarFireSoC MSS Configurator
+Design Information
++-----------------------+---------------------------+
+| Design Parameter Name | Design Parameter Value    |
++-----------------------+---------------------------+
+| Family                | PolarFireSoC              |
+| Die                   | MPFS095T                  |
+| Package               | FCSG325                   |
+| Version               | 2024.2                    |
+| Date                  | Wed Oct 15 15:27:18 2025
+ |
++-----------------------+---------------------------+
+
+
+
+FPGA Fabric
++-------------------------+----------+
+| FPGA Fabric Programming | Required |
++-------------------------+----------+
++-------------------------+----------+
+
+
+
+MSS to/from Fabric Interface Controllers
++--------------------------------+---------+
+| Interface Controller Name      | Enabled |
++--------------------------------+---------+
+| FIC_0 AXI4 Initiator Interface | false   |
+| FIC_0 AXI4 Target Interface    | false   |
+| FIC_1 AXI4 Initiator Interface | false   |
+| FIC_1 AXI4 Target Interface    | false   |
+| FIC_2 AXI4 Target Interface    | false   |
+| FIC_3 APB Initiator Interface  | true    |
++--------------------------------+---------+
+
+
+
+Peripherals
++------------------------+----------+
+| Peripheral Name        | Enabled  |
++------------------------+----------+
+| eMMC                   | UNUSED   |
+| USB                    | UNUSED   |
+| SD/SDIO                | UNUSED   |
+| Gigabit Ethernet MAC_0 | UNUSED   |
+| Gigabit Ethernet MAC_1 | UNUSED   |
+| QSPI                   | UNUSED   |
+| SPI_0                  | UNUSED   |
+| SPI_1                  | UNUSED   |
+| MMUART_0               | UNUSED   |
+| MMUART_1               | MSSIO_B2 |
+| MMUART_2               | FABRIC   |
+| MMUART_3               | UNUSED   |
+| MMUART_4               | MSSIO_B2 |
+| I2C_0                  | UNUSED   |
+| I2C_1                  | UNUSED   |
+| CAN_0                  | UNUSED   |
+| CAN_1                  | UNUSED   |
+| GPIO_0_0               | UNUSED   |
+| GPIO_0_1               | UNUSED   |
+| GPIO_0_2               | UNUSED   |
+| GPIO_0_3               | UNUSED   |
+| GPIO_0_4               | UNUSED   |
+| GPIO_0_5               | UNUSED   |
+| GPIO_0_6               | UNUSED   |
+| GPIO_0_7               | UNUSED   |
+| GPIO_0_8               | UNUSED   |
+| GPIO_0_9               | UNUSED   |
+| GPIO_0_10              | UNUSED   |
+| GPIO_0_11              | UNUSED   |
+| GPIO_0_12              | UNUSED   |
+| GPIO_0_13              | UNUSED   |
+| GPIO_1_0               | UNUSED   |
+| GPIO_1_1               | UNUSED   |
+| GPIO_1_2               | UNUSED   |
+| GPIO_1_3               | UNUSED   |
+| GPIO_1_4               | UNUSED   |
+| GPIO_1_5               | UNUSED   |
+| GPIO_1_6               | UNUSED   |
+| GPIO_1_7               | UNUSED   |
+| GPIO_1_8               | UNUSED   |
+| GPIO_1_9               | UNUSED   |
+| GPIO_1_10              | UNUSED   |
+| GPIO_1_11              | UNUSED   |
+| GPIO_1_12              | UNUSED   |
+| GPIO_1_13              | UNUSED   |
+| GPIO_1_14              | UNUSED   |
+| GPIO_1_15              | UNUSED   |
+| GPIO_1_16              | UNUSED   |
+| GPIO_1_17              | UNUSED   |
+| GPIO_1_18              | UNUSED   |
+| GPIO_1_19              | UNUSED   |
+| GPIO_1_20              | UNUSED   |
+| GPIO_1_21              | UNUSED   |
+| GPIO_1_22              | UNUSED   |
+| GPIO_1_23              | UNUSED   |
+| GPIO_2_0               | UNUSED   |
+| GPIO_2_1               | UNUSED   |
+| GPIO_2_2               | UNUSED   |
+| GPIO_2_3               | UNUSED   |
+| GPIO_2_4               | UNUSED   |
+| GPIO_2_5               | UNUSED   |
+| GPIO_2_6               | UNUSED   |
+| GPIO_2_7               | UNUSED   |
+| GPIO_2_8               | UNUSED   |
+| GPIO_2_9               | UNUSED   |
+| GPIO_2_10              | UNUSED   |
+| GPIO_2_11              | UNUSED   |
+| GPIO_2_12              | UNUSED   |
+| GPIO_2_13              | UNUSED   |
+| GPIO_2_14              | UNUSED   |
+| GPIO_2_15              | UNUSED   |
+| GPIO_2_16              | FABRIC   |
+| GPIO_2_17              | FABRIC   |
+| GPIO_2_18              | FABRIC   |
+| GPIO_2_19              | FABRIC   |
+| GPIO_2_20              | UNUSED   |
+| GPIO_2_21              | UNUSED   |
+| GPIO_2_22              | UNUSED   |
+| GPIO_2_23              | UNUSED   |
+| GPIO_2_24              | UNUSED   |
+| GPIO_2_25              | UNUSED   |
+| GPIO_2_26              | UNUSED   |
+| GPIO_2_27              | UNUSED   |
+| GPIO_2_28              | UNUSED   |
+| GPIO_2_29              | UNUSED   |
+| GPIO_2_30              | FABRIC   |
+| GPIO_2_31              | FABRIC   |
++------------------------+----------+
+
+
+
+DDR Memory
++-------------+----------+
+| DDR         | Protocol |
++-------------+----------+
+| Memory Type | UNUSED   |
++-------------+----------+
+
+
+
+List of Ports
++--------------------------+-----------+
+| Port Name                | Direction |
++--------------------------+-----------+
+| FIC_3_PCLK               | INPUT     |
+| FIC_3_APB_M_PRDATA[31:0] | INPUT     |
+| FIC_3_APB_M_PREADY       | INPUT     |
+| FIC_3_APB_M_PSLVERR      | INPUT     |
+| MMUART_2_RXD_F2M         | INPUT     |
+| GPIO_2_F2M_31            | INPUT     |
+| GPIO_2_F2M_30            | INPUT     |
+| MSS_INT_F2M[63:0]        | INPUT     |
+| MSS_RESET_N_F2M          | INPUT     |
+| FIC_3_DLL_LOCK_M2F       | OUTPUT    |
+| FIC_3_APB_M_PSEL         | OUTPUT    |
+| FIC_3_APB_M_PADDR[31:0]  | OUTPUT    |
+| FIC_3_APB_M_PWRITE       | OUTPUT    |
+| FIC_3_APB_M_PENABLE      | OUTPUT    |
+| FIC_3_APB_M_PSTRB[3:0]   | OUTPUT    |
+| FIC_3_APB_M_PWDATA[31:0] | OUTPUT    |
+| MMUART_2_TXD_M2F         | OUTPUT    |
+| GPIO_2_M2F_19            | OUTPUT    |
+| GPIO_2_M2F_18            | OUTPUT    |
+| GPIO_2_M2F_17            | OUTPUT    |
+| GPIO_2_M2F_16            | OUTPUT    |
+| MSS_INT_M2F[15:0]        | OUTPUT    |
+| PLL_CPU_LOCK_M2F         | OUTPUT    |
+| MSS_RESET_N_M2F          | OUTPUT    |
+| MMUART_1_RXD             | INPUT     |
+| MMUART_1_TXD             | OUTPUT    |
+| MMUART_4_RXD             | INPUT     |
+| MMUART_4_TXD             | OUTPUT    |
+| REFCLK                   | INPUT     |
+| REFCLK_N                 | INPUT     |
++--------------------------+-----------+
+
+
+
+I/O REFCLK Port settings
++-----------+------------------+-----------+--------------+-----------------+--------------------+----------------------+---------+
+| Port Name | Package Pin Name | Direction | I/O Standard | Schmitt Trigger | On Die Termination | Thevenin Termination | Pull Up |
++-----------+------------------+-----------+--------------+-----------------+--------------------+----------------------+---------+
+| REFCLK_N  | P4               | INPUT     | LVDS25       | OFF             | 100                | OFF                  | OFF     |
+| REFCLK    | P5               | INPUT     | LVDS25       | OFF             | 100                | OFF                  | OFF     |
++-----------+------------------+-----------+--------------+-----------------+--------------------+----------------------+---------+
+
+
+
+MSSIO Port Settings
++--------------+----------------+------------------+-----------+---------------+---------+-------------+-----------------+-------------------------------+-------------------+------------------------------+
+| Port Name    | MSS I/O Number | Package Pin Name | Direction | Resistor Pull | Persist | Clamp Diode | Schmitt Trigger | Low Power Mode Input Receiver | Output Drive (mA) | Low Power Mode Output Buffer |
++--------------+----------------+------------------+-----------+---------------+---------+-------------+-----------------+-------------------------------+-------------------+------------------------------+
+| MMUART_4_RXD | MSSIO15        | G2               | INPUT     | UP            | OFF     | OFF         | OFF             | OFF                           | --                | --                           |
+| MMUART_4_TXD | MSSIO16        | H4               | OUTPUT    | UP            | OFF     | OFF         | --              | --                            | 8                 | OFF                          |
+| MMUART_1_RXD | MSSIO19        | F2               | INPUT     | UP            | OFF     | OFF         | OFF             | OFF                           | --                | --                           |
+| MMUART_1_TXD | MSSIO20        | F4               | OUTPUT    | UP            | OFF     | OFF         | --              | --                            | 8                 | OFF                          |
++--------------+----------------+------------------+-----------+---------------+---------+-------------+-----------------+-------------------------------+-------------------+------------------------------+
+
+
+

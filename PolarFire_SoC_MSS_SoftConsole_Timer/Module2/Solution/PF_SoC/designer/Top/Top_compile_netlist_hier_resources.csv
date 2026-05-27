@@ -1,0 +1,13 @@
+Detailed Resource Usage
+Module Name,Fabric 4LUT,Fabric DFF,Single-Ended I/O,Differential I/O Pairs,Chip Globals,PLL
+CORERESET_PF_C0_0/CORERESET_PF_C0_0/Primitives,1,16,0,0,0,0
+CoreAPB3_C0_0/CoreAPB3_C0_0/Primitives,2,0,0,0,0,0
+CoreTimer_C0_0/CoreTimer_C0_0/Primitives,175,118,0,0,0,0
+PFSOC_MSS_C0_0/MSSIO15_IN_IOINST/Primitives,0,0,1,0,0,0
+PFSOC_MSS_C0_0/MSSIO16_OUT_IOINST/Primitives,0,0,1,0,0,0
+PFSOC_MSS_C0_0/MSSIO19_IN_IOINST/Primitives,0,0,1,0,0,0
+PFSOC_MSS_C0_0/MSSIO20_OUT_IOINST/Primitives,0,0,1,0,0,0
+PFSOC_MSS_C0_0/Primitives,0,0,0,1,0,0
+PF_CCC_C0_0/PF_CCC_C0_0/Primitives,0,0,0,0,1,1
+PF_OSC_C0_0/PF_OSC_C0_0/Primitives,0,0,0,0,1,0
+Primitives/Primitives,0,0,9,0,0,0

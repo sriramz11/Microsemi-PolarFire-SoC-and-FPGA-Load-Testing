@@ -1,0 +1,53 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/AlteraPrj/Project2/simulation/modelsim
+vcounter
+!s110 1761374008
+!i10b 1
+!s100 YAjQ:HfDP0M1U7<GO3>k_2
+In[36BW`N1]dhA_n:YhM]W2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1761373820
+8C:/AlteraPrj/Project2/counter.v
+FC:/AlteraPrj/Project2/counter.v
+L0 4
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1761374007.000000
+!s107 C:/AlteraPrj/Project2/counter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/AlteraPrj/Project2|C:/AlteraPrj/Project2/counter.v|
+!i113 1
+o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+C:/AlteraPrj/Project2
+Z3 tCvgOpt 0
+vcounter_tb
+!s110 1761374038
+!i10b 1
+!s100 VcH@Ja<Clm`Pi]4HE:?BJ0
+IbYK`8Zk8d>H[z2^;F96F23
+R1
+R0
+w1761373868
+8C:/AlteraPrj/Project2/counter_tb.v
+FC:/AlteraPrj/Project2/counter_tb.v
+L0 6
+R2
+r1
+!s85 0
+31
+!s108 1761374038.000000
+!s107 C:/AlteraPrj/Project2/counter_tb.v|
+!s90 -reportprogress|300|-work|work|C:/AlteraPrj/Project2/counter_tb.v|
+!i113 1
+o-work work
+R3

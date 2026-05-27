@@ -1,0 +1,7 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG364 :"C:\Microchip_Prj\Module3\counter_polarfire\hdl\counter_chain.v":4:7:4:19|Synthesizing module counter_chain in library work.
+@N: CG364 :"C:\Microchip_Prj\Module3\counter_polarfire\hdl\counter.v":4:7:4:20|Synthesizing module counter_simple in library work.
+@N|Running in 64-bit mode
+

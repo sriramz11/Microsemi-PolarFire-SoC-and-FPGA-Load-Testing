@@ -1,0 +1,12 @@
+Selecting top level module Shifter
+@N: CG364 :"C:\Microschip_Prj\2025\prj1\Shifter\hdl\Shifter.v":19:7:19:13|Synthesizing module Shifter in library work.
+Running optimization stage 1 on Shifter .......
+Finished optimization stage 1 on Shifter (CPU Time 0h:00m:00s, Memory Used current: 97MB peak: 98MB)
+Running optimization stage 2 on Shifter .......
+Finished optimization stage 2 on Shifter (CPU Time 0h:00m:00s, Memory Used current: 97MB peak: 98MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\Microschip_Prj\2025\prj1\Shifter\synthesis\synwork\layer0.duruntime
+
+

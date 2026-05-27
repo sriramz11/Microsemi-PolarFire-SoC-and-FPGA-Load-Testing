@@ -1,0 +1,89 @@
+INFO: Reading User SDC file C:\Microchip_Prj\Module3\counter_polarfire\constraint\user.sdc.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool.
+
+No errors or warnings found.
+INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+***** Place and Route Configurations *****
+Timing-driven            : ON
+Power-driven             : OFF
+I/O Register Combining   : OFF
+Global Pins Demotion     : ON
+Driver Replication       : OFF
+High-effort              : OFF
+Repair min-delay         : OFF
+Incremental              : OFF
+Inter-clock optimization : ON
+
+INFO: No User PDC file(s) was specified.
+
+ Running Timing based Global Demotion. 
+        Demoted 0 global pins.
+
+ Timing based Global Demotion completed successfully. 
+
+Running the I/O Bank and Globals Assigner.
+Info:  Globals Assigner found no global involed in the problem.
+Info:  I/O Bank and Globals Assigner identified 0 fixed I/O macros, 19 unfixed I/O macros
+
+I/O Bank and Globals Assigner completed successfully.
+Total time spent in I/O Bank and Globals Assigner: 2 seconds
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Placer V5.0 - 2024.2.0 
+Design: counter_chain                   Started: Sun Oct 26 17:19:44 2025
+
+Initializing Normal-Effort Timing-Driven Placement ...
+Clustering ...
+Placing ...
+Improving placement ...
+End of placement.
+
+Placer Runtime Summary   :
+Clustering (1 pass)      : 19 seconds
+Placement                : 67 seconds
+Improvement              : 281 seconds
+
+Placer completed successfully.
+
+Design: counter_chain                   
+Finished: Sun Oct 26 17:26:37 2025
+Total CPU Time:     00:09:08            Total Elapsed Time: 00:06:53
+Total Memory Usage: 1448.1 Mbytes
+                        o - o - o - o - o - o
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Router 
+Design: C:\Microchip_Prj\Module3\counter_polarfire\designer\counter_chain\counter_chainStarted: Sun Oct 26 17:27:02 2025
+
+
+Router completed successfully.
+
+Design: C:\Microchip_Prj\Module3\counter_polarfire\designer\counter_chain\counter_chain
+Finished: Sun Oct 26 17:27:26 2025
+Total CPU Time:     00:00:34            Total Elapsed Time: 00:00:24
+Total Memory Usage: 1883.1 Mbytes
+                        o - o - o - o - o - o
+
+Resource Usage
++---------------+-------+-------+------------+
+| Type          | Used  | Total | Percentage |
++---------------+-------+-------+------------+
+| 4LUT          | 57103 | 93516 | 61.06      |
+| DFF           | 36801 | 93516 | 39.35      |
+| I/O Register  | 0     | 78    | 0.00       |
+| Logic Element | 57157 | 93516 | 61.12      |
++---------------+-------+-------+------------+
+
+I/O Placement
++--------+-------+------------+
+| Type   | Count | Percentage |
++--------+-------+------------+
+| Locked |  0    | 0.00%      |
+| Placed |  19   | 100.00%    |
++--------+-------+------------+
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Completed writing pin report files.

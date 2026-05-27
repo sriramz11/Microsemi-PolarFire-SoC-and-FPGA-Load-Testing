@@ -1,0 +1,11 @@
+Microchip Technology Inc. - Microchip Libero Software Release v2023.2 (Version 2023.2.0.8)
+
+Date      :  Sat Dec 23 10:31:00 2023
+Project   :  C:\PF_SoC_Discovery_kit_lab_2023.2\PF_SoC
+Component :  Top
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top/Top.v
+

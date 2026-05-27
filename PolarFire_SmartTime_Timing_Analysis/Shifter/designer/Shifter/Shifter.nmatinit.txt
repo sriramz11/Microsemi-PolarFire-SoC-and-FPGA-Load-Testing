@@ -1,0 +1,89 @@
+# Microchip NMAT TXT File
+
+# Version: 2024.2 2024.2.0.13
+
+# Design Name: Shifter 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFireSoC , Die: MPFS025T , Package: FCSG325 , Speed grade: -1 
+
+# Date generated: Sun Oct 12 03:00:01 2025 
+
+
+#
+# I/O constraints
+#
+
+set_io Din Y16
+set_io Qout[0] U20
+set_io Qout[1] U21
+set_io Qout[2] T18
+set_io Qout[3] T17
+set_io Qout[4] V18
+set_io Qout[5] Y19
+set_io Qout[6] B20
+set_io Qout[7] AA18
+set_io Qout[8] B19
+set_io Qout[9] B10
+set_io Qout[10] Y15
+set_io Qout[11] U15
+set_io Qout[12] A10
+set_io Qout[13] V17
+set_io Qout[14] E10
+set_io Qout[15] E21
+set_io clk R18
+set_io enable U17
+set_io reset T19
+
+#
+# Core cell constraints
+#
+
+set_location Qout_Z[9] 46 10
+set_location count[1] 54 10
+set_location Q[11] 59 10
+set_location count[0] 37 10
+set_location count_r[0] 37 9
+set_location Q[1] 47 13
+set_location Q[5] 46 13
+set_location Qout_Z[11] 50 10
+set_location Qout_Z[12] 40 10
+set_location Q[10] 29 10
+set_location Qout_Z[14] 42 10
+set_location count_r[2] 32 9
+set_location Qout_Z[0] 36 13
+set_location Qout_Z[5] 44 13
+set_location ld_reg_or 36 9
+set_location Q[0] 25 10
+set_location Q[7] 30 10
+set_location enable_or 42 9
+set_location Qout_Z[4] 42 13
+set_location ld_reg 36 10
+set_location count[2] 32 10
+set_location Q[3] 45 13
+set_location Qout_Z[2] 40 13
+set_location Qout_Z[10] 47 10
+set_location Q[6] 35 10
+set_location Q[9] 34 10
+set_location Q[14] 58 10
+set_location un1_count_1.CO1 39 12
+set_location Q[13] 53 10
+set_location Qout_Z[1] 45 10
+set_location Qout_Z[6] 38 10
+set_location Q[2] 38 13
+set_location count[3] 52 10
+set_location count_r[1] 54 9
+set_location count_r[3] 43 9
+set_location Q[8] 26 10
+set_location ld_reg7 38 9
+set_location Q[12] 55 10
+set_location Qout_Z[7] 39 10
+set_location Q[15] 57 10
+set_location I_1/U0_RGB1 720 15
+set_location I_1 720 0
+set_location Q[4] 37 13
+set_location Qout_Z[3] 41 10
+set_location Qout_Z[15] 44 10
+set_location Qout_Z[8] 43 10
+set_location Qout_Z[13] 48 10

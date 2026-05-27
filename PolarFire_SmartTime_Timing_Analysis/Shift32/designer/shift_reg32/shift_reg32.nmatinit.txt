@@ -1,0 +1,93 @@
+# Microchip NMAT TXT File
+
+# Version: 2024.2 2024.2.0.13
+
+# Design Name: shift_reg32 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFireSoC , Die: MPFS095T , Package: FCSG325 , Speed grade: -1 
+
+# Date generated: Sun Oct 12 01:27:31 2025 
+
+
+#
+# I/O constraints
+#
+
+set_io CLK R18
+set_io D Y16
+set_io EN U17
+set_io Q[0] U20
+set_io Q[1] U21
+set_io Q[2] T18
+set_io Q[3] T17
+set_io Q[4] V18
+set_io Q[5] Y19
+set_io Q[6] B20
+set_io Q[7] AA18
+set_io Q[8] B19
+set_io Q[9] B10
+set_io Q[10] Y15
+set_io Q[11] U15
+set_io Q[12] A10
+set_io Q[13] V17
+set_io Q[14] E10
+set_io Q[15] E21
+set_io Q[16] C11
+set_io Q[17] G18
+set_io Q[18] E13
+set_io Q[19] A15
+set_io Q[20] B17
+set_io Q[21] V16
+set_io Q[22] W16
+set_io Q[23] B11
+set_io Q[24] V15
+set_io Q[25] F19
+set_io Q[26] F21
+set_io Q[27] B15
+set_io Q[28] B14
+set_io Q[29] F20
+set_io Q[30] W20
+set_io Q[31] AA17
+set_io RST T19
+
+#
+# Core cell constraints
+#
+
+set_location Q_int[5] 1380 103
+set_location Q_int[23] 1381 106
+set_location Q_int[9] 1398 103
+set_location Q_int[25] 1389 106
+set_location Q_int[6] 1399 103
+set_location Q_int[11] 1396 103
+set_location Q_int[17] 1384 103
+set_location Q_int[16] 1383 103
+set_location Q_int[29] 1383 106
+set_location Q_int[13] 1394 103
+set_location Q_int[15] 1392 103
+set_location Q_int[30] 1384 106
+set_location Q_int[20] 1385 103
+set_location Q_int[4] 1389 103
+set_location Q_int[0] 1386 103
+set_location Q_int[19] 1387 103
+set_location Q_int[24] 1385 106
+set_location Q_int[28] 1388 106
+set_location Q_int[22] 1391 106
+set_location Q_int[2] 1388 103
+set_location Q_int[10] 1395 103
+set_location Q_int[3] 1381 103
+set_location Q_int[1] 1390 103
+set_location I_1/U0_RGB1 1597 98
+set_location I_1 1166 0
+set_location Q_int[31] 1387 106
+set_location Q_int[21] 1382 103
+set_location Q_int[14] 1397 103
+set_location Q_int[27] 1386 106
+set_location Q_int[7] 1393 103
+set_location Q_int[26] 1382 106
+set_location Q_int[18] 1391 103
+set_location Q_int[12] 1400 103
+set_location Q_int[8] 1401 103
+set_location I_1/U0_IOBA 1598 215

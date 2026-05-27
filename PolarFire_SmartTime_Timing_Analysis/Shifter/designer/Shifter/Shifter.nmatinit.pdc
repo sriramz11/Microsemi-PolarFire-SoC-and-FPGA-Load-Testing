@@ -1,0 +1,89 @@
+# Microchip Physical design constraints file
+
+# Version: 2024.2 2024.2.0.13
+
+# Design Name: Shifter 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFireSoC , Die: MPFS025T , Package: FCSG325 , Speed grade: -1 
+
+# Date generated: Sun Oct 12 03:00:01 2025 
+
+
+#
+# I/O constraints
+#
+
+set_io -port_name Din -DIRECTION INPUT -pin_name Y16 -fixed false
+set_io -port_name Qout\[0\] -DIRECTION OUTPUT -pin_name U20 -fixed false
+set_io -port_name Qout\[1\] -DIRECTION OUTPUT -pin_name U21 -fixed false
+set_io -port_name Qout\[2\] -DIRECTION OUTPUT -pin_name T18 -fixed false
+set_io -port_name Qout\[3\] -DIRECTION OUTPUT -pin_name T17 -fixed false
+set_io -port_name Qout\[4\] -DIRECTION OUTPUT -pin_name V18 -fixed false
+set_io -port_name Qout\[5\] -DIRECTION OUTPUT -pin_name Y19 -fixed false
+set_io -port_name Qout\[6\] -DIRECTION OUTPUT -pin_name B20 -fixed false
+set_io -port_name Qout\[7\] -DIRECTION OUTPUT -pin_name AA18 -fixed false
+set_io -port_name Qout\[8\] -DIRECTION OUTPUT -pin_name B19 -fixed false
+set_io -port_name Qout\[9\] -DIRECTION OUTPUT -pin_name B10 -fixed false
+set_io -port_name Qout\[10\] -DIRECTION OUTPUT -pin_name Y15 -fixed false
+set_io -port_name Qout\[11\] -DIRECTION OUTPUT -pin_name U15 -fixed false
+set_io -port_name Qout\[12\] -DIRECTION OUTPUT -pin_name A10 -fixed false
+set_io -port_name Qout\[13\] -DIRECTION OUTPUT -pin_name V17 -fixed false
+set_io -port_name Qout\[14\] -DIRECTION OUTPUT -pin_name E10 -fixed false
+set_io -port_name Qout\[15\] -DIRECTION OUTPUT -pin_name E21 -fixed false
+set_io -port_name clk -DIRECTION INPUT -pin_name R18 -fixed false
+set_io -port_name enable -DIRECTION INPUT -pin_name U17 -fixed false
+set_io -port_name reset -DIRECTION INPUT -pin_name T19 -fixed false
+
+#
+# Core cell constraints
+#
+
+set_location -inst_name Qout_Z\[9\] -fixed false -x 46 -y 10
+set_location -inst_name count\[1\] -fixed false -x 54 -y 10
+set_location -inst_name Q\[11\] -fixed false -x 59 -y 10
+set_location -inst_name count\[0\] -fixed false -x 37 -y 10
+set_location -inst_name count_r\[0\] -fixed false -x 37 -y 9
+set_location -inst_name Q\[1\] -fixed false -x 47 -y 13
+set_location -inst_name Q\[5\] -fixed false -x 46 -y 13
+set_location -inst_name Qout_Z\[11\] -fixed false -x 50 -y 10
+set_location -inst_name Qout_Z\[12\] -fixed false -x 40 -y 10
+set_location -inst_name Q\[10\] -fixed false -x 29 -y 10
+set_location -inst_name Qout_Z\[14\] -fixed false -x 42 -y 10
+set_location -inst_name count_r\[2\] -fixed false -x 32 -y 9
+set_location -inst_name Qout_Z\[0\] -fixed false -x 36 -y 13
+set_location -inst_name Qout_Z\[5\] -fixed false -x 44 -y 13
+set_location -inst_name ld_reg_or -fixed false -x 36 -y 9
+set_location -inst_name Q\[0\] -fixed false -x 25 -y 10
+set_location -inst_name Q\[7\] -fixed false -x 30 -y 10
+set_location -inst_name enable_or -fixed false -x 42 -y 9
+set_location -inst_name Qout_Z\[4\] -fixed false -x 42 -y 13
+set_location -inst_name ld_reg -fixed false -x 36 -y 10
+set_location -inst_name count\[2\] -fixed false -x 32 -y 10
+set_location -inst_name Q\[3\] -fixed false -x 45 -y 13
+set_location -inst_name Qout_Z\[2\] -fixed false -x 40 -y 13
+set_location -inst_name Qout_Z\[10\] -fixed false -x 47 -y 10
+set_location -inst_name Q\[6\] -fixed false -x 35 -y 10
+set_location -inst_name Q\[9\] -fixed false -x 34 -y 10
+set_location -inst_name Q\[14\] -fixed false -x 58 -y 10
+set_location -inst_name un1_count_1.CO1 -fixed false -x 39 -y 12
+set_location -inst_name Q\[13\] -fixed false -x 53 -y 10
+set_location -inst_name Qout_Z\[1\] -fixed false -x 45 -y 10
+set_location -inst_name Qout_Z\[6\] -fixed false -x 38 -y 10
+set_location -inst_name Q\[2\] -fixed false -x 38 -y 13
+set_location -inst_name count\[3\] -fixed false -x 52 -y 10
+set_location -inst_name count_r\[1\] -fixed false -x 54 -y 9
+set_location -inst_name count_r\[3\] -fixed false -x 43 -y 9
+set_location -inst_name Q\[8\] -fixed false -x 26 -y 10
+set_location -inst_name ld_reg7 -fixed false -x 38 -y 9
+set_location -inst_name Q\[12\] -fixed false -x 55 -y 10
+set_location -inst_name Qout_Z\[7\] -fixed false -x 39 -y 10
+set_location -inst_name Q\[15\] -fixed false -x 57 -y 10
+set_location -inst_name I_1/U0_RGB1 -fixed false -x 720 -y 15
+set_location -inst_name I_1 -fixed false -x 720 -y 0
+set_location -inst_name Q\[4\] -fixed false -x 37 -y 13
+set_location -inst_name Qout_Z\[3\] -fixed false -x 41 -y 10
+set_location -inst_name Qout_Z\[15\] -fixed false -x 44 -y 10
+set_location -inst_name Qout_Z\[8\] -fixed false -x 43 -y 10
+set_location -inst_name Qout_Z\[13\] -fixed false -x 48 -y 10

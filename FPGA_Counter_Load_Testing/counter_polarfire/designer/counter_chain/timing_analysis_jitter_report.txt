@@ -1,0 +1,14 @@
+Jitter Estimation Report
+========================
+
+Date           : Sun Oct 26 18:06:30 2025
+Libero version : 2024.2.0.13
+Design         : counter_chain
+Family         : PolarFireSoC
+Die            : MPFS095T
+Speed grade    : -1
+Data state     : Production
+All jitter values are peak-to-peak
+
+
+No clock constraints.

@@ -1,0 +1,16 @@
+Software Version: 2024.1.0.3
+Opened 'C:\PF_SoC_Discovery_kit_lab_2024.1\PF_SoC\PF_SoC\designer\Top\Top_fp\Top.pro'
+PDB file 'C:\PF_SoC_Discovery_kit_lab_2024.1\PF_SoC\PF_SoC\designer\Top\Top.pdb' has been loaded successfully.
+DESIGN : Top;  CHECKSUM : D11A;  PDB_VERSION : 1.9
+Info: Programming Interface selected is JTAG.
+File/Folder 'C:\PF_SoC_Discovery_kit_lab_2024.1\PF_SoC\PF_SoC\designer\Top\Top.ppd' will be overwritten.
+Successfully exported PPD file for currently secured device: 'C:\PF_SoC_Discovery_kit_lab_2024.1\PF_SoC\PF_SoC\designer\Top\Top.ppd'; file programs sNVM and eNVM.
+BITS component bitstream digest: 25295f0d1d592a90b333e26e85149708208e9f8e8bc18f6c77bd62f8ad7a6866
+eNVM component bitstream digest: 2ea7c18ac39aa0168d08c51e64ed9bbefd5b4e27f28342ee9ff40479529af63d
+sNVM component bitstream digest: fb8994bd7d2ab270956f3257e634f776578f7fa6a4139c6d87f5a04034ec4acc
+EOB component bitstream digest: 55b852781b9995a44c939b64e441ae2724b96f99c8f4fb9a141cfc9842c4b0e3
+Entire bitstream digest: 202c54a0d3e3ab9a0b4abc3ee688240ec3d524226434808fa92d835681da1749
+Finished: Tue Jun 04 17:05:47 2024 (Elapsed time 00:00:02)
+
+Project saved.
+Project closed.

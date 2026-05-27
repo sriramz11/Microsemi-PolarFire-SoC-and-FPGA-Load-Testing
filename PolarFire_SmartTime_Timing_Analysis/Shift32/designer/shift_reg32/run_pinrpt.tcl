@@ -1,0 +1,11 @@
+DESIGN=shift_reg32
+DESDIR=C:\Microschip_Prj\2025\prj1\Shift32\designer\shift_reg32
+TARGET_DIR=C:\Microschip_Prj\2025\prj1\Shift32\designer\shift_reg32
+FAM=PolarFireSoC
+DIE=PA5SOC095T
+PACKAGE=fcsg325
+PINRPT_BY_NAME=1
+PINRPT_BY_NUMBER=1
+PINRPT_BOARDLAYOUT=1
+BANK_REPORT=1
+IOREG_REPORT=1

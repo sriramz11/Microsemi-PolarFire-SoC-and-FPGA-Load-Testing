@@ -1,0 +1,93 @@
+INFO: Reading User SDC file C:\Microschip_Prj\2025\prj1\Shift32\constraint\user.sdc.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool.
+
+No errors or warnings found.
+INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+***** Place and Route Configurations *****
+Timing-driven            : ON
+Power-driven             : OFF
+I/O Register Combining   : ON
+Global Pins Demotion     : ON
+Driver Replication       : OFF
+High-effort              : OFF
+Repair min-delay         : ON
+Incremental              : OFF
+Inter-clock optimization : ON
+
+INFO: Reading User PDC file C:\Microschip_Prj\2025\prj1\Shift32\constraint\io\user.pdc. 0 error(s) and 0 warning(s)
+
+ Running Timing based Global Demotion. 
+        Demoted 0 global pins.
+
+ Timing based Global Demotion completed successfully. 
+
+Running the I/O Bank and Globals Assigner.
+Info:  Globals Assigner found no global involed in the problem.
+Info:  I/O Bank and Globals Assigner identified 36 fixed I/O macros, 0 unfixed I/O macros
+
+I/O Bank and Globals Assigner completed successfully.
+Total time spent in I/O Bank and Globals Assigner: 0 seconds
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Placer V5.0 - 2024.2.0 
+Design: shift_reg32                     Started: Sun Oct 12 01:26:06 2025
+
+Initializing Normal-Effort Timing-Driven Placement ...
+Clustering ...
+Placing ...
+Improving placement ...
+End of placement.
+
+Placer Runtime Summary   :
+Clustering (1 pass)      : 0 seconds
+Placement                : 2 seconds
+Improvement              : 0 seconds
+
+Placer completed successfully.
+
+Design: shift_reg32                     
+Finished: Sun Oct 12 01:27:00 2025
+Total CPU Time:     00:00:49            Total Elapsed Time: 00:00:54
+Total Memory Usage: 872.5 Mbytes
+                        o - o - o - o - o - o
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Router 
+Design: C:\Microschip_Prj\2025\prj1\Shift32\designer\shift_reg32\shift_reg32Started: Sun Oct 12 01:27:08 2025
+
+
+Router completed successfully.
+
+Design: C:\Microschip_Prj\2025\prj1\Shift32\designer\shift_reg32\shift_reg32
+Finished: Sun Oct 12 01:27:31 2025
+Total CPU Time:     00:00:22            Total Elapsed Time: 00:00:23
+Total Memory Usage: 1753.5 Mbytes
+                        o - o - o - o - o - o
+
+Info: Iteration 1:
+  Worst minimum delay slack: 
+  Total violating paths eligible for improvement: 0
+  Total violating paths improved: 0
+Resource Usage
++---------------+------+-------+------------+
+| Type          | Used | Total | Percentage |
++---------------+------+-------+------------+
+| 4LUT          | 0    | 93516 | 0.00       |
+| DFF           | 32   | 93516 | 0.03       |
+| I/O Register  | 0    | 78    | 0.00       |
+| Logic Element | 32   | 93516 | 0.03       |
++---------------+------+-------+------------+
+
+I/O Placement
++--------+-------+------------+
+| Type   | Count | Percentage |
++--------+-------+------------+
+| Locked |  36   | 100.00%    |
+| Placed |  0    | 0.00%      |
++--------+-------+------------+
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Completed writing pin report files.

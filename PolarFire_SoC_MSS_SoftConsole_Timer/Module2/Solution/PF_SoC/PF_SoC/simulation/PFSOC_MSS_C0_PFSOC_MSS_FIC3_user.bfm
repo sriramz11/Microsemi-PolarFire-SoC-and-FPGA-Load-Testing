@@ -1,0 +1,160 @@
+
+#===========================================================
+# Enter your BFM commands in this file.                     
+#                                                           
+# Syntax:                                                   
+# -------                                                   
+#                                                           
+# memmap    resource_name base_address;                     
+#                                                           
+# write     width resource_name byte_offset data;           
+# read      width resource_name byte_offset;                
+# readcheck width resource_name byte_offset data; 
+# Revision History
+# -----------------
+# Date: November 30, 2020
+# Revision: 1.0
+# Author:   Tim McCarthy          
+# 
+#===========================================================
+# This file is used to access the CoreTimer perhipheral attached to FIC3
+#===========================================================
+
+#-----------------------------------------------------------
+# DEFINE VARIABLES
+#-----------------------------------------------------------
+memmap TIMER    0x40000000;
+#-----------------------------------------------------------
+# DEFINE CONSTANTS
+#----------------------------------------------------------- 
+constant R_timerload          0x00
+constant R_timervalue         0x04
+constant R_timercontrol       0x08
+constant R_timerprescale      0x0C
+constant R_timerintclr        0x10
+constant R_timerris           0x14
+constant R_timermis           0x18       
+
+procedure main;
+
+#-----------------------------------------------------------
+# START of BFM
+#-----------------------------------------------------------
+print "****************************************************************"
+print "MESSAGE:  START BFM file 'PFSOC_MSS_C0_PFSOC_MSS_FIC3_user.bfm' to access FIC_3" 
+print "****************************************************************"
+
+#-----------------------------------------------------------
+# REDEFINE Bus TimeOut to 10,000 clocks
+#-----------------------------------------------------------
+print " "
+print "****************************************************************"
+print "MESSAGE:  REDEFINE the BFM Bus TimeOut period to 10,000 clocks"
+print "****************************************************************"
+print " "
+# Re-define timeout
+#    timeout default is 512 clocks
+#    timeout here is expanded to 10,000 clocks, to allow for longer wait time
+timeout 10000;
+
+#-----------------------------------------------------------
+# WAIT until RESET is stable, then start BFM
+#-----------------------------------------------------------
+print " "
+print "****************************************************************"
+print "MESSAGE:  WAIT until 4 us to START 1st bus transaction"
+print "****************************************************************"
+print " "
+#
+# WAIT until simulation time is 4 us
+#      (Note: Since we see HRESET is released at 1155.535ns, if we wait approx 275 clocks at 10ns,
+#             the simulation time will be approx 4 us).
+wait 275;
+#
+
+#-----------------------------------------------------------
+# SPECIAL READ for BFM Usage in LiberoSOCv12p5
+#-----------------------------------------------------------
+#    LiberoSOC v12p5 release notes, page 19, under category SIMULATION says the
+#    note below, so this 1 64-bit BFM commands is added to the USER BFM files
+#    that only use 32-bit BFM commands.
+#
+#      ---------------------------note from LiberoSOCv12p5 release notes ------------------------
+#      The PFSoC simulation supports all existing BFM commands. However, when the BFM has only 32-
+#      bit data commands, such as “write” and “read”, it causes the simulation to fail.
+#      Workaround: At the beginning of the BFM, add one mock (dummy) 64-bit command first. For
+#      example:
+#      read64 w 0x00000000 0x0 0xA0A1A2A3 0xB0B1B2B3
+#      -------------------------------------------------------------------------------------------
+#
+#-----------------------------------------------------------
+print " "
+print "****************************************************************"
+print "MESSAGE:   SPECIAL dummy BFM 64-bit BFM Read command to satisfy the Libero SoC v12.5 software."
+print "****************************************************************"
+print " "
+read64 w 0x40000000 0x0;
+
+#-----------------------------------------------------------
+# TEST CoreTimer
+#-----------------------------------------------------------
+print " "
+print "****************************************************************"
+print "MESSAGE:   Configure CoreTimer in Continuous Mode"
+print "****************************************************************"
+print " "
+
+    print "Set the prescaler to divide by 8"
+    write w timer R_timerprescale 0x2
+    
+    print "Set the timer to continuous mode and enable it"
+    write w timer R_timercontrol 0x3
+        print "Load 4 as decrement value. Generates an interrupt every 5 prescaler cycles"
+        print "5 * 8 * 10ns = 400ns period between interrupts" 
+    write w timer R_timerload 0x4
+    call service_int
+    print "Disable the timer"
+    write w timer R_timercontrol 0x2
+    wait 100
+return
+
+###############################################################################
+procedure clear_int
+    print "Wait for interrupt assertion"
+    pollbit w timer R_timerris 33 1
+    print "Clear the interrupt by writing to the Interrupt clear register "
+    write w timer R_timerintclr 0x1
+    wait 2
+    
+    print "Interrupt cleared"
+return
+
+################################################################################
+procedure service_int
+    int interrupt_cnt
+    
+    set interrupt_cnt 8
+    while interrupt_cnt
+        ioclrbit 0
+        call clear_int ## This function only returns when an interrupt has been received and cleared
+        iosetbit 0
+        set interrupt_cnt interrupt_cnt - 0x1
+        print "Interrupt Count %08x" interrupt_cnt
+        if interrupt_cnt == 7
+            print "Disable the timer for 100 PCLK cycles (1 microsecond)" 
+            write w timer R_timercontrol 0x2
+            wait 100
+            print "Re-enable the timer"
+            write w timer R_timercontrol 0x3
+        else
+            if interrupt_cnt == 3
+                print "Disable the TIMINT interrupt for 100 PCLK cycles (1 microsecond)"
+                write w timer R_timercontrol 0x1
+                wait 100
+                print "Re-enable the TIMINT interrupt"
+                write w timer R_timercontrol 0x3
+            endif
+        endif
+    endwhile
+return
+

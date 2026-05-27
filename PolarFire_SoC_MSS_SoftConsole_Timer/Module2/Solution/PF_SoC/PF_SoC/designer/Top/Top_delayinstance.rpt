@@ -1,0 +1,20 @@
+********************************************************************
+Delay Instance Report - Date: Sat Dec 23 10:48:45 2023
+Product: Designer
+Release: v2023.2
+Version: 2023.2.0.8
+Design Name: Top
+Family: PolarFireSoC
+Die: MPFS095T
+Package: FCSG325
+********************************************************************
+
+Microchip Technology Inc. - Microchip Libero Software Release v2023.2 (Version 2023.2.0.8)
+
+
++-----------+------------------------------------------+-------------+-------------+-----------------+-----------+
+| Type      | Instance Name                            | Param Name  | Delay Value | PDC Option Name | Editable? |
++-----------+------------------------------------------+-------------+-------------+-----------------+-----------+
+| PLL_DELAY | PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_DELAY | CDELAY0_SEL | 0           | DELAY           | No        |
++-----------+------------------------------------------+-------------+-------------+-----------------+-----------+
+

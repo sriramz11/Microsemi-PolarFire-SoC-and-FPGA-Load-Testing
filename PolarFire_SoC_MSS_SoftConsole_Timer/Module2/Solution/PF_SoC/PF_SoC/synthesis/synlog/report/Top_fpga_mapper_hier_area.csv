@@ -1,0 +1,16 @@
+
+. Module name, SLE, CFG, ARI1, BUFFER, MACC_PA, RAM1K20, RAM64X12, GLOBAL, IO
+. Top, 134, 135, 43, 0, 0, 0, 0, 2, 14
+.	. CORERESET_PF_C0, 16, 1, 0, 0, 0, 0, 0, 0, 0
+.	.	. CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF, 16, 1, 0, 0, 0, 0, 0, 0, 0
+.	. CoreAPB3_C0, 0, 2, 0, 0, 0, 0, 0, 0, 0
+.	.	. CoreAPB3_Z1, 0, 2, 0, 0, 0, 0, 0, 0, 0
+.	. CoreTimer_C0, 118, 132, 43, 0, 0, 0, 0, 0, 0
+.	.	. CoreTimer_32s_1s_19s_0s, 118, 132, 43, 0, 0, 0, 0, 0, 0
+.	. PFSOC_INIT_MONITOR_C0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+.	.	. PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR, 0, 0, 0, 0, 0, 0, 0, 0, 0
+.	. PFSOC_MSS_C0, 0, 0, 0, 0, 0, 0, 0, 0, 5
+.	. PF_CCC_C0, 0, 0, 0, 0, 0, 0, 0, 1, 0
+.	.	. PF_CCC_C0_PF_CCC_C0_0_PF_CCC, 0, 0, 0, 0, 0, 0, 0, 1, 0
+.	. PF_OSC_C0, 0, 0, 0, 0, 0, 0, 0, 1, 0
+.	.	. PF_OSC_C0_PF_OSC_C0_0_PF_OSC, 0, 0, 0, 0, 0, 0, 0, 1, 0

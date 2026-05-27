@@ -1,0 +1,2030 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<?xml-stylesheet href="rptstyle.xsl" type="text/xsl" ?>
+<doc>
+<title>Timing Multi Corner Report Max Delay Analysis
+</title>
+<text>SmartTime Version 2024.2.0.13</text>
+<text>Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)</text>
+<text>Date: Sun Oct 26 18:09:12 2025
+</text>
+<table>
+<header>
+</header>
+<row>
+ <cell>Design</cell>
+ <cell>counter_chain</cell>
+</row>
+<row>
+ <cell>Family</cell>
+ <cell>PolarFireSoC</cell>
+</row>
+<row>
+ <cell>Die</cell>
+ <cell>MPFS095T</cell>
+</row>
+<row>
+ <cell>Package</cell>
+ <cell>FCSG325</cell>
+</row>
+<row>
+ <cell>Temperature Range</cell>
+ <cell>0 - 100 C</cell>
+</row>
+<row>
+ <cell>Voltage Range</cell>
+ <cell>0.97 - 1.03 V</cell>
+</row>
+<row>
+ <cell>Speed Grade</cell>
+ <cell>-1</cell>
+</row>
+<row>
+ <cell>Design State</cell>
+ <cell>Post-Layout</cell>
+</row>
+<row>
+ <cell>Data source</cell>
+ <cell>Production</cell>
+</row>
+<row>
+ <cell>Multi Corner Report Operating Conditions</cell>
+ <cell>slow_lv_lt,fast_hv_lt,slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section>
+<name>Summary</name>
+<table>
+<header>
+ <cell>Clock Domain</cell>
+ <cell>Required Period (ns)</cell>
+ <cell>Required Frequency (MHz)</cell>
+ <cell>Worst Slack (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>CLK_IN</cell>
+ <cell>N/A</cell>
+ <cell>N/A</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+</table>
+<text></text>
+<table>
+<header>
+ <cell></cell>
+ <cell>Worst Slack (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Input to Output</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+</table>
+</section>
+<section>
+<name>Clock Domain CLK_IN</name>
+<text></text>
+<section>
+<name>SET Register to Register</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Setup (ns)</cell>
+ <cell>Minimum Period (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q[6]:CLK</cell>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell>10.375</cell>
+ <cell></cell>
+ <cell>13.487</cell>
+ <cell></cell>
+ <cell>0.136</cell>
+ <cell>10.631</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>counter_gen_block[731].U_Counter_Inst/Q[9]:CLK</cell>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell>10.393</cell>
+ <cell></cell>
+ <cell>13.484</cell>
+ <cell></cell>
+ <cell>0.136</cell>
+ <cell>10.628</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>counter_gen_block[567].U_Counter_Inst/Q[12]:CLK</cell>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell>10.409</cell>
+ <cell></cell>
+ <cell>13.483</cell>
+ <cell></cell>
+ <cell>0.136</cell>
+ <cell>10.627</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>counter_gen_block[639].U_Counter_Inst/Q[11]:CLK</cell>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell>10.364</cell>
+ <cell></cell>
+ <cell>13.477</cell>
+ <cell></cell>
+ <cell>0.136</cell>
+ <cell>10.621</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>counter_gen_block[777].U_Counter_Inst/Q[10]:CLK</cell>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell>10.338</cell>
+ <cell></cell>
+ <cell>13.471</cell>
+ <cell></cell>
+ <cell>0.136</cell>
+ <cell>10.615</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: counter_gen_block[569].U_Counter_Inst/Q[6]:CLK</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>13.487</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:PAD</cell>
+ <cell>net</cell>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOPAD_IN</cell>
+ <cell>+</cell>
+ <cell>1.322</cell>
+ <cell>1.322</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf/YIN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.298</cell>
+ <cell>1.620</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.243</cell>
+ <cell>1.863</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.155</cell>
+ <cell>2.018</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.165</cell>
+ <cell>2.183</cell>
+ <cell>8</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB17:A</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.405</cell>
+ <cell>2.588</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB17:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.058</cell>
+ <cell>2.646</cell>
+ <cell>1653</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q[6]:CLK</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_RGB1_RGB17_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.466</cell>
+ <cell>3.112</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q[6]:Q</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>+</cell>
+ <cell>0.201</cell>
+ <cell>3.313</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_11:B</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q_Z[6]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.399</cell>
+ <cell>3.712</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_11:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.238</cell>
+ <cell>3.950</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_x:A</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_11_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.233</cell>
+ <cell>4.183</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_x:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG3</cell>
+ <cell>+</cell>
+ <cell>0.135</cell>
+ <cell>4.318</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4_19:B</cell>
+ <cell>net</cell>
+ <cell>TC_14_x_33</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.146</cell>
+ <cell>4.464</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4_19:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.171</cell>
+ <cell>4.635</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4:D</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_575__U_Counter_Inst_TC_m6_0_a2_4_19</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.076</cell>
+ <cell>4.711</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.135</cell>
+ <cell>4.846</cell>
+ <cell>7</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[787].U_Counter_Inst/TC_m6_0_a2_0_25:D</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_575__U_Counter_Inst_TC_m6_0_a2_4</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.927</cell>
+ <cell>5.773</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[787].U_Counter_Inst/TC_m6_0_a2_0_25:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.078</cell>
+ <cell>5.851</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[819].U_Counter_Inst/TC_m6_0_a2_4_1_4:A</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_787__U_Counter_Inst_TC_m6_0_a2_0_25</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.158</cell>
+ <cell>6.009</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[819].U_Counter_Inst/TC_m6_0_a2_4_1_4:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.157</cell>
+ <cell>6.166</cell>
+ <cell>3</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[819].U_Counter_Inst/TC_m6_0_a2_4:C</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_819__U_Counter_Inst_TC_m6_0_a2_4_1_0</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.720</cell>
+ <cell>7.886</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[819].U_Counter_Inst/TC_m6_0_a2_4:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.050</cell>
+ <cell>7.936</cell>
+ <cell>19</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/TC_sx:C</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_1088__U_Counter_Inst_TC_15_1_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.653</cell>
+ <cell>8.589</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/TC_sx:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.073</cell>
+ <cell>8.662</cell>
+ <cell>1</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/TC:A</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[1088].U_Counter_Inst/TC_sx_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.127</cell>
+ <cell>8.789</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG3</cell>
+ <cell>+</cell>
+ <cell>0.071</cell>
+ <cell>8.860</cell>
+ <cell>16</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1168].U_Counter_Inst/TC:C</cell>
+ <cell>net</cell>
+ <cell>tc_wire[1088]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>2.306</cell>
+ <cell>11.166</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1168].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.053</cell>
+ <cell>11.219</cell>
+ <cell>5</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1195].U_Counter_Inst/TC:B</cell>
+ <cell>net</cell>
+ <cell>tc_wire[1168]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.806</cell>
+ <cell>12.025</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1195].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.078</cell>
+ <cell>12.103</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1198].U_Counter_Inst/TC:B</cell>
+ <cell>net</cell>
+ <cell>tc_wire[1195]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.144</cell>
+ <cell>12.247</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1198].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.078</cell>
+ <cell>12.325</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1201].U_Counter_Inst/TC:B</cell>
+ <cell>net</cell>
+ <cell>tc_wire[1198]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.141</cell>
+ <cell>12.466</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1201].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.078</cell>
+ <cell>12.544</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q_or[15]:A</cell>
+ <cell>net</cell>
+ <cell>tc_wire[1201]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.120</cell>
+ <cell>12.664</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q_or[15]:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG2</cell>
+ <cell>+</cell>
+ <cell>0.078</cell>
+ <cell>12.742</cell>
+ <cell>16</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q_or_1087[15]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.745</cell>
+ <cell>13.487</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>13.487</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:PAD</cell>
+ <cell>net</cell>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOPAD_IN</cell>
+ <cell>+</cell>
+ <cell>1.145</cell>
+ <cell>N/C</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf/YIN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.271</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.211</cell>
+ <cell>N/C</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_GB0:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.141</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_GB0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.151</cell>
+ <cell>N/C</cell>
+ <cell>16</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB1:A</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_gbs_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.376</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.052</cell>
+ <cell>N/C</cell>
+ <cell>1375</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:CLK</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_RGB1_RGB1_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.395</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>clock reconvergence pessimism</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.250</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>counter_gen_block[1202].U_Counter_Inst/Q[15]:EN</cell>
+ <cell>Library setup time</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>-</cell>
+ <cell>0.136</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET External Setup</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Setup (ns)</cell>
+ <cell>External Setup (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>RESET_N</cell>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[8]:EN</cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>0.128</cell>
+ <cell>1.881</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>RESET_N</cell>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[6]:EN</cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>0.128</cell>
+ <cell>1.881</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>RESET_N</cell>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[4]:EN</cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>0.128</cell>
+ <cell>1.881</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>RESET_N</cell>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[2]:EN</cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>0.128</cell>
+ <cell>1.881</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>RESET_N</cell>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[0]:EN</cell>
+ <cell>4.532</cell>
+ <cell></cell>
+ <cell>4.532</cell>
+ <cell></cell>
+ <cell>0.128</cell>
+ <cell>1.880</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: RESET_N</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: counter_gen_block[1088].U_Counter_Inst/Q[8]:EN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>RESET_N</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>RESET_N_ibuf/U_IOPAD:PAD</cell>
+ <cell>net</cell>
+ <cell>RESET_N</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>RESET_N_ibuf/U_IOPAD:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOPAD_IN</cell>
+ <cell>+</cell>
+ <cell>1.322</cell>
+ <cell>1.322</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_2/U0_IOBA:A</cell>
+ <cell>net</cell>
+ <cell>RESET_N_ibuf/YIN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.278</cell>
+ <cell>1.600</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_2/U0_IOBA:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.243</cell>
+ <cell>1.843</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_2/U0_GB0:A</cell>
+ <cell>net</cell>
+ <cell>RESET_N_ibuf_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.144</cell>
+ <cell>1.987</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_2/U0_GB0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.164</cell>
+ <cell>2.151</cell>
+ <cell>16</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_2/U0_RGB1_RGB18:A</cell>
+ <cell>net</cell>
+ <cell>I_2/U0_gbs_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.395</cell>
+ <cell>2.546</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_2/U0_RGB1_RGB18:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.058</cell>
+ <cell>2.604</cell>
+ <cell>1806</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q_or[15]:B</cell>
+ <cell>net</cell>
+ <cell>I_2/U0_RGB1_RGB18_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.491</cell>
+ <cell>3.095</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q_or[15]:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG2</cell>
+ <cell>+</cell>
+ <cell>0.090</cell>
+ <cell>3.185</cell>
+ <cell>16</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[8]:EN</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q_or_1187[15]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.348</cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4.533</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:PAD</cell>
+ <cell>net</cell>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOPAD_IN</cell>
+ <cell>+</cell>
+ <cell>1.145</cell>
+ <cell>N/C</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf/YIN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.271</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.211</cell>
+ <cell>N/C</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_GB0:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.141</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_GB0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.151</cell>
+ <cell>N/C</cell>
+ <cell>16</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB12:A</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_gbs_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.371</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB12:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.052</cell>
+ <cell>N/C</cell>
+ <cell>1712</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[8]:CLK</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_RGB1_RGB12_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.438</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/Q[8]:EN</cell>
+ <cell>Library setup time</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>-</cell>
+ <cell>0.128</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET Clock to Output</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Clock to Out (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q[6]:CLK</cell>
+ <cell>LAST_TC</cell>
+ <cell>15.191</cell>
+ <cell></cell>
+ <cell>18.303</cell>
+ <cell></cell>
+ <cell>18.303</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>counter_gen_block[567].U_Counter_Inst/Q[12]:CLK</cell>
+ <cell>LAST_TC</cell>
+ <cell>15.225</cell>
+ <cell></cell>
+ <cell>18.299</cell>
+ <cell></cell>
+ <cell>18.299</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>counter_gen_block[639].U_Counter_Inst/Q[11]:CLK</cell>
+ <cell>LAST_TC</cell>
+ <cell>15.180</cell>
+ <cell></cell>
+ <cell>18.293</cell>
+ <cell></cell>
+ <cell>18.293</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>counter_gen_block[777].U_Counter_Inst/Q[10]:CLK</cell>
+ <cell>LAST_TC</cell>
+ <cell>15.154</cell>
+ <cell></cell>
+ <cell>18.287</cell>
+ <cell></cell>
+ <cell>18.287</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>counter_gen_block[570].U_Counter_Inst/Q[6]:CLK</cell>
+ <cell>LAST_TC</cell>
+ <cell>15.202</cell>
+ <cell></cell>
+ <cell>18.286</cell>
+ <cell></cell>
+ <cell>18.286</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: counter_gen_block[569].U_Counter_Inst/Q[6]:CLK</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: LAST_TC</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>18.303</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:PAD</cell>
+ <cell>net</cell>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CLK_IN_ibuf/U_IOPAD:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOPAD_IN</cell>
+ <cell>+</cell>
+ <cell>1.322</cell>
+ <cell>1.322</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf/YIN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.298</cell>
+ <cell>1.620</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_IOBA:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.243</cell>
+ <cell>1.863</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1:A</cell>
+ <cell>net</cell>
+ <cell>CLK_IN_ibuf_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.155</cell>
+ <cell>2.018</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.165</cell>
+ <cell>2.183</cell>
+ <cell>8</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB17:A</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.405</cell>
+ <cell>2.588</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>I_1/U0_RGB1_RGB17:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.058</cell>
+ <cell>2.646</cell>
+ <cell>1653</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q[6]:CLK</cell>
+ <cell>net</cell>
+ <cell>I_1/U0_RGB1_RGB17_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.466</cell>
+ <cell>3.112</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q[6]:Q</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>+</cell>
+ <cell>0.201</cell>
+ <cell>3.313</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_11:B</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[569].U_Counter_Inst/Q_Z[6]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.399</cell>
+ <cell>3.712</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_11:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.238</cell>
+ <cell>3.950</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_x:A</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_11_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.233</cell>
+ <cell>4.183</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[569].U_Counter_Inst/TC_14_x:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG3</cell>
+ <cell>+</cell>
+ <cell>0.135</cell>
+ <cell>4.318</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4_19:B</cell>
+ <cell>net</cell>
+ <cell>TC_14_x_33</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.146</cell>
+ <cell>4.464</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4_19:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.171</cell>
+ <cell>4.635</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4:D</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_575__U_Counter_Inst_TC_m6_0_a2_4_19</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.076</cell>
+ <cell>4.711</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[575].U_Counter_Inst/TC_m6_0_a2_4:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.135</cell>
+ <cell>4.846</cell>
+ <cell>7</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[787].U_Counter_Inst/TC_m6_0_a2_0_25:D</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_575__U_Counter_Inst_TC_m6_0_a2_4</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.927</cell>
+ <cell>5.773</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[787].U_Counter_Inst/TC_m6_0_a2_0_25:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.078</cell>
+ <cell>5.851</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[819].U_Counter_Inst/TC_m6_0_a2_4_1_4:A</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_787__U_Counter_Inst_TC_m6_0_a2_0_25</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.158</cell>
+ <cell>6.009</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[819].U_Counter_Inst/TC_m6_0_a2_4_1_4:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.157</cell>
+ <cell>6.166</cell>
+ <cell>3</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/TC_15_sx_3:C</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_819__U_Counter_Inst_TC_m6_0_a2_4_1_0</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.568</cell>
+ <cell>7.734</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1088].U_Counter_Inst/TC_15_sx_3:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.052</cell>
+ <cell>7.786</cell>
+ <cell>2</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1089].U_Counter_Inst/Q_cry_cy[0]:A</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block_1088__U_Counter_Inst_TC_15_sx_3</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.340</cell>
+ <cell>9.126</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1089].U_Counter_Inst/Q_cry_cy[0]:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ARI1_CC</cell>
+ <cell>+</cell>
+ <cell>0.050</cell>
+ <cell>9.176</cell>
+ <cell>32</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1907].U_Counter_Inst/TC_m6_0_a2_5:C</cell>
+ <cell>net</cell>
+ <cell>Q_cry_cy_Y_85[0]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.485</cell>
+ <cell>10.661</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[1907].U_Counter_Inst/TC_m6_0_a2_5:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.053</cell>
+ <cell>10.714</cell>
+ <cell>13</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2265].U_Counter_Inst/TC:D</cell>
+ <cell>net</cell>
+ <cell>tc_wire[1907]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.587</cell>
+ <cell>11.301</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2265].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.053</cell>
+ <cell>11.354</cell>
+ <cell>12</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2297].U_Counter_Inst/TC:C</cell>
+ <cell>net</cell>
+ <cell>tc_wire[2265]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.990</cell>
+ <cell>12.344</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2297].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.053</cell>
+ <cell>12.397</cell>
+ <cell>2</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2299].U_Counter_Inst/TC_13:A</cell>
+ <cell>net</cell>
+ <cell>tc_wire[2297]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.226</cell>
+ <cell>12.623</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2299].U_Counter_Inst/TC_13:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG3</cell>
+ <cell>+</cell>
+ <cell>0.053</cell>
+ <cell>12.676</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2299].U_Counter_Inst/TC:A</cell>
+ <cell>net</cell>
+ <cell>counter_gen_block[2299].U_Counter_Inst/TC_13_Z</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.160</cell>
+ <cell>12.836</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>counter_gen_block[2299].U_Counter_Inst/TC:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.200</cell>
+ <cell>13.036</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>LAST_TC_obuf/U_IOTRI:D</cell>
+ <cell>net</cell>
+ <cell>LAST_TC_c</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.334</cell>
+ <cell>14.370</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>LAST_TC_obuf/U_IOTRI:DOUT</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOTRI_OB_EB</cell>
+ <cell>+</cell>
+ <cell>0.753</cell>
+ <cell>15.123</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>LAST_TC_obuf/U_IOPAD:D</cell>
+ <cell>net</cell>
+ <cell>LAST_TC_obuf/DOUT</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>15.123</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>LAST_TC_obuf/U_IOPAD:PAD</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOPAD_TRI</cell>
+ <cell>+</cell>
+ <cell>3.180</cell>
+ <cell>18.303</cell>
+ <cell>0</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>LAST_TC</cell>
+ <cell>net</cell>
+ <cell>LAST_TC</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>18.303</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>18.303</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CLK_IN</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>LAST_TC</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET Register to Asynchronous</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET External Recovery</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Asynchronous to Register</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Path Set Pin to Pin</name>
+<section>
+<name>SET Input to Output</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Path Set User Sets</name>
+</section>
+</doc>

@@ -1,0 +1,327 @@
+# Microchip NMAT TXT File
+
+# Version: 2023.2 2023.2.0.8
+
+# Design Name: Top 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFireSoC , Die: MPFS095T , Package: FCSG325 , Speed grade: -1 
+
+# Date generated: Sat Dec 23 10:48:45 2023 
+
+
+#
+# I/O constraints
+#
+
+set_io EXT_RST_N T19
+set_io GPIO_2_F2M_30 U18
+set_io GPIO_2_F2M_31 U17
+set_io GPIO_2_M2F_16 T18
+set_io GPIO_2_M2F_17 V17
+set_io GPIO_2_M2F_18 U20
+set_io GPIO_2_M2F_19 U21
+set_io MMUART_1_RXD F2
+set_io MMUART_1_TXD F4
+set_io MMUART_2_RXD_F2M W21
+set_io MMUART_2_TXD_M2F Y21
+set_io MMUART_4_RXD G2
+set_io MMUART_4_TXD H4
+set_io REFCLK P5
+set_io REFCLK_N P4
+
+#
+# Core cell constraints
+#
+
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[21] 763 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/DataOut_2_sqmuxa 751 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[9] 751 109
+set_location PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1 726 123
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[5] 750 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[8] 767 100
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_0 783 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_13 752 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[1] 752 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[5] 750 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_1_2 741 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/DataOut_0_sqmuxa 754 117
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_4 790 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_27 753 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[3] 734 96
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_2 789 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[9] 748 109
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_12 746 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI73GC[31] 753 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/LoadEnReg 742 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI62GC[30] 751 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[20] 754 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[2] 744 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNID7EC[19] 753 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI4UDC[10] 746 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[14] 750 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI93EC[15] 749 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI50FC[20] 754 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv_0[1] 750 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[5] 760 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[12] 769 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[10] 745 111
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_7 787 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_16 756 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[27] 756 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/CountIsZeroReg 760 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[8] 766 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[15] 754 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[18] 747 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_iv 753 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_17 759 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[16] 755 103
+set_location PF_OSC_C0_0/PF_OSC_C0_0/I_OSC_160 656 5
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv_1[3] 743 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_1 751 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[21] 778 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[24] 763 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIK9IA[1] 747 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[31] 744 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[13] 748 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[10] 746 109
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_D 786 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI83FC[23] 749 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[30] 787 103
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_8 785 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[24] 760 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/CtrlReg[1] 751 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[9] 766 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[4] 761 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[6] 756 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_20 746 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/RawTimInt 759 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[20] 756 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI94FC[24] 748 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[6] 748 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[7] 764 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[0] 758 94
+set_location CoreAPB3_C0_0/CoreAPB3_C0_0/iPSELS[0] 745 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv_1[1] 747 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNILAIA[2] 744 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIA4EC[16] 754 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[6] 747 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[19] 751 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[18] 738 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_iv_5 732 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[7] 746 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[15] 744 109
+set_location PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_1 4 7
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[5] 751 103
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_10 749 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv_1[2] 746 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[25] 747 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNINCIA[4] 746 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIE9FC[29] 751 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/CtrlReg[0] 745 100
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15 747 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[3] 759 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[11] 756 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_iv_3 752 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI71EC[13] 754 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[11] 768 103
+set_location PFSOC_INIT_MONITOR_C0_0/PFSOC_INIT_MONITOR_C0_0/I_INIT 652 5
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[17] 740 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_21 746 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_7_3_0 745 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[1] 747 112
+set_location PFSOC_INIT_MONITOR_C0_0/PFSOC_INIT_MONITOR_C0_0/I_BEN_0 2037 215
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[2] 762 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_2_1 745 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_iv[0] 753 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[30] 749 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/IntClr 762 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/CountPulse_RNIBEEP1 791 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/CountPulse 753 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[30] 749 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_6 750 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[3] 759 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNISHIA[9] 748 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/TimerPre[0] 752 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[9] 764 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_8 744 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[29] 761 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[28] 768 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_3 748 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[3] 752 118
+set_location CoreTimer_C0_0/CoreTimer_C0_0/OneShotClr_2 758 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[0] 758 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[25] 782 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[8] 767 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[13] 755 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrescaleEn 764 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[28] 785 103
+set_location CoreAPB3_C0_0/CoreAPB3_C0_0/iPSELS_1[0] 744 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[29] 749 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNID8FC[28] 749 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[2] 744 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[17] 752 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[0] 750 118
+set_location CoreTimer_C0_0/CoreTimer_C0_0/CtrlEn 759 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/DataOut_3_sqmuxa 746 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[6] 756 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_5 749 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[2] 767 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_6_0_0 749 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[30] 750 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/TIMINT 763 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[14] 754 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIQFIA[7] 747 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[27] 765 100
+set_location PFSOC_MSS_C0_0/I_MSS 737 215
+set_location CoreTimer_C0_0/CoreTimer_C0_0/DataOut_1_sqmuxa 754 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/IntClrEn 762 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero 748 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI5VDC[11] 750 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[2] 759 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[0] 757 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[8] 765 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[22] 746 118
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI60EC[12] 751 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_28 763 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[4] 763 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[4] 749 118
+set_location PF_CCC_C0_0/PF_CCC_C0_0/clkint_0 1152 0
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIB6FC[26] 747 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIRGIA[8] 752 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[15] 754 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_iv_1_RNO[0] 766 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIMBIA[3] 745 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[23] 780 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/TimerPre[2] 750 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[0] 753 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[29] 786 103
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_13 744 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[7] 745 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[16] 736 97
+set_location PF_OSC_C0_0/PF_OSC_C0_0/I_OSC_160_INT 1153 0
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[15] 772 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[23] 764 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[3] 760 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[7] 757 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[19] 751 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[18] 775 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[11] 753 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/p_NextCountPulseComb.NextCountPulse75 752 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[31] 745 97
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_14 748 94
+set_location PF_OSC_C0_0/PF_OSC_C0_0/I_OSC_160_INT_1 721 5
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIC7FC[27] 749 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[9] 764 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/p_NextCountPulseComb.NextCountPulse59_m 754 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[27] 784 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv_0[2] 753 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[2] 762 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIPEIA[6] 755 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[4] 763 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CtrlEn 757 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[31] 788 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/p_NextCountPulseComb.un1_NextCountPulse75 735 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[26] 783 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[1] 752 99
+set_location PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0 0 8
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un4_CtrlEn 750 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[14] 750 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/TimerPre[3] 753 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_18 791 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIODIA[5] 749 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[11] 753 97
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_9 784 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[13] 770 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_4_4 748 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[19] 776 103
+set_location PF_OSC_C0_0/PF_OSC_C0_0/I_OSC_160_INT/U0_RGB1 723 15
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_3_4 761 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_4 747 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[25] 747 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[20] 777 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NxtRawTimInt 760 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_2 746 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/LoadEn 756 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[12] 752 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[17] 740 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[21] 766 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[7] 745 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[26] 770 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[3] 734 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[12] 752 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[29] 761 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[17] 774 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[18] 738 97
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_7 748 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[13] 755 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_iv_1_0[0] 752 111
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[16] 736 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[19] 747 118
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[5] 760 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/OneShotClr_2_RNI26F03 790 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[9] 751 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[16] 773 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[7] 757 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[28] 749 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[24] 781 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[26] 761 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIB5EC[17] 748 111
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_6 788 94
+set_location PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1 12 2
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNextEn 755 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale[1] 765 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[8] 766 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa 755 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[24] 760 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[23] 749 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[20] 757 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIJ8IA[0] 748 117
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIC6EC[18] 755 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[6] 763 103
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_5 782 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[12] 765 109
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[21] 766 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_23 744 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_19 789 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[4] 744 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[10] 767 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[10] 745 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/NextCountPulse_0_sqmuxa_5_3 745 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[31] 744 96
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[27] 765 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[6] 747 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI82EC[14] 753 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[22] 757 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/CtrlReg[2] 748 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[22] 757 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI61FC[21] 744 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[4] 744 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[1] 758 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_lm_0[1] 765 93
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[22] 779 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_0_iv[26] 770 99
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[25] 750 91
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_iv_1[0] 762 108
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11 753 100
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_1 791 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[28] 768 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[5] 762 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI72FC[22] 747 93
+set_location PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_DELAY 7 7
+set_location CoreTimer_C0_0/CoreTimer_C0_0/TimerPre[1] 750 112
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Count[14] 771 103
+set_location CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_3 780 94
+set_location CoreTimer_C0_0/CoreTimer_C0_0/Load[8] 753 103
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[23] 764 100
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PrdataNext_1_iv_1_1[0] 759 108
+set_location CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNIA5FC[25] 750 90
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_RNIEBNO 756 102
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_s_27 756 90
+set_location PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0 726 96
+set_location PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB1 726 69
+set_location CoreTimer_C0_0/CoreTimer_C0_0/PreScale_s_27_CC_0 756 92
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_RNIEBNO_CC_0 756 104
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_RNIEBNO_CC_1 768 104
+set_location CoreTimer_C0_0/CoreTimer_C0_0/un2_CountIsZero_RNIEBNO_CC_2 780 104

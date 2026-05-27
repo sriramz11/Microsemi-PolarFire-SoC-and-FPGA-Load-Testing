@@ -1,0 +1,38 @@
+m255
+K4
+z2
+!s11f vlog 2023.1 2023.01, Jan 24 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/simulation
+vCoreTimer
+2C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/core/coretimer.v
+DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1703356945
+!i10b 1
+!s100 LjG63@`M13@2MJi[S1Khf0
+IC935BQ@7kf1YV>moNOE1@2
+S1
+R0
+w1678730805
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/core/coretimer.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/core/coretimer.v
+!i122 0
+L0 24 366
+VDg1SIo80bB@j0V0VzS_@n1
+OW;L;2023.1;77
+r1
+!s85 0
+31
+!s108 1703356945.000000
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/core/coretimer.v|
+!s90 -reportprogress|300|-sv|-work|CORETIMER_LIB|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/core/coretimer.v|
+!s101 -O0
+!i113 1
+o-sv -work CORETIMER_LIB -O0
+tCvgOpt 0
+n@core@timer

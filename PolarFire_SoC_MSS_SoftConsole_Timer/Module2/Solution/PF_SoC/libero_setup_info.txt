@@ -1,0 +1,76 @@
+# Microsemi Corp.
+# Date: 2023-Dec-23 12:04:01
+Libero Release : v2023.2
+Libero Version : 2023.2.0.8
+Operating System Name : Windows 8
+Ram Size : 31.75 GB (usable)
+OS Type : 64-bit
+
+Environment Variables : 
+---------------------
+	ALLUSERSPROFILE=C:\ProgramData
+	APPDATA=C:\Users\c32712\AppData\Roaming
+	CHASSIS=Notebook
+	ChocolateyInstall=C:\ProgramData\chocolatey
+	CommonProgramFiles=C:\Program Files (x86)\Common Files
+	CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+	CommonProgramW6432=C:\Program Files\Common Files
+	COMPUTERNAME=SJO-LT-C32712D
+	ComSpec=C:\WINDOWS\system32\cmd.exe
+	DriverData=C:\Windows\System32\Drivers\DriverData
+	HOMEDRIVE=C:
+	HOMEPATH=\Users\c32712
+	JAVA_HOME=C:\Program Files (x86)\Amazon Corretto\jdk1.8.0_282
+	LDMS_LOCAL_DIR=C:\Program Files (x86)\LANDesk\LDClient\Data
+	LDMS_PREFERRED_SERVER=SJO-VM-LPS01.mchp-main.com
+	LM_LICENSE_FILE=c:\flexlm\license.dat;c:\flexlm\SmartHLS_license.dat;c:\flexlm\VectorBlox_license.dat;1702@molalla;1800@molalla;1717@molalla;
+	LOCALAPPDATA=C:\Users\c32712\AppData\Local
+	log4j2.formatMsgNoLookups=true
+	LOG4J_FORMAT_MSG_NO_LOOKUPS=true
+	LOGONSERVER=\\SJO-VM-AD01
+	MODEL=5550
+	NIEXTCCOMPILERSUPP=C:\Program Files (x86)\National Instruments\Shared\ExternalCompilerSupport\C\
+	NUMBER_OF_PROCESSORS=12
+	OneDrive=C:\Users\c32712\OneDrive - Microchip Technology Inc
+	OneDriveCommercial=C:\Users\c32712\OneDrive - Microchip Technology Inc
+	OS=Windows_NT
+	Path=C:\WINDOWS\SYSTEM32;C:\WINDOWS;C:\WINDOWS\SYSTEM32\WBEM;C:\WINDOWS\SYSTEM32\WINDOWSPOWERSHELL\V1.0\;C:\WINDOWS\SYSTEM32\OPENSSH\;C:\PROGRAM FILES (X86)\WEBEX\WEBEX\APPLICATIONS;C:\PROGRAM FILES (X86)\IVI FOUNDATION\VISA\WINNT\BIN\;C:\PROGRAM FILES\IVI FOUNDATION\VISA\WIN64\BIN\;C:\PROGRAM FILES (X86)\IVI FOUNDATION\VISA\WINNT\BIN;C:\PROGRAM FILES (X86)\WEBEX\PLUGINS;C:\WINDOWS\SYSTEM32\CONFIG\SYSTEMPROFILE\APPDATA\LOCAL\MICROSOFT\WINDOWSAPPS;%SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\;%SYSTEMROOT%\System32\OpenSSH\;C:\Users\c32712\AppData\Local\Microsoft\WindowsApps;
+	PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+	PROCESSOR_ARCHITECTURE=x86
+	PROCESSOR_ARCHITEW6432=AMD64
+	PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 165 Stepping 2, GenuineIntel
+	PROCESSOR_LEVEL=6
+	PROCESSOR_REVISION=a502
+	ProgramData=C:\ProgramData
+	ProgramFiles=C:\Program Files (x86)
+	ProgramFiles(x86)=C:\Program Files (x86)
+	ProgramW6432=C:\Program Files
+	PSModulePath=C:\PROGRAM FILES\WINDOWSPOWERSHELL\MODULES;C:\WINDOWS\SYSTEM32\WINDOWSPOWERSHELL\V1.0\MODULES
+	PUBLIC=C:\Users\Public
+	SERIAL=C0Y4593
+	SESSIONNAME=Console
+	STTASKFOLDERPATH=Ivanti\PatchSDK\Deployments
+	SystemDrive=C:
+	SystemRoot=C:\WINDOWS
+	TEMP=C:\Users\c32712\AppData\Local\Temp
+	TMP=C:\Users\c32712\AppData\Local\Temp
+	TYPE=PRECISION
+	USERDNSDOMAIN=MCHP-MAIN.COM
+	USERDOMAIN=MCHP-MAIN
+	USERDOMAIN_ROAMINGPROFILE=MCHP-MAIN
+	USERNAME=C32712
+	USERPROFILE=C:\Users\c32712
+	VBOX_MSI_INSTALL_PATH=C:\Program Files\Oracle\VirtualBox\
+	VXIPNPPATH=C:\Program Files (x86)\IVI Foundation\VISA\
+	VXIPNPPATH64=C:\Program Files\IVI Foundation\VISA\
+	windir=C:\WINDOWS
+	ZES_ENABLE_SYSMAN=1
+	zLDMS_PREFERRED_SERVER.BAK=CHN-VM-LPS01.mchp-main.com
+	zNUMBER_OF_PROCESSORS.BAK=12
+	zPROCESSOR_IDENTIFIER.BAK=Intel64 Family 6 Model 165 Stepping 2, GenuineIntel
+	zPSModulePath.BAK=C:\Program Files (x86)\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+	AMHOME=C:\Microchip\Libero_SoC_v2023.2\Designer/am
+	HOME=C:\Users\c32712
+	TCL_LIBRARY=C:\Microchip\Libero_SoC_v2023.2\Designer/lib/tcl8.5
+	SYN_WRXML=1
+	ACTEL_SW_DIR=C:\Microchip\Libero_SoC_v2023.2\Designer

@@ -1,0 +1,39 @@
+Resource Usage Report for counter_chain 
+
+Mapping to part: mpfs095tfcvg784-1
+Cell usage:
+CLKINT          2 uses
+CFG1           2164 uses
+CFG2           2472 uses
+CFG3           407 uses
+CFG4           15124 uses
+
+Carry cells:
+ARI1            36937 uses - used for arithmetic functions
+
+
+Sequential Cells: 
+SLE            36801 uses
+
+DSP Blocks:    0 of 292 (0%)
+
+I/O ports: 19
+I/O primitives: 19
+INBUF          2 uses
+OUTBUF         17 uses
+
+
+Global Clock Buffers: 2
+
+Total LUTs:    57104
+
+Extra resources required for RAM and MACC_PA interface logic during P&R:
+
+RAM64X12 Interface Logic : SLEs = 0; LUTs = 0;
+RAM1K20  Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
+
+Total number of SLEs after P&R:  36801 + 0 + 0 + 0 = 36801;
+Total number of LUTs after P&R:  57104 + 0 + 0 + 0 = 57104;
+

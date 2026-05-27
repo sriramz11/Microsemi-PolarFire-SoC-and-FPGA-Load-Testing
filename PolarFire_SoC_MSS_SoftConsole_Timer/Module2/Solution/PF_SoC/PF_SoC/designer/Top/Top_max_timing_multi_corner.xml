@@ -1,0 +1,1595 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<?xml-stylesheet href="rptstyle.xsl" type="text/xsl" ?>
+<doc>
+<title>Timing Multi Corner Report Max Delay Analysis
+</title>
+<text>SmartTime Version 2023.2.0.8</text>
+<text>Microchip Technology Inc. - Microchip Libero Software Release v2023.2 (Version 2023.2.0.8)</text>
+<text>Date: Sat Dec 23 10:49:14 2023
+</text>
+<table>
+<header>
+</header>
+<row>
+ <cell>Design</cell>
+ <cell>Top</cell>
+</row>
+<row>
+ <cell>Family</cell>
+ <cell>PolarFireSoC</cell>
+</row>
+<row>
+ <cell>Die</cell>
+ <cell>MPFS095T</cell>
+</row>
+<row>
+ <cell>Package</cell>
+ <cell>FCSG325</cell>
+</row>
+<row>
+ <cell>Temperature Range</cell>
+ <cell>0 - 100 C</cell>
+</row>
+<row>
+ <cell>Voltage Range</cell>
+ <cell>0.97 - 1.03 V</cell>
+</row>
+<row>
+ <cell>Speed Grade</cell>
+ <cell>-1</cell>
+</row>
+<row>
+ <cell>Design State</cell>
+ <cell>Post-Layout</cell>
+</row>
+<row>
+ <cell>Data source</cell>
+ <cell>Production</cell>
+</row>
+<row>
+ <cell>Multi Corner Report Operating Conditions</cell>
+ <cell>slow_lv_lt,fast_hv_lt,slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section>
+<name>Summary</name>
+<table>
+<header>
+ <cell>Clock Domain</cell>
+ <cell>Required Period (ns)</cell>
+ <cell>Required Frequency (MHz)</cell>
+ <cell>Worst Slack (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</cell>
+ <cell>8.000</cell>
+ <cell>125.000</cell>
+ <cell>3.744</cell>
+ <cell>slow_lv_lt</cell>
+</row>
+<row>
+ <cell>osc_rc160mhz</cell>
+ <cell>6.250</cell>
+ <cell>160.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>REFCLK</cell>
+ <cell>8.000</cell>
+ <cell>125.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+</table>
+<text></text>
+<table>
+<header>
+ <cell></cell>
+ <cell>Worst Slack (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Input to Output</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+</table>
+</section>
+<section>
+<name>Clock Domain PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</name>
+<text></text>
+<section>
+<name>SET Register to Register</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Setup (ns)</cell>
+ <cell>Minimum Period (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[11]</cell>
+ <cell>3.310</cell>
+ <cell>3.744</cell>
+ <cell>9.973</cell>
+ <cell>13.717</cell>
+ <cell>0.811</cell>
+ <cell>4.121</cell>
+ <cell>slow_lv_lt</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[3]</cell>
+ <cell>3.292</cell>
+ <cell>3.759</cell>
+ <cell>9.955</cell>
+ <cell>13.714</cell>
+ <cell>0.814</cell>
+ <cell>4.106</cell>
+ <cell>slow_lv_lt</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[6]</cell>
+ <cell>3.417</cell>
+ <cell>3.779</cell>
+ <cell>10.080</cell>
+ <cell>13.859</cell>
+ <cell>0.669</cell>
+ <cell>4.086</cell>
+ <cell>slow_lv_lt</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[1]</cell>
+ <cell>3.272</cell>
+ <cell>3.789</cell>
+ <cell>9.935</cell>
+ <cell>13.724</cell>
+ <cell>0.804</cell>
+ <cell>4.076</cell>
+ <cell>slow_lv_lt</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[2]</cell>
+ <cell>3.235</cell>
+ <cell>3.792</cell>
+ <cell>9.898</cell>
+ <cell>13.690</cell>
+ <cell>0.838</cell>
+ <cell>4.073</cell>
+ <cell>slow_lv_lt</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[11]</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>13.717</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>9.973</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3.744</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0:OUT0</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>3.108</cell>
+ <cell>3.108</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_clkint_0</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.759</cell>
+ <cell>4.867</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.146</cell>
+ <cell>5.013</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.354</cell>
+ <cell>5.367</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.164</cell>
+ <cell>5.531</cell>
+ <cell>3</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.385</cell>
+ <cell>5.916</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.060</cell>
+ <cell>5.976</cell>
+ <cell>0</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB1_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.687</cell>
+ <cell>6.663</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PADDR[27]</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:MSS</cell>
+ <cell>+</cell>
+ <cell>1.070</cell>
+ <cell>7.733</cell>
+ <cell>1</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>CoreAPB3_C0_0/CoreAPB3_C0_0/iPSELS[0]:C</cell>
+ <cell>net</cell>
+ <cell>PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[27]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.825</cell>
+ <cell>8.558</cell>
+ <cell></cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>CoreAPB3_C0_0/CoreAPB3_C0_0/iPSELS[0]:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.130</cell>
+ <cell>8.688</cell>
+ <cell>34</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI5VDC[11]:A</cell>
+ <cell>net</cell>
+ <cell>CoreAPB3_C0_0_APBmslave0_PSELx</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.162</cell>
+ <cell>8.850</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA_RNI5VDC[11]:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG2</cell>
+ <cell>+</cell>
+ <cell>0.051</cell>
+ <cell>8.901</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[11]</cell>
+ <cell>net</cell>
+ <cell>CoreAPB3_C0_0_APBmslave0_PRDATA_m[11]</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.072</cell>
+ <cell>9.973</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>9.973</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</cell>
+ <cell>Clock Constraint</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>8.000</cell>
+ <cell>8.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0:OUT0</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>8.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>2.817</cell>
+ <cell>10.817</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_clkint_0</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.600</cell>
+ <cell>12.417</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.126</cell>
+ <cell>12.543</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.323</cell>
+ <cell>12.866</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.149</cell>
+ <cell>13.015</cell>
+ <cell>3</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.347</cell>
+ <cell>13.362</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.052</cell>
+ <cell>13.414</cell>
+ <cell>0</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_PCLK</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB1_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.510</cell>
+ <cell>13.924</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>clock reconvergence pessimism</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.739</cell>
+ <cell>14.663</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>clock jitter</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell>0.135</cell>
+ <cell>14.528</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PFSOC_MSS_C0_0/I_MSS:FIC_3_APB_M_PRDATA[11]</cell>
+ <cell>Library setup time</cell>
+ <cell></cell>
+ <cell>ADLIB:MSS</cell>
+ <cell>-</cell>
+ <cell>0.811</cell>
+ <cell>13.717</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>13.717</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_lt</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET External Setup</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Clock to Output</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Register to Asynchronous</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Recovery (ns)</cell>
+ <cell>Minimum Period (ns)</cell>
+ <cell>Skew (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:CLK</cell>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[1]:ALn</cell>
+ <cell>1.097</cell>
+ <cell>6.528</cell>
+ <cell>7.558</cell>
+ <cell>14.086</cell>
+ <cell>0.196</cell>
+ <cell>1.337</cell>
+ <cell>0.044</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:CLK</cell>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[19]:ALn</cell>
+ <cell>1.097</cell>
+ <cell>6.528</cell>
+ <cell>7.558</cell>
+ <cell>14.086</cell>
+ <cell>0.196</cell>
+ <cell>1.337</cell>
+ <cell>0.044</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:CLK</cell>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[14]:ALn</cell>
+ <cell>1.097</cell>
+ <cell>6.528</cell>
+ <cell>7.558</cell>
+ <cell>14.086</cell>
+ <cell>0.196</cell>
+ <cell>1.337</cell>
+ <cell>0.044</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:CLK</cell>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/Load[14]:ALn</cell>
+ <cell>1.097</cell>
+ <cell>6.528</cell>
+ <cell>7.558</cell>
+ <cell>14.086</cell>
+ <cell>0.196</cell>
+ <cell>1.337</cell>
+ <cell>0.044</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:CLK</cell>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/CtrlReg[0]:ALn</cell>
+ <cell>1.096</cell>
+ <cell>6.529</cell>
+ <cell>7.557</cell>
+ <cell>14.086</cell>
+ <cell>0.196</cell>
+ <cell>1.336</cell>
+ <cell>0.044</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:CLK</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[1]:ALn</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>14.086</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>7.558</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>6.528</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0:OUT0</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>3.139</cell>
+ <cell>3.139</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_clkint_0</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.709</cell>
+ <cell>4.848</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.150</cell>
+ <cell>4.998</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.388</cell>
+ <cell>5.386</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.161</cell>
+ <cell>5.547</cell>
+ <cell>3</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.408</cell>
+ <cell>5.955</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.058</cell>
+ <cell>6.013</cell>
+ <cell>118</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:CLK</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.448</cell>
+ <cell>6.461</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:Q</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>+</cell>
+ <cell>0.201</cell>
+ <cell>6.662</cell>
+ <cell>118</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[1]:ALn</cell>
+ <cell>net</cell>
+ <cell>CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.896</cell>
+ <cell>7.558</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>7.558</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</cell>
+ <cell>Clock Constraint</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>8.000</cell>
+ <cell>8.000</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0:OUT0</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>8.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>2.851</cell>
+ <cell>10.851</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_clkint_0</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.555</cell>
+ <cell>12.406</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.130</cell>
+ <cell>12.536</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.354</cell>
+ <cell>12.890</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.147</cell>
+ <cell>13.037</cell>
+ <cell>3</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.371</cell>
+ <cell>13.408</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.052</cell>
+ <cell>13.460</cell>
+ <cell>118</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[1]:CLK</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.385</cell>
+ <cell>13.845</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>clock reconvergence pessimism</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.572</cell>
+ <cell>14.417</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>clock jitter</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell>0.135</cell>
+ <cell>14.282</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CoreTimer_C0_0/CoreTimer_C0_0/iPRDATA[1]:ALn</cell>
+ <cell>Library recovery time</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>-</cell>
+ <cell>0.196</cell>
+ <cell>14.086</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>14.086</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET External Recovery</name>
+<table>
+<header>
+ <cell/>
+ <cell>From</cell>
+ <cell>To</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Slack (ns)</cell>
+ <cell>Arrival (ns)</cell>
+ <cell>Required (ns)</cell>
+ <cell>Recovery (ns)</cell>
+ <cell>External Recovery (ns)</cell>
+ <cell>Operating Conditions</cell>
+</header>
+<row>
+ <cell>Path 1</cell>
+ <cell>EXT_RST_N</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11:ALn</cell>
+ <cell>7.202</cell>
+ <cell></cell>
+ <cell>7.202</cell>
+ <cell></cell>
+ <cell>0.196</cell>
+ <cell>1.553</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 2</cell>
+ <cell>EXT_RST_N</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_13:ALn</cell>
+ <cell>7.071</cell>
+ <cell></cell>
+ <cell>7.071</cell>
+ <cell></cell>
+ <cell>0.196</cell>
+ <cell>1.413</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 3</cell>
+ <cell>EXT_RST_N</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_14:ALn</cell>
+ <cell>7.070</cell>
+ <cell></cell>
+ <cell>7.070</cell>
+ <cell></cell>
+ <cell>0.196</cell>
+ <cell>1.412</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 4</cell>
+ <cell>EXT_RST_N</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_12:ALn</cell>
+ <cell>7.070</cell>
+ <cell></cell>
+ <cell>7.070</cell>
+ <cell></cell>
+ <cell>0.196</cell>
+ <cell>1.412</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+<row>
+ <cell>Path 5</cell>
+ <cell>EXT_RST_N</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_10:ALn</cell>
+ <cell>7.069</cell>
+ <cell></cell>
+ <cell>7.069</cell>
+ <cell></cell>
+ <cell>0.196</cell>
+ <cell>1.411</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+<text></text>
+<section><name>Expanded Path 1</name></section>
+<table>
+<header>
+ <cell>Pin Name</cell>
+ <cell>Type</cell>
+ <cell>Net Name</cell>
+ <cell>Cell Name</cell>
+ <cell>Op</cell>
+ <cell>Delay (ns)</cell>
+ <cell>Total (ns)</cell>
+ <cell>Fanout</cell>
+ <cell>Edge</cell>
+</header>
+<row>
+ <cell>From: EXT_RST_N</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>To: CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11:ALn</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data required time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell></cell>
+ <cell>7.202</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>slack</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data arrival time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>EXT_RST_N</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>EXT_RST_N_ibuf/U_IOPAD:PAD</cell>
+ <cell>net</cell>
+ <cell>EXT_RST_N</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.000</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>EXT_RST_N_ibuf/U_IOPAD:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOPAD_IN</cell>
+ <cell>+</cell>
+ <cell>0.610</cell>
+ <cell>0.610</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>EXT_RST_N_ibuf/U_IOIN:YIN</cell>
+ <cell>net</cell>
+ <cell>EXT_RST_N_ibuf/YIN</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>0.610</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>EXT_RST_N_ibuf/U_IOIN:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:IOIN_IB_E</cell>
+ <cell>+</cell>
+ <cell>0.336</cell>
+ <cell>0.946</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_D:D</cell>
+ <cell>net</cell>
+ <cell>EXT_RST_N_c</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>4.505</cell>
+ <cell>5.451</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_D:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:CFG4</cell>
+ <cell>+</cell>
+ <cell>0.156</cell>
+ <cell>5.607</cell>
+ <cell>16</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11:ALn</cell>
+ <cell>net</cell>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/un1_INTERNAL_RST_i</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.595</cell>
+ <cell>7.202</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>data arrival time</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>7.202</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Data required time calculation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>N/C</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0:OUT0</cell>
+ <cell>Clock source</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.000</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell>Clock generation</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>2.851</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0_clkint_0</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>1.555</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_1:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:ICB_CLKINT</cell>
+ <cell>+</cell>
+ <cell>0.130</cell>
+ <cell>N/C</cell>
+ <cell>1</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0_NET</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.354</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:GB</cell>
+ <cell>+</cell>
+ <cell>0.147</cell>
+ <cell>N/C</cell>
+ <cell>3</cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0:A</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_Y</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.371</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0:Y</cell>
+ <cell>cell</cell>
+ <cell></cell>
+ <cell>ADLIB:RGB</cell>
+ <cell>+</cell>
+ <cell>0.052</cell>
+ <cell>N/C</cell>
+ <cell>118</cell>
+ <cell>f</cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11:CLK</cell>
+ <cell>net</cell>
+ <cell>PF_CCC_C0_0/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB0_rgb_net_1</cell>
+ <cell></cell>
+ <cell>+</cell>
+ <cell>0.385</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell>r</cell>
+</row>
+<row>
+ <cell>clock jitter</cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>-</cell>
+ <cell>0.135</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+ <cell>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11:ALn</cell>
+ <cell>Library recovery time</cell>
+ <cell></cell>
+ <cell>ADLIB:SLE</cell>
+ <cell>-</cell>
+ <cell>0.196</cell>
+ <cell>N/C</cell>
+ <cell></cell>
+ <cell></cell>
+</row>
+<row>
+</row>
+<row>
+ <cell>Operating Conditions</cell>
+ <cell>slow_lv_ht</cell>
+</row>
+</table>
+</section>
+<section>
+<name>SET Asynchronous to Register</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Clock Domain osc_rc160mhz</name>
+<text></text>
+<section>
+<name>SET Register to Register</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET External Setup</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Clock to Output</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Register to Asynchronous</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET External Recovery</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Asynchronous to Register</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Clock Domain REFCLK</name>
+<text></text>
+<section>
+<name>SET Register to Register</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET External Setup</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Clock to Output</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Register to Asynchronous</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET External Recovery</name>
+<text>No Path</text>
+</section>
+<section>
+<name>SET Asynchronous to Register</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Path Set Pin to Pin</name>
+<section>
+<name>SET Input to Output</name>
+<text>No Path</text>
+</section>
+</section>
+<section>
+<name>Path Set User Sets</name>
+</section>
+</doc>

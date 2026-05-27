@@ -1,0 +1,502 @@
+m255
+K4
+z2
+!s11f vlog 2023.1 2023.01, Jan 24 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/simulation
+vCLK_GEN
+Z1 2C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0/RESET_GEN_C0.v
+Z2 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z3 !s110 1703356948
+!i10b 1
+!s100 ENAZ0SKCmSE9YR07;fg641
+IJn9oDTKRLjVIE?3GHFJJU1
+S1
+R0
+w1678488375
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v
+!i122 13
+L0 2 26
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OW;L;2023.1;77
+r1
+!s85 0
+31
+Z6 !s108 1703356948.000000
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v|
+!s90 -reportprogress|300|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v|
+!s101 -O0
+!i113 1
+Z7 o-sv -work presynth -O0
+Z8 !s92 +incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1 +incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0 +incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1 +incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0 +incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench -sv -work presynth -O0
+Z9 tCvgOpt 0
+n@c@l@k_@g@e@n
+vCLK_GEN_C0
+R1
+R2
+R3
+!i10b 1
+!s100 G2Yzea[^_h>Ui`]=iGzfa3
+I5;d@hFk4G^XR<7aaMl<E[0
+S1
+R0
+w1703356352
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0/CLK_GEN_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0/CLK_GEN_C0.v
+!i122 14
+Z10 L0 23 33
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0/CLK_GEN_C0.v|
+!s90 -reportprogress|300|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0/CLK_GEN_C0.v|
+!s101 -O0
+!i113 1
+R7
+R8
+R9
+n@c@l@k_@g@e@n_@c0
+vCoreAPB3_C0
+2C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreTimer_C0/CoreTimer_C0.v
+R2
+!s110 1703356945
+!i10b 1
+!s100 S?`ECKKZBfjFgj3JK6KOB2
+IOzM5[WUg9GM>M4hAX1z<P0
+S1
+R0
+w1703355950
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreAPB3_C0/CoreAPB3_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreAPB3_C0/CoreAPB3_C0.v
+!i122 2
+L0 57 265
+R4
+R5
+r1
+!s85 0
+31
+Z11 !s108 1703356945.000000
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreAPB3_C0/CoreAPB3_C0.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreAPB3_C0/CoreAPB3_C0.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@core@a@p@b3_@c0
+vCORERESET_PF_C0
+Z12 2C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0.v
+R2
+Z13 !s110 1703356944
+!i10b 1
+!s100 ULPfCEiLA=GKgU?ZLcI600
+Iz9G1I[cWel[MUAMWa8B7^3
+S1
+R0
+Z14 w1703355869
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0.v
+!i122 1
+L0 21 78
+R4
+R5
+r1
+!s85 0
+31
+Z15 !s108 1703356944.000000
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@c@o@r@e@r@e@s@e@t_@p@f_@c0
+vCORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF
+R12
+R2
+R13
+!i10b 1
+!s100 [6R5[69?<caaoVNV[M8N?2
+I1OVhdm8DbNTUVEF8zP@@l1
+S1
+R0
+R14
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0_0/core/corereset_pf.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0_0/core/corereset_pf.v
+!i122 0
+L0 21 83
+R4
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0_0/core/corereset_pf.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0_0/core/corereset_pf.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@c@o@r@e@r@e@s@e@t_@p@f_@c0_@c@o@r@e@r@e@s@e@t_@p@f_@c0_0_@c@o@r@e@r@e@s@e@t_@p@f
+vCoreTimer_C0
+Z16 2C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/PFSOC_MSS_C0.v
+R2
+Z17 !s110 1703356946
+!i10b 1
+!s100 f5C48zRd9Q0C:jczNo90Y2
+I;8Q<B^_fZD1jang<Nki_12
+S1
+R0
+w1703355899
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreTimer_C0/CoreTimer_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreTimer_C0/CoreTimer_C0.v
+!i122 3
+L0 23 74
+R4
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreTimer_C0/CoreTimer_C0.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreTimer_C0/CoreTimer_C0.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@core@timer_@c0
+vMSS
+R16
+R2
+R17
+!i10b 1
+!s100 l=Q;GFBFTm8N[nS1ED2R73
+IX[B^2_X^MXdG84TkJ<Del3
+S1
+R0
+Z18 w1703354252
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/MSS_BYP_BYP_BYP_NOBYP_BYP_syn_comps.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/MSS_BYP_BYP_BYP_NOBYP_BYP_syn_comps.v
+!i122 6
+L0 5 4694
+R4
+R5
+r1
+!s85 0
+31
+Z19 !s108 1703356946.000000
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/MSS_BYP_BYP_BYP_NOBYP_BYP_syn_comps.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/MSS_BYP_BYP_BYP_NOBYP_BYP_syn_comps.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@m@s@s
+vPF_CCC_C0
+Z20 2C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top/Top.v
+R2
+Z21 !s110 1703356947
+!i10b 1
+!s100 1^hm=IgX_Nf5HYHaX9mdY3
+ICb[g1eUC9VUEl?I?_@n2o2
+S1
+R0
+Z22 w1703355623
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0.v
+!i122 9
+L0 264 70
+R4
+R5
+r1
+!s85 0
+31
+Z23 !s108 1703356947.000000
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@p@f_@c@c@c_@c0
+vPF_CCC_C0_PF_CCC_C0_0_PF_CCC
+R20
+R2
+R21
+!i10b 1
+!s100 F;GTU=<0_]MkJA]A=Z1G81
+I4fE01WFI4XHnnF0^FeHBI2
+S1
+R0
+R22
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0_0/PF_CCC_C0_PF_CCC_C0_0_PF_CCC.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0_0/PF_CCC_C0_PF_CCC_C0_0_PF_CCC.v
+!i122 8
+L0 5 64
+R4
+R5
+r1
+!s85 0
+31
+R23
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0_0/PF_CCC_C0_PF_CCC_C0_0_PF_CCC.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0_0/PF_CCC_C0_PF_CCC_C0_0_PF_CCC.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@p@f_@c@c@c_@c0_@p@f_@c@c@c_@c0_0_@p@f_@c@c@c
+vPF_OSC_C0
+R20
+R2
+R21
+!i10b 1
+!s100 6@k4N=:cX2^Ug]cT1I<dW3
+I7eao5JBh;QCF<PCJ`UFeD1
+S1
+R0
+Z24 w1703355526
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0.v
+!i122 11
+L0 27 30
+R4
+R5
+r1
+!s85 0
+31
+R23
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@p@f_@o@s@c_@c0
+vPF_OSC_C0_PF_OSC_C0_0_PF_OSC
+R20
+R2
+R21
+!i10b 1
+!s100 GW1?G4mjgz<I@J<ca]oWT0
+I6XMk9QT^C:Saz^G`1iFT41
+S1
+R0
+R24
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0_0/PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0_0/PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v
+!i122 10
+L0 5 14
+R4
+R5
+r1
+!s85 0
+31
+R23
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0_0/PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0_0/PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@p@f_@o@s@c_@c0_@p@f_@o@s@c_@c0_0_@p@f_@o@s@c
+vPFSOC_INIT_MONITOR_C0
+R16
+R2
+R17
+!i10b 1
+!s100 YV9m8>ndoc;hziTRTf35`1
+I07=Ph]2TWb2]`cVZC:DJX1
+S1
+R0
+Z25 w1703355662
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0.v
+!i122 5
+L0 71 129
+R4
+R5
+r1
+!s85 0
+31
+R19
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@p@f@s@o@c_@i@n@i@t_@m@o@n@i@t@o@r_@c0
+vPFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR
+R16
+R2
+R17
+!i10b 1
+!s100 VROIDd=TOiM1R^:X>>nUA3
+IR21eXXH=SaXK948B:Ohd>0
+S1
+R0
+R25
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0_0/PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0_0/PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR.v
+!i122 4
+L0 6 52
+R4
+R5
+r1
+!s85 0
+31
+R19
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0_0/PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0_0/PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@p@f@s@o@c_@i@n@i@t_@m@o@n@i@t@o@r_@c0_@p@f@s@o@c_@i@n@i@t_@m@o@n@i@t@o@r_@c0_0_@p@f@s@o@c_@i@n@i@t_@m@o@n@i@t@o@r
+vPFSOC_MSS_C0
+R20
+R2
+R21
+!i10b 1
+!s100 OHmHS=DKm]4Ae_2CeVR`22
+IS3H5cnKdJHjL:ETI`<_I<2
+S1
+R0
+R18
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/PFSOC_MSS_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/PFSOC_MSS_C0.v
+!i122 7
+L0 5 1097
+R4
+R5
+r1
+!s85 0
+31
+R19
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/PFSOC_MSS_C0.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/PFSOC_MSS_C0.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@p@f@s@o@c_@m@s@s_@c0
+vRESET_GEN
+R1
+R2
+R3
+!i10b 1
+!s100 ;?Qa1bG`6VmX_Chmk5E6D1
+IjMQFFVa:N@k63Xmo?e1432
+S1
+R0
+w1678488406
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v
+!i122 15
+L0 3 25
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v|
+!s90 -reportprogress|300|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v|
+!s101 -O0
+!i113 1
+R7
+R8
+R9
+n@r@e@s@e@t_@g@e@n
+vRESET_GEN_C0
+Z26 2C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench/Top_testbench.v
+R2
+Z27 !s110 1703356949
+!i10b 1
+!s100 g@WZ>Z<TDoJzKO_f<2T?h2
+IOn[idYEJ9jPVM>6BmM>NQ0
+S1
+R0
+w1703356379
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0/RESET_GEN_C0.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0/RESET_GEN_C0.v
+!i122 16
+R10
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0/RESET_GEN_C0.v|
+!s90 -reportprogress|300|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0/RESET_GEN_C0.v|
+!s101 -O0
+!i113 1
+R7
+R8
+R9
+n@r@e@s@e@t_@g@e@n_@c0
+vTop
+R1
+R2
+R3
+!i10b 1
+!s100 WE^157j<DMQX;E66af7j>3
+I3We]0E=OI`S4ND6fXQ4eZ2
+S1
+R0
+w1703356259
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top/Top.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top/Top.v
+!i122 12
+L0 9 264
+R4
+R5
+r1
+!s85 0
+31
+R23
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top/Top.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top/Top.v|
+!s101 -O0
+!i113 1
+R7
+R9
+n@top
+vTop_testbench
+R26
+R2
+R27
+!i10b 1
+!s100 JC7Aa^>5oUkf6F4Bi?<De1
+Imb_d1e:Y9;Onggf:QDa9O1
+S1
+R0
+w1703356790
+8C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench/Top_testbench.v
+FC:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench/Top_testbench.v
+!i122 17
+L0 9 62
+R4
+R5
+r1
+!s85 0
+31
+!s108 1703356949.000000
+!s107 C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench/Top_testbench.v|
+!s90 -reportprogress|300|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0|+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench|-sv|-work|presynth|C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench/Top_testbench.v|
+!s101 -O0
+!i113 1
+R7
+R8
+R9
+n@top_testbench

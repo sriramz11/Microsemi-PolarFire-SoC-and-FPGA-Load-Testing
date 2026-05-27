@@ -1,0 +1,19 @@
+********************************************************************
+Delay Instance Report - Date: Sun Oct 12 17:51:45 2025
+Product: Designer
+Release: v2024.2
+Version: 2024.2.0.13
+Design Name: Counter16
+Family: PolarFireSoC
+Die: MPFS095T
+Package: FCSG325
+********************************************************************
+
+Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)
+
+
++------+---------------+------------+-------------+-----------------+-----------+
+| Type | Instance Name | Param Name | Delay Value | PDC Option Name | Editable? |
++------+---------------+------------+-------------+-----------------+-----------+
++------+---------------+------------+-------------+-----------------+-----------+
+

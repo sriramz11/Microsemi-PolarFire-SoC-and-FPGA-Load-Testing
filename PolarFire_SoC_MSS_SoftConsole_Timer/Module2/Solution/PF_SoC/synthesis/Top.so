@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<SynplifyOutput>
+	<result>Success</result>
+	<design>Top</design>
+	<target_verilog>C:\PF_SoC_Discovery_kit_lab_2023.2\PF_SoC\synthesis\Top.vm</target_verilog>
+</SynplifyOutput>

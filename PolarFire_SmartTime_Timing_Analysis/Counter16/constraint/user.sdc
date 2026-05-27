@@ -1,0 +1,5 @@
+set_input_delay 2 -rise -max  -clock { clk } [ get_ports { en rst } ]
+set_input_delay 1 -rise -min  -clock { clk } [ get_ports { en rst } ]
+set_input_delay 2 -fall -max  -clock { clk } [ get_ports { en rst } ]
+set_input_delay 1 -fall -min  -clock { clk } [ get_ports { en rst } ]
+set_output_delay -2.5  -clock { clk } [ all_outputs ]

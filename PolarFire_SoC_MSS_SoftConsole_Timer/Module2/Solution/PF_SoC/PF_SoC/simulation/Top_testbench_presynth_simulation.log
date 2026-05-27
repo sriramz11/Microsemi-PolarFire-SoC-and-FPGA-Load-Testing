@@ -1,0 +1,663 @@
+# Reading pref.tcl
+# do run.do
+# --- Using Windows Actel DirectCore AMBA BFM compiler
+# --- Compiling Actel DirectCore AMBA BFM source files ...
+# 
+# AMBA BFM Compiler (BETA Version 2.1.107 04Feb09) 
+#   Reading
+#    Processing ./coreapb3_usertb_master.bfm
+#   Enumerating
+#   Assigning
+#   Checking
+#    Checking Complete
+#    31 Global  localconstants Defined
+#    42 Global  localvariables Defined
+#   Writing Vectors ./coreapb3_usertb_master.vec
+#    Commands Generated 201
+#    Vectors Generated 666
+#    Vector CheckSum cd447d4c
+# 
+# BFM Compiler Completed Okay
+# --- Done Compiling Actel DirectCore AMBA BFM source files.
+# 
+# AMBA BFM Compiler (Version 3.0.0 Mar 2014) 
+# 
+# @I: BFM101 : Reading input BFM file "PFSOC_MSS_C0_PFSOC_MSS_FIC0_user.bfm".
+# 
+# @I: BFM107 : Checking procedure calls.
+# 
+# @I: BFM103 : Writing vectors output file "PFSOC_MSS_FIC0.vec".
+# 
+# @I: BFM104 : 4 commands are generated in the output vectors output file.
+# 
+# @I: BFM105 : 18 vectors are generated in the output vectors output file.
+# 
+# @I: BFM106 : Output vectors files CheckSum d63ce614
+# 
+# 
+# @I: BFM Compiler Completed Successfully.
+# 
+# 
+# 
+# AMBA BFM Compiler (Version 3.0.0 Mar 2014) 
+# 
+# @I: BFM101 : Reading input BFM file "PFSOC_MSS_C0_PFSOC_MSS_FIC1_user.bfm".
+# 
+# @I: BFM107 : Checking procedure calls.
+# 
+# @I: BFM103 : Writing vectors output file "PFSOC_MSS_FIC1.vec".
+# 
+# @I: BFM104 : 4 commands are generated in the output vectors output file.
+# 
+# @I: BFM105 : 18 vectors are generated in the output vectors output file.
+# 
+# @I: BFM106 : Output vectors files CheckSum d63ce714
+# 
+# 
+# @I: BFM Compiler Completed Successfully.
+# 
+# 
+# 
+# AMBA BFM Compiler (Version 3.0.0 Mar 2014) 
+# 
+# @I: BFM101 : Reading input BFM file "PFSOC_MSS_C0_PFSOC_MSS_FIC3_user.bfm".
+# 
+# @I: BFM107 : Checking procedure calls.
+# 
+# @I: BFM103 : Writing vectors output file "PFSOC_MSS_FIC3.vec".
+# 
+# @I: BFM104 : 75 commands are generated in the output vectors output file.
+# 
+# @I: BFM105 : 580 vectors are generated in the output vectors output file.
+# 
+# @I: BFM106 : Output vectors files CheckSum ebde96eb
+# 
+# 
+# @I: BFM Compiler Completed Successfully.
+# 
+# 
+# Model Technology ModelSim Microsemi Pro vmap 2023.1 Lib Mapping Utility 2023.01 Jan 24 2023
+# vmap presynth presynth 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi Pro vmap 2023.1 Lib Mapping Utility 2023.01 Jan 24 2023
+# vmap polarfire C:/Microchip/Libero_SoC_v2023.2/Designer/lib/modelsimpro/precompiled/vlog/polarfire 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi Pro vmap 2023.1 Lib Mapping Utility 2023.01 Jan 24 2023
+# vmap PolarFire C:/Microchip/Libero_SoC_v2023.2/Designer/lib/modelsimpro/precompiled/vlog/polarfire 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi Pro vmap 2023.1 Lib Mapping Utility 2023.01 Jan 24 2023
+# vmap COREAPB3_LIB COREAPB3_LIB 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi Pro vmap 2023.1 Lib Mapping Utility 2023.01 Jan 24 2023
+# vmap CORETIMER_LIB CORETIMER_LIB 
+# Modifying modelsim.ini
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:24 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0_0/core/corereset_pf.v 
+# -- Compiling module CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF
+# 
+# Top level modules:
+# 	CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF
+# End time: 10:42:24 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:24 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CORERESET_PF_C0/CORERESET_PF_C0.v 
+# -- Compiling module CORERESET_PF_C0
+# 
+# Top level modules:
+# 	CORERESET_PF_C0
+# End time: 10:42:24 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:24 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work COREAPB3_LIB C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_muxptob3.v 
+# -- Compiling module COREAPB3_MUXPTOB3
+# 
+# Top level modules:
+# 	COREAPB3_MUXPTOB3
+# End time: 10:42:25 on Dec 23,2023, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:25 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work COREAPB3_LIB C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3_iaddr_reg.v 
+# -- Compiling module coreapb3_iaddr_reg
+# 
+# Top level modules:
+# 	coreapb3_iaddr_reg
+# End time: 10:42:25 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:25 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work COREAPB3_LIB C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreAPB3/4.2.100/rtl/vlog/core/coreapb3.v 
+# -- Compiling module CoreAPB3
+# 
+# Top level modules:
+# 	CoreAPB3
+# End time: 10:42:25 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:25 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreAPB3_C0/CoreAPB3_C0.v 
+# -- Compiling module CoreAPB3_C0
+# 
+# Top level modules:
+# 	CoreAPB3_C0
+# End time: 10:42:25 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:25 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work CORETIMER_LIB C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/DirectCore/CoreTimer/2.0.103/rtl/vlog/core/coretimer.v 
+# -- Compiling module CoreTimer
+# 
+# Top level modules:
+# 	CoreTimer
+# End time: 10:42:25 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:25 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CoreTimer_C0/CoreTimer_C0.v 
+# -- Compiling module CoreTimer_C0
+# 
+# Top level modules:
+# 	CoreTimer_C0
+# End time: 10:42:26 on Dec 23,2023, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:26 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0_0/PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR.v 
+# -- Compiling module PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR
+# 
+# Top level modules:
+# 	PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR
+# End time: 10:42:26 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:26 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_INIT_MONITOR_C0/PFSOC_INIT_MONITOR_C0.v 
+# -- Compiling module PFSOC_INIT_MONITOR_C0
+# 
+# Top level modules:
+# 	PFSOC_INIT_MONITOR_C0
+# End time: 10:42:26 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:26 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/MSS_BYP_BYP_BYP_NOBYP_BYP_syn_comps.v 
+# -- Compiling module MSS
+# 
+# Top level modules:
+# 	MSS
+# End time: 10:42:26 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:26 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PFSOC_MSS_C0/PFSOC_MSS_C0.v 
+# -- Compiling module PFSOC_MSS_C0
+# 
+# Top level modules:
+# 	PFSOC_MSS_C0
+# End time: 10:42:27 on Dec 23,2023, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:27 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0_0/PF_CCC_C0_PF_CCC_C0_0_PF_CCC.v 
+# -- Compiling module PF_CCC_C0_PF_CCC_C0_0_PF_CCC
+# 
+# Top level modules:
+# 	PF_CCC_C0_PF_CCC_C0_0_PF_CCC
+# End time: 10:42:27 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:27 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_CCC_C0/PF_CCC_C0.v 
+# -- Compiling module PF_CCC_C0
+# 
+# Top level modules:
+# 	PF_CCC_C0
+# End time: 10:42:27 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:27 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0_0/PF_OSC_C0_PF_OSC_C0_0_PF_OSC.v 
+# -- Compiling module PF_OSC_C0_PF_OSC_C0_0_PF_OSC
+# 
+# Top level modules:
+# 	PF_OSC_C0_PF_OSC_C0_0_PF_OSC
+# End time: 10:42:27 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:27 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/PF_OSC_C0/PF_OSC_C0.v 
+# -- Compiling module PF_OSC_C0
+# 
+# Top level modules:
+# 	PF_OSC_C0
+# End time: 10:42:27 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:27 on Dec 23,2023
+# vlog -reportprogress 300 -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top/Top.v 
+# -- Compiling module Top
+# 
+# Top level modules:
+# 	Top
+# End time: 10:42:28 on Dec 23,2023, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:28 on Dec 23,2023
+# vlog -reportprogress 300 "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench" -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v 
+# -- Compiling module CLK_GEN
+# 
+# Top level modules:
+# 	CLK_GEN
+# End time: 10:42:28 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:28 on Dec 23,2023
+# vlog -reportprogress 300 "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench" -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0/CLK_GEN_C0.v 
+# -- Compiling module CLK_GEN_C0
+# 
+# Top level modules:
+# 	CLK_GEN_C0
+# End time: 10:42:28 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:28 on Dec 23,2023
+# vlog -reportprogress 300 "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench" -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v 
+# -- Compiling module RESET_GEN
+# 
+# Top level modules:
+# 	RESET_GEN
+# End time: 10:42:28 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:28 on Dec 23,2023
+# vlog -reportprogress 300 "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench" -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0/RESET_GEN_C0.v 
+# -- Compiling module RESET_GEN_C0
+# 
+# Top level modules:
+# 	RESET_GEN_C0
+# End time: 10:42:29 on Dec 23,2023, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim Microsemi Pro vlog 2023.1 Compiler 2023.01 Jan 24 2023
+# Start time: 10:42:29 on Dec 23,2023
+# vlog -reportprogress 300 "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/CLK_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/CLK_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/Actel/Simulation/RESET_GEN/1.0.1" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/RESET_GEN_C0" "+incdir+C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench" -sv -work presynth C:/PF_SoC_Discovery_kit_lab_2023.2/PF_SoC/component/work/Top_testbench/Top_testbench.v 
+# -- Compiling module Top_testbench
+# 
+# Top level modules:
+# 	Top_testbench
+# End time: 10:42:29 on Dec 23,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -L polarfire -L presynth -L COREAPB3_LIB -L CORETIMER_LIB -t 1ps -pli "C:/Microchip/Libero_SoC_v2023.2/Designer/lib/modelsimpro/pli/pf_crypto_win_me_pli.dll" presynth.Top_testbench 
+# Start time: 10:42:29 on Dec 23,2023
+# //  ModelSim Microsemi Pro 2023.1 Jan 24 2023
+# //
+# //  Copyright 1991-2023 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim Microsemi Pro and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading presynth.Top_testbench
+# Loading presynth.CLK_GEN_C0
+# Loading presynth.CLK_GEN
+# Loading presynth.RESET_GEN_C0
+# Loading presynth.RESET_GEN
+# Loading presynth.Top
+# Loading presynth.CoreAPB3_C0
+# Loading COREAPB3_LIB.CoreAPB3
+# Loading COREAPB3_LIB.COREAPB3_MUXPTOB3
+# Loading presynth.CORERESET_PF_C0
+# Loading presynth.CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF
+# Loading presynth.CoreTimer_C0
+# Loading CORETIMER_LIB.CoreTimer
+# Loading presynth.PF_CCC_C0
+# Loading presynth.PF_CCC_C0_PF_CCC_C0_0_PF_CCC
+# Loading polarfire.CLKINT
+# Loading polarfire.PLL
+# Loading polarfire.PLL_DELAY
+# Loading polarfire.PLL_DELAY_IP
+# Loading polarfire.DLL_DELAY_BLOCK
+# Loading polarfire.PLL_IP
+# Loading polarfire.PLL_DRI_REGISTERS
+# Loading polarfire.pll_lp_vco
+# Loading polarfire.CCC_RF_DIV
+# Loading polarfire.Freq_Divider
+# Loading polarfire.Even_Divider
+# Loading polarfire.Odd_Divider
+# Loading polarfire.CCC_FB_DIV
+# Loading polarfire.frac_divider
+# Loading polarfire.freq_multiplier
+# Loading polarfire.CCC_PLL
+# Loading polarfire.ABISCB82
+# Loading polarfire.ABI_PLL_FRONT
+# Loading polarfire.refstop
+# Loading polarfire.Divide_2
+# Loading polarfire.ABI_PHASE
+# Loading polarfire.PLL_PHASE_SELECT
+# Loading polarfire.PF_PLLUM28HLPMFFRAC_postdiv_pd_sync
+# Loading polarfire.PF_PLLUM28HLPMFFRAC_divsw8
+# Loading polarfire.PF_PLLUM28HLPMFFRAC_tff_st1x_loadb
+# Loading polarfire.PF_PLLUM28HLPMFFRAC_cmosdiv_2to127
+# Loading polarfire.PF_PLLUM28HLPMFFRAC_ffbrx1cstm
+# Loading polarfire.PF_PLLUM28HLPMFFRAC_latchx1cstmb
+# Loading polarfire.PF_PLLUM28HLPMFFRAC_ffqbibrbx1cstm
+# Loading polarfire.CCC_POST_DIV
+# Loading polarfire.CCC_POSTDIVEN_SYNC
+# Loading polarfire.div2
+# Loading polarfire.CCC_8X1_MUX
+# Loading polarfire.CCC_2X1_MUX
+# Loading polarfire.VCC
+# Loading polarfire.GND
+# Loading presynth.PF_OSC_C0
+# Loading presynth.PF_OSC_C0_PF_OSC_C0_0_PF_OSC
+# Loading polarfire.OSC_RC160MHZ
+# Loading polarfire.OSC_GENERIC
+# Loading presynth.PFSOC_INIT_MONITOR_C0
+# Loading presynth.PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR
+# Loading polarfire.BANKEN
+# Loading presynth.PFSOC_MSS_C0
+# Loading polarfire.INBUF_DIFF
+# Loading polarfire.OUTBUF
+# Loading polarfire.MSS
+# Loading polarfire.mss_refstop
+# Loading polarfire.clk_div
+# Loading polarfire.pfsoc_f2h_interrupt
+# Loading polarfire.pfsoc_h2f_interrupt
+# Loading polarfire.g5_fic64
+# Loading polarfire.MSS_AXI_BFM_SLV
+# Loading polarfire.MSS_BFM_AXISLAVE
+# Loading polarfire.MSS_BFM_AXISLAVEEXT
+# Loading polarfire.g5_fic64_2
+# Loading polarfire.g5_fic32_3
+# Loading polarfire.MSS_QOS_Master
+# Loading polarfire.g5soc_ddr_behv_top
+# Loading polarfire.g5soc_ddr_behv
+# Loading polarfire.axi_seg1
+# Loading polarfire.g5soc_ddr_behv_cnfg
+# Loading polarfire.g5_mss_fic4
+# Loading polarfire.negmuxflop
+# Loading polarfire.MSS_CRYPTO
+# Loading polarfire.expa
+# Loading polarfire.expbiu
+# Loading polarfire.expdma
+# Loading polarfire.expdmaf
+# Loading polarfire.mss_l2cache_slv
+# Loading polarfire.mss_bfm_l2cahe_slave
+# Loading polarfire.INBUF
+# Loading polarfire.g5soc_ddr_axi_slave
+# Loading polarfire.Queue_RD
+# Loading polarfire.g5soc_ddr_mem
+# Loading polarfire.DDR_clk_gen
+# Loading polarfire.Queue_WR
+# Loading polarfire.UDP_GBLAT_T
+# Loading polarfire.UDP_MUX2
+# Loading C:/Microchip/Libero_SoC_v2023.2/Designer/lib/modelsimpro/pli/pf_crypto_win_me_pli.dll
+# CRYPTO: warning PLI simulation is disabled
+#  
+###########################################################################
+# AMBA BFM Model
+# Version 2.1 22Dec08
+#  
+# Opening BFM Script file PFSOC_MSS_FIC0.vec
+# Read 18 Vectors - Compiler Version 26.28
+#  PFSOC_FIC_0_BFM :Filenames referenced in Vectors
+#   PFSOC_MSS_C0_PFSOC_MSS_FIC0_user.bfm
+# PFSOC_FIC_0_BFM:20:return
+#############################################################################
+#  
+# FIC_0 BFM Simulation Complete - 1 Instructions - NO ERRORS
+#  
+#############################################################################
+#  
+#  
+###########################################################################
+# AMBA BFM Model
+# Version 2.1 22Dec08
+#  
+# Opening BFM Script file PFSOC_MSS_FIC1.vec
+# Read 18 Vectors - Compiler Version 26.28
+#  PFSOC_FIC_1_BFM :Filenames referenced in Vectors
+#   PFSOC_MSS_C0_PFSOC_MSS_FIC1_user.bfm
+# PFSOC_FIC_1_BFM:20:return
+#############################################################################
+#  
+# FIC_1 BFM Simulation Complete - 1 Instructions - NO ERRORS
+#  
+#############################################################################
+#  
+#  
+###########################################################################
+# AMBA BFM Model
+# Version 2.1 22Dec08
+#  
+# Opening BFM Script file PFSOC_MSS_FIC3.vec
+# Read 580 Vectors - Compiler Version 26.28
+#  PFSOC_FIC_3_BFM :Filenames referenced in Vectors
+#   PFSOC_MSS_C0_PFSOC_MSS_FIC3_user.bfm
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM:MESSAGE:  START BFM file 'PFSOC_MSS_C0_PFSOC_MSS_FIC3_user.bfm' to access FIC_3
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM:MESSAGE:  REDEFINE the BFM Bus TimeOut period to 10,000 clocks
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM:58:timeout 10000
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM:MESSAGE:  WAIT until 4 us to START 1st bus transaction
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM:72:wait 275  starting at 1131 ns
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM:MESSAGE:   SPECIAL dummy BFM 64-bit BFM Read command to satisfy the Libero SoC v12.5 software.
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM: (WARNING) read64 64 bit command on 32 bit AHB bus is not allowed at 3331 ns
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM:MESSAGE:   Configure CoreTimer in Continuous Mode
+# PFSOC_FIC_3_BFM:****************************************************************
+# PFSOC_FIC_3_BFM: 
+# PFSOC_FIC_3_BFM:Set the prescaler to divide by 8
+# PFSOC_FIC_3_BFM:108:write w 00000000 4000000c 00000002 at 3371 ns
+# PFSOC_FIC_3_BFM: Data Write 4000000c 00000002
+# PFSOC_FIC_3_BFM:Set the timer to continuous mode and enable it
+# PFSOC_FIC_3_BFM:111:write w 00000000 40000008 00000003 at 3451 ns
+# PFSOC_FIC_3_BFM: Data Write 40000008 00000003
+# PFSOC_FIC_3_BFM:Load 4 as decrement value. Generates an interrupt every 5 prescaler cycles
+# PFSOC_FIC_3_BFM:5 * 8 * 10ns = 400ns period between interrupts
+# PFSOC_FIC_3_BFM:114:write w 00000000 40000000 00000004 at 3531 ns
+# PFSOC_FIC_3_BFM: Data Write 40000000 00000004
+# PFSOC_FIC_3_BFM:115:call 448
+# PFSOC_FIC_3_BFM:134:int 1
+# PFSOC_FIC_3_BFM:136:set 2= 0x00000008 (8)
+# PFSOC_FIC_3_BFM:137:while 00000008 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 3611 ns
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 3651 ns
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 3731 ns
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 3811 ns
+# INFO : F2H_INTERRUPT[0] is asserted
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 3851 ns
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000007 (7)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000007
+# PFSOC_FIC_3_BFM:143:if 00000007 func 00000007
+# PFSOC_FIC_3_BFM:Disable the timer for 100 PCLK cycles (1 microsecond)
+# PFSOC_FIC_3_BFM:145:write w 00000000 40000008 00000002 at 3891 ns
+# PFSOC_FIC_3_BFM: Data Write 40000008 00000002
+# PFSOC_FIC_3_BFM:146:wait 100  starting at 3971 ns
+# PFSOC_FIC_3_BFM:Re-enable the timer
+# PFSOC_FIC_3_BFM:148:write w 00000000 40000008 00000003 at 4771 ns
+# PFSOC_FIC_3_BFM: Data Write 40000008 00000003
+# PFSOC_FIC_3_BFM:149:else 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000007 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 4851 ns
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 4891 ns
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 4971 ns
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 5051 ns
+# INFO : F2H_INTERRUPT[0] is asserted
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 5091 ns
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000006 (6)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000006
+# PFSOC_FIC_3_BFM:143:if 00000006 func 00000007
+# PFSOC_FIC_3_BFM:150:if 00000006 func 00000003
+# PFSOC_FIC_3_BFM:157:endif 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000006 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 5131 ns
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 5171 ns
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 5251 ns
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 5331 ns
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 5371 ns
+# INFO : F2H_INTERRUPT[0] is asserted
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000005 (5)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000005
+# PFSOC_FIC_3_BFM:143:if 00000005 func 00000007
+# PFSOC_FIC_3_BFM:150:if 00000005 func 00000003
+# PFSOC_FIC_3_BFM:157:endif 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000005 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 5411 ns
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 5451 ns
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 5531 ns
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 5611 ns
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 5651 ns
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000004 (4)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000004
+# PFSOC_FIC_3_BFM:143:if 00000004 func 00000007
+# PFSOC_FIC_3_BFM:150:if 00000004 func 00000003
+# PFSOC_FIC_3_BFM:157:endif 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000004 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 5691 ns
+# INFO : F2H_INTERRUPT[0] is asserted
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 5731 ns
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 5811 ns
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 5891 ns
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 5931 ns
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000003 (3)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000003
+# PFSOC_FIC_3_BFM:143:if 00000003 func 00000007
+# PFSOC_FIC_3_BFM:150:if 00000003 func 00000003
+# PFSOC_FIC_3_BFM:Disable the TIMINT interrupt for 100 PCLK cycles (1 microsecond)
+# PFSOC_FIC_3_BFM:152:write w 00000000 40000008 00000001 at 5971 ns
+# PFSOC_FIC_3_BFM: Data Write 40000008 00000001
+# PFSOC_FIC_3_BFM:153:wait 100  starting at 6051 ns
+# PFSOC_FIC_3_BFM:Re-enable the TIMINT interrupt
+# PFSOC_FIC_3_BFM:155:write w 00000000 40000008 00000003 at 6851 ns
+# INFO : F2H_INTERRUPT[0] is asserted
+# PFSOC_FIC_3_BFM: Data Write 40000008 00000003
+# PFSOC_FIC_3_BFM:156:endif 
+# PFSOC_FIC_3_BFM:157:endif 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000003 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 6931 ns
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 6971 ns
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 7051 ns
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 7131 ns
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 7171 ns
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000002 (2)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000002
+# PFSOC_FIC_3_BFM:143:if 00000002 func 00000007
+# PFSOC_FIC_3_BFM:150:if 00000002 func 00000003
+# PFSOC_FIC_3_BFM:157:endif 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000002 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 7211 ns
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 7251 ns
+# INFO : F2H_INTERRUPT[0] is asserted
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 7331 ns
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 7411 ns
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 7451 ns
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000001 (1)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000001
+# PFSOC_FIC_3_BFM:143:if 00000001 func 00000007
+# PFSOC_FIC_3_BFM:150:if 00000001 func 00000003
+# PFSOC_FIC_3_BFM:157:endif 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000001 func 00000000
+# PFSOC_FIC_3_BFM:138:ioclr 0 at 7491 ns
+# PFSOC_FIC_3_BFM:139:call 401
+# PFSOC_FIC_3_BFM:Wait for interrupt assertion
+# PFSOC_FIC_3_BFM:124:pollbit w 00000000 40000014 33 x at 7531 ns
+# PFSOC_FIC_3_BFM:Clear the interrupt by writing to the Interrupt clear register 
+# PFSOC_FIC_3_BFM:126:write w 00000000 40000010 00000001 at 7611 ns
+# INFO : F2H_INTERRUPT[0] is asserted
+# PFSOC_FIC_3_BFM: Data Write 40000010 00000001
+# PFSOC_FIC_3_BFM:127:wait 2  starting at 7691 ns
+# PFSOC_FIC_3_BFM:Interrupt cleared
+# PFSOC_FIC_3_BFM:130:return
+# PFSOC_FIC_3_BFM:140:ioset 0 at 7731 ns
+# PFSOC_FIC_3_BFM:141:set 2= 0x00000000 (0)
+# PFSOC_FIC_3_BFM:Interrupt Count 00000000
+# PFSOC_FIC_3_BFM:143:if 00000000 func 00000007
+# PFSOC_FIC_3_BFM:150:if 00000000 func 00000003
+# PFSOC_FIC_3_BFM:157:endif 
+# PFSOC_FIC_3_BFM:158:endwhile
+# PFSOC_FIC_3_BFM:137:while 00000000 func 00000000
+# PFSOC_FIC_3_BFM:159:return
+# PFSOC_FIC_3_BFM:Disable the timer
+# PFSOC_FIC_3_BFM:117:write w 00000000 40000008 00000002 at 7771 ns
+# PFSOC_FIC_3_BFM: Data Write 40000008 00000002
+# PFSOC_FIC_3_BFM:118:wait 100  starting at 7851 ns
+# PFSOC_FIC_3_BFM:119:return
+#############################################################################
+#  
+# FIC_3 BFM Simulation Complete - 188 Instructions - NO ERRORS
+#  
+#############################################################################
+#  
+# End time: 10:43:24 on Dec 23,2023, Elapsed time: 0:00:55
+# Errors: 0, Warnings: 0

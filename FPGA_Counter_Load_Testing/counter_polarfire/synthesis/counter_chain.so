@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<SynplifyOutput>
+	<result>Success</result>
+	<design>counter_chain</design>
+	<target_verilog>C:\Microchip_Prj\Module3\counter_polarfire\synthesis\counter_chain.vm</target_verilog>
+</SynplifyOutput>

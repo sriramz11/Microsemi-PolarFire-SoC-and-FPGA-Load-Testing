@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<?xml-stylesheet href="rptstyle.xsl" type="text/xsl" ?>
+<doc>
+<text>SmartTime Version 2023.2.0.8</text>
+<text>Microsemi Corporation - Microchip Libero Software Release v2023.2 (Version 2023.2.0.8)
+Date: Sat Dec 23 10:48:00 2023 </text>
+<table>
+<header>
+</header>
+<row>
+ <cell>Design</cell>
+ <cell>Top</cell>
+</row>
+<row>
+ <cell>Family</cell>
+ <cell>PolarFireSoC</cell>
+</row>
+<row>
+ <cell>Die</cell>
+ <cell>MPFS095T</cell>
+</row>
+<row>
+ <cell>Package</cell>
+ <cell>FCSG325</cell>
+</row>
+<row>
+ <cell>Temperature Range</cell>
+ <cell>0 - 100 C</cell>
+</row>
+<row>
+ <cell>Voltage Range</cell>
+ <cell>0.97 - 1.03 V</cell>
+</row>
+<row>
+ <cell>Speed Grade</cell>
+ <cell>-1</cell>
+</row>
+</table>
+<text></text>
+<text></text>
+<section>
+<name>Coverage Summary</name>
+<text></text>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Setup</cell>
+ <cell>          236</cell>
+ <cell>            0</cell>
+ <cell>          236</cell>
+</row>
+<row>
+ <cell>Recovery</cell>
+ <cell>          118</cell>
+ <cell>           16</cell>
+ <cell>          134</cell>
+</row>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Setup</cell>
+ <cell>          354</cell>
+ <cell>           16</cell>
+ <cell>          370</cell>
+</row>
+<separator/>
+<row>
+ <cell>Hold</cell>
+ <cell>          236</cell>
+ <cell>            0</cell>
+ <cell>          236</cell>
+</row>
+<row>
+ <cell>Removal</cell>
+ <cell>          118</cell>
+ <cell>           16</cell>
+ <cell>          134</cell>
+</row>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Hold</cell>
+ <cell>          354</cell>
+ <cell>           16</cell>
+ <cell>          370</cell>
+</row>
+</table>
+<section>
+<name>Clock domain: </name>
+<text>PF_CCC_C0_0/PF_CCC_C0_0/pll_inst_0/OUT0</text>
+<text></text>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Setup</cell>
+ <cell>          236</cell>
+ <cell>            0</cell>
+ <cell>          236</cell>
+</row>
+<row>
+ <cell>Recovery</cell>
+ <cell>          118</cell>
+ <cell>           16</cell>
+ <cell>          134</cell>
+</row>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Setup</cell>
+ <cell>          354</cell>
+ <cell>           16</cell>
+ <cell>          370</cell>
+</row>
+<separator/>
+<row>
+ <cell>Hold</cell>
+ <cell>          236</cell>
+ <cell>            0</cell>
+ <cell>          236</cell>
+</row>
+<row>
+ <cell>Removal</cell>
+ <cell>          118</cell>
+ <cell>           16</cell>
+ <cell>          134</cell>
+</row>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Hold</cell>
+ <cell>          354</cell>
+ <cell>           16</cell>
+ <cell>          370</cell>
+</row>
+</table>
+<section>
+<name>Enhancement Suggestions</name>
+<text></text>
+<text> - Max input delay constraint missing on port:</text>
+<text>   </text>
+<list>
+ <item>EXT_RST_N</item>
+</list>
+<text></text>
+<text> - Min input delay constraint missing on port:</text>
+<text>   </text>
+<list>
+ <item>EXT_RST_N</item>
+</list>
+<text></text>
+<text></text>
+<text></text>
+<text> - Recovery unconstrained for the following pins:</text>
+<text>   </text>
+<list>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_0:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_10:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_12:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_13:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_14:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_1:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_2:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_3:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_4:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_5:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_6:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_7:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_8:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_9:ALn</item>
+</list>
+<text></text>
+<text> - Removal unconstrained for the following pins:</text>
+<text>   </text>
+<list>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_0:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_10:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_11:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_12:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_13:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_14:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_15:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_1:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_2:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_3:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_4:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_5:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_6:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_7:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_8:ALn</item>
+ <item>CORERESET_PF_C0_0/CORERESET_PF_C0_0/dff_9:ALn</item>
+</list>
+<text></text>
+</section>
+</section>
+<section>
+<name>Clock domain: </name>
+<text>osc_rc160mhz</text>
+<text></text>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Recovery</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<separator/>
+<row>
+ <cell>Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Removal</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+</table>
+</section>
+<section>
+<name>Clock domain: </name>
+<text>REFCLK</text>
+<text></text>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Recovery</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<separator/>
+<row>
+ <cell>Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Removal</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<row>
+ <cell>Total Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+</table>
+</section>
+<section>
+<name>Input to Output</name>
+<table>
+<header>
+ <cell>Type of check</cell>
+ <cell>Constrained</cell>
+ <cell>UnConstrained</cell>
+ <cell>Total</cell>
+</header>
+<row>
+ <cell>Output Setup</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+<separator/>
+<row>
+ <cell>Output Hold</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+ <cell>            0</cell>
+</row>
+</table>
+</section>
+</section>
+</doc>

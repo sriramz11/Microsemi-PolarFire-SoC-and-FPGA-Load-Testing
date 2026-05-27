@@ -1,0 +1,306 @@
+# Sun Oct 12 02:36:37 2025
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-3
+Install: C:\Microchip\Libero_SoC_v2024.2\SynplifyPro
+OS: Windows 10 or later
+Hostname: ASUS
+
+Implementation : synthesis
+Synopsys Microchip Technology Mapper, Version map202309actp1, Build 008R, Built Jul 25 2024 08:49:59, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 185MB peak: 185MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 188MB peak: 200MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 188MB peak: 200MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 190MB peak: 200MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:01s; Memory used current: 191MB peak: 200MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 247MB peak: 247MB)
+
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 251MB peak: 251MB)
+
+
+Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic. 
+
+Starting factoring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 251MB peak: 252MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 252MB peak: 252MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+NConnInternalConnection caching is on
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 252MB peak: 253MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 253MB peak: 253MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 253MB peak: 253MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 253MB peak: 253MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:03s; Memory used current: 253MB peak: 254MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 253MB peak: 254MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:03s		     3.74ns		   9 /        37
+
+Added 0 Buffers
+Added 0 Cells via replication
+	Added 0 Sequential Cells via replication
+	Added 0 Combinational Cells via replication
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 254MB peak: 254MB)
+
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 254MB peak: 255MB)
+
+
+Starting CDBProcessSetClockGroups... (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:04s; Memory used current: 254MB peak: 255MB)
+
+
+Finished with CDBProcessSetClockGroups (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 254MB peak: 255MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 207MB peak: 255MB)
+
+Writing Analyst data base C:\Microschip_Prj\2025\prj1\Shifter\synthesis\synwork\Shifter_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 255MB peak: 255MB)
+
+Writing Verilog Simulation files
+@N: BW103 |The default time unit for the Synopsys Constraint File (SDC or FDC) is 1ns.
+@N: BW107 |Synopsys Constraint File capacitance units using default value of 1pF 
+@W: BW156 :|Option "-name" of set_clock_groups cannot be forward-annotated; there is no equivalent option in your place-and-route tool.
+
+Finished Writing Verilog Simulation files (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 256MB peak: 256MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 256MB peak: 256MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:06s; Memory used current: 255MB peak: 256MB)
+
+@W: MT420 |Found inferred clock Shifter|clk with period 10.00ns. Please declare a user-defined clock on port clk.
+
+
+##### START OF TIMING REPORT #####[
+# Timing report written on Sun Oct 12 02:36:43 2025
+#
+
+
+Top view:               Shifter
+Requested Frequency:    100.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    C:\Microschip_Prj\2025\prj1\Shifter\designer\Shifter\synthesis.fdc
+                       
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: 3.921
+
+                   Requested     Estimated     Requested     Estimated               Clock        Clock     
+Starting Clock     Frequency     Frequency     Period        Period        Slack     Type         Group     
+------------------------------------------------------------------------------------------------------------
+Shifter|clk        100.0 MHz     463.6 MHz     10.000        2.157         3.921     inferred     (multiple)
+============================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                    |    rise  to  rise   |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+----------------------------------------------------------------------------------------------------------------
+Starting     Ending       |  constraint  slack  |  constraint  slack  |  constraint  slack  |  constraint  slack
+----------------------------------------------------------------------------------------------------------------
+Shifter|clk  Shifter|clk  |  10.000      8.741  |  No paths    -      |  5.000       3.921  |  No paths    -    
+================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: Shifter|clk
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+             Starting                                    Arrival          
+Instance     Reference       Type     Pin     Net        Time        Slack
+             Clock                                                        
+--------------------------------------------------------------------------
+ld_reg       Shifter|clk     SLE      Q       ld_reg     0.218       3.921
+Q[0]         Shifter|clk     SLE      Q       Q[0]       0.218       4.658
+Q[1]         Shifter|clk     SLE      Q       Q[1]       0.218       4.658
+Q[2]         Shifter|clk     SLE      Q       Q[2]       0.218       4.658
+Q[3]         Shifter|clk     SLE      Q       Q[3]       0.218       4.658
+Q[4]         Shifter|clk     SLE      Q       Q[4]       0.218       4.658
+Q[5]         Shifter|clk     SLE      Q       Q[5]       0.218       4.658
+Q[6]         Shifter|clk     SLE      Q       Q[6]       0.218       4.658
+Q[7]         Shifter|clk     SLE      Q       Q[7]       0.218       4.658
+Q[8]         Shifter|clk     SLE      Q       Q[8]       0.218       4.658
+==========================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+             Starting                                       Required          
+Instance     Reference       Type     Pin     Net           Time         Slack
+             Clock                                                            
+------------------------------------------------------------------------------
+Qout[0]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[1]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[2]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[3]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[4]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[5]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[6]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[7]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[8]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+Qout[9]      Shifter|clk     SLE      EN      ld_reg_or     4.873        3.921
+==============================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      5.000
+    - Setup time:                            0.127
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         4.873
+
+    - Propagation time:                      0.952
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     3.921
+
+    Number of logic level(s):                1
+    Starting point:                          ld_reg / Q
+    Ending point:                            Qout[0] / EN
+    The start point is clocked by            Shifter|clk [rising] (rise=0.000 fall=5.000 period=10.000) on pin CLK
+    The end   point is clocked by            Shifter|clk [falling] (rise=0.000 fall=5.000 period=10.000) on pin CLK
+
+Instance / Net              Pin      Pin               Arrival     No. of    
+Name               Type     Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------
+ld_reg             SLE      Q        Out     0.218     0.218 r     -         
+ld_reg             Net      -        -       0.118     -           1         
+ld_reg_or          CFG2     A        In      -         0.336 r     -         
+ld_reg_or          CFG2     Y        Out     0.051     0.387 r     -         
+ld_reg_or          Net      -        -       0.565     -           16        
+Qout[0]            SLE      EN       In      -         0.952 r     -         
+=============================================================================
+Total path delay (propagation time + setup) of 1.079 is 0.396(36.7%) logic and 0.683(63.3%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 256MB peak: 256MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 256MB peak: 257MB)
+
+---------------------------------------
+Resource Usage Report for Shifter 
+
+Mapping to part: mpfs025tfcvg484-1
+Cell usage:
+CLKINT          1 use
+CFG1           2 uses
+CFG2           2 uses
+CFG3           3 uses
+CFG4           3 uses
+
+
+Sequential Cells: 
+SLE            37 uses
+
+DSP Blocks:    0 of 68 (0%)
+
+I/O ports: 20
+I/O primitives: 20
+INBUF          4 uses
+OUTBUF         16 uses
+
+
+Global Clock Buffers: 1
+
+Total LUTs:    10
+
+Extra resources required for RAM and MACC_PA interface logic during P&R:
+
+RAM64X12 Interface Logic : SLEs = 0; LUTs = 0;
+RAM1K20  Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
+
+Total number of SLEs after P&R:  37 + 0 + 0 + 0 = 37;
+Total number of LUTs after P&R:  10 + 0 + 0 + 0 = 10;
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 126MB peak: 257MB)
+
+Process took 0h:00m:06s realtime, 0h:00m:06s cputime
+# Sun Oct 12 02:36:44 2025
+
+###########################################################]

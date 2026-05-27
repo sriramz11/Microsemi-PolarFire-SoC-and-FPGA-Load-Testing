@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<SynplifyOutput>
+	<result>Success</result>
+	<design>Counter16</design>
+	<target_verilog>C:\Microchip_Prj\Counter16\Counter16\synthesis\Counter16.vm</target_verilog>
+</SynplifyOutput>

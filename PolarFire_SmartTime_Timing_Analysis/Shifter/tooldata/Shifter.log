@@ -1,0 +1,16 @@
+Project Name: Shifter
+Location: C:\Microschip_Prj\2025\prj1\Shifter
+Description: 
+Preferred HDL Type: Verilog
+
+#-----------------------------------------------------
+                  Device Details
+#-----------------------------------------------------
+
+Part Number    : MPFS025T-1FCSG325E
+Family         : PolarFireSoC
+Die            : MPFS025T
+Package        : FCSG325
+Speed          : -1
+Core Voltage   : 1.0
+Range          : EXT

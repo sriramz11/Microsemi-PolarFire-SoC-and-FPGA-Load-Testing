@@ -1,0 +1,11 @@
+@P:  Worst Slack : 8.834
+@P:  shift_reg32|CLK - Estimated Frequency : 857.5 MHz
+@P:  shift_reg32|CLK - Requested Frequency : 100.0 MHz
+@P:  shift_reg32|CLK - Estimated Period : 1.166
+@P:  shift_reg32|CLK - Requested Period : 10.000
+@P:  shift_reg32|CLK - Slack : 8.834
+@P: shift_reg32 Part : mpfs095tfcvg784-1
+@P: shift_reg32 Register bits  : 32 
+@P: shift_reg32 DSP Blocks  : 0
+@P: shift_reg32 I/O primitives : 36
+@P:  CPU Time : 0h:00m:08s

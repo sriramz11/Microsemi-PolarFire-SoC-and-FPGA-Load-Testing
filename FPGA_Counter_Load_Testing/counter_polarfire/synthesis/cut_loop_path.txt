@@ -1,0 +1,523 @@
+
+Path:
+
+instance counter_gen_block\[2298\]\.U_Counter_Inst.Q[15:0] (cell scounter)
+output   counter_gen_block\[2298\]\.U_Counter_Inst.Q[15:0].Q[3]
+net      counter_gen_block\[2298\]\.U_Counter_Inst.Q[3]
+input    counter_gen_block\[2298\]\.U_Counter_Inst.TC_5.I[0]
+instance counter_gen_block\[2298\]\.U_Counter_Inst.TC_5 (cell and)
+output   counter_gen_block\[2298\]\.U_Counter_Inst.TC_5.OUT
+net      counter_gen_block\[2298\]\.U_Counter_Inst.TC_5
+input    counter_gen_block\[2298\]\.U_Counter_Inst.TC.I[0]
+instance counter_gen_block\[2298\]\.U_Counter_Inst.TC (cell and)
+
+End path
+
+Worst Path to Pin for instance counter_gen_block\[2298\]\.U_Counter_Inst.TC 
+
+
+Clock table:
+
+type  id |  per(ns) |     load |   fanout | group name                       | clock name                      
+---- ----+----------+----------+----------+----------------------------------+---------------------------------
+   C      0      10.00       0.00          0   system_clkgroup                    System                          
+			.syn_refclock_type	[int]    9
+   C      1      10.00       0.00          0   async_clock_clkgroup               (no clock)                      
+			.syn_refclock_type	[int]    10
+   C      2      10.00       0.00       2300   Inferred_clkgroup_0                counter_chain|CLK_IN            
+               port   CLK_IN
+			.cdb	
+				1002	
+					-group	
+						0	[int]    1
+			.syn_refclock_type	[int]    6
+--- -----+----------+----------+----------+----------------------------------+---------------------------------
+
+End of Clock table:
+
+
+Clock Commands:
+
+  consid   names   split    user    resolved   generated name
+  ------   -----   -----    ----    --------   --------- ----
+    1001                                                 counter_chain|CLK_IN
+
+End of Clock Commands
+
+
+Clock Objects:
+
+     command    resolved                                 
+      consid      consid    user    resolved   generated name
+     -------     -------    ----    --------   --------- ----
+        1001        1001                                 counter_chain|CLK_IN
+
+End of Clock Objects
+
+
+Constraints:
+
+
+Artificial Constraints Assignment:
+
+
+End of Constraints:
+
+
+CDB:
+
+    1001 define_clock -name { counter_chain|CLK_IN } -period { 10.000000 } -clockgroup { Inferred_clkgroup_0 } -internal { 6 } { p:CLK_IN }
+    1002 set_clock_groups -internal { 6 } -name { Inferred_clkgroup_0_1 } -derive -asynchronous -group { counter_chain|CLK_IN }
+
+End of CDB:
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                                      |    rise  to  rise   |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+----------------------------------------------------------------------------------------------------------------------------------
+Starting              Ending                |  constraint  slack  |  constraint  slack  |  constraint  slack  |  constraint  slack
+----------------------------------------------------------------------------------------------------------------------------------
+counter_chain|CLK_IN  counter_chain|CLK_IN  |  10.000      False  |  No paths    -      |  No paths    -      |  No paths    -    
+==================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+Instances: 
+
+counter_gen_block\[2298\]\.U_Counter_Inst.TC	Cell=and Port=3 Model=prim level=62600 state=0x4004001  
+			Model (MAX) for TAARC_ALWAYS_APPLY (generated):
+				[1 FALL] => [0 FALL] delay = 0.7927, slope = 0.0001
+				[1 RISE] => [0 RISE] delay = 0.7927, slope = 0.0001
+				[2 FALL] => [0 FALL] delay = 0.7927, slope = 0.0001
+				[2 RISE] => [0 RISE] delay = 0.7927, slope = 0.0001
+		Inst's props
+		Cell's props
+		View's props
+			o[0] OUT	0.000000 state=0x0	tc_wire[2298]	level=62610
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=2049.781:0.0001 	fall=2049.781:0.0001
+					[require]	rise=9.2682:-2040.5128 	fall=9.2682:-2040.5128
+			i[1] I[0] state=0x0	counter_gen_block\[2298\]\.U_Counter_Inst.TC_5	level=62590
+				[Data				[data record - input] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=2048.9883:0.0001 	fall=2048.9883:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			i[2] I[1] state=0x0	counter_gen_block\[2298\]\.U_Counter_Inst.TC_14	level=110
+				[Data				[data record - input] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=2.8385:0.0001 	fall=2.8385:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+counter_gen_block\[2298\]\.U_Counter_Inst.TC_5	Cell=and Port=3 Model=prim level=62580 state=0x4004000  
+			Model (MAX) for TAARC_ALWAYS_APPLY (generated):
+				[1 FALL] => [0 FALL] delay = 0.4677, slope = 0.0001
+				[1 RISE] => [0 RISE] delay = 0.4677, slope = 0.0001
+				[2 FALL] => [0 FALL] delay = 0.4677, slope = 0.0001
+				[2 RISE] => [0 RISE] delay = 0.4677, slope = 0.0001
+		Inst's props
+		Cell's props
+		View's props
+			o[0] OUT	0.000000 state=0x0	counter_gen_block\[2298\]\.U_Counter_Inst.TC_5	level=62590
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=2048.9883:0.0001 	fall=2048.9883:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			i[1] I[0] state=0x0	counter_gen_block\[2298\]\.U_Counter_Inst.Q[3]	level=10
+				[Data				[data record - input] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			i[2] I[1] state=0x0	counter_gen_block\[2298\]\.U_Counter_Inst.TC_0	level=62570
+				[Data				[data record - input] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=2048.5206:0.0001 	fall=2048.5206:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+counter_gen_block\[2298\]\.U_Counter_Inst.Q[15:0]	Cell=scounter Port=39 Model=prim level=0 state=0x9084082  
+			Model (MAX) for TAARC_ALWAYS_APPLY (generated):
+				[17 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[17 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[33 FALL] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[33 RISE] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[34 RISE] => [0 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [1 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [2 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [3 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [4 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [5 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [6 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [7 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [8 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [9 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [10 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [11 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [12 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [13 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [14 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [15 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [16 CHANGE] delay = 0.0, slope = 0.0001
+				[35 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[35 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+			Model (MAX) for TAARC_CLOCK_PROP (generated):
+				[17 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[17 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[33 FALL] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[33 RISE] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[34 RISE] => [0 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [1 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [2 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [3 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [4 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [5 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [6 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [7 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [8 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [9 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [10 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [11 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [12 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [13 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [14 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [15 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [16 CHANGE] delay = 0.0, slope = 0.0001
+				[35 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[35 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+			Model (MAX) for TAARC_DATA_FRWRD (generated):
+				[17 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[17 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[33 FALL] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[33 RISE] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[34 RISE] => [0 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [1 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [2 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [3 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [4 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [5 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [6 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [7 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [8 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [9 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [10 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [11 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [12 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [13 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [14 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [15 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [16 CHANGE] delay = 0.0, slope = 0.0001
+				[35 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[35 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+			Model (MAX) for TAARC_DATA_BKWRD (generated):
+				[17 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[17 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[18 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[19 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[20 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[21 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[22 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[23 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[24 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[25 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[26 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[27 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[28 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[29 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[30 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[31 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[32 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[33 FALL] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[33 RISE] => [34 SETUP_RISE] delay = 1.4636, slope = 0.0001
+				[34 RISE] => [0 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [1 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [2 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [3 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [4 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [5 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [6 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [7 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [8 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [9 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [10 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [11 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [12 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [13 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [14 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [15 CHANGE] delay = 0.5, slope = 0.0001
+				[34 RISE] => [16 CHANGE] delay = 0.0, slope = 0.0001
+				[35 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[35 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[36 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[37 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 FALL] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+				[38 RISE] => [34 SETUP_RISE] delay = 0.7318, slope = 0.0001
+		Inst's props
+			.resetpat	[string] 0000000000000000
+			.rtl_origname	[string] Q
+			.syn_ai_clock	
+				counter_chain|CLK_IN	
+					rise	[int]    1
+				System	
+					rise	[int]    1
+		Cell's props
+		View's props
+			o[0] Q[0]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[0]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[1] Q[1]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[1]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[2] Q[2]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[2]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[3] Q[3]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[3]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[4] Q[4]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[4]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[5] Q[5]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[5]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[6] Q[6]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[6]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[7] Q[7]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[7]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[8] Q[8]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[8]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[9] Q[9]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[9]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[10] Q[10]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[10]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[11] Q[11]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[11]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[12] Q[12]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[12]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[13] Q[13]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[13]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[14] Q[14]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[14]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[15] Q[15]	0.000000 state=0x400	counter_gen_block\[2298\]\.U_Counter_Inst.Q[15]	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.5:0.0001 	fall=0.5:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			o[16] CO	0.000000 state=0x400	N_6713	level=10
+				[Data				[data record - output] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.0:0.0001 	fall=0.0:0.0001
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			i[17] D[0] state=0x800	GND	level=10
+			i[18] D[1] state=0x800	GND	level=10
+			i[19] D[2] state=0x800	GND	level=10
+			i[20] D[3] state=0x800	GND	level=10
+			i[21] D[4] state=0x800	GND	level=10
+			i[22] D[5] state=0x800	GND	level=10
+			i[23] D[6] state=0x800	GND	level=10
+			i[24] D[7] state=0x800	GND	level=10
+			i[25] D[8] state=0x800	GND	level=10
+			i[26] D[9] state=0x800	GND	level=10
+			i[27] D[10] state=0x800	GND	level=10
+			i[28] D[11] state=0x800	GND	level=10
+			i[29] D[12] state=0x800	GND	level=10
+			i[30] D[13] state=0x800	GND	level=10
+			i[31] D[14] state=0x800	GND	level=10
+			i[32] D[15] state=0x800	GND	level=10
+			i[33] CI state=0x800	VCC	level=10
+			i[34] C state=0x2	CLK_IN	[clock]	level=50
+				[Data				[data record - input] - MAX]
+					[event]		ref=(no clock):r cons=NIL history=NIL period=10.0
+					[arrival]	rise=2.1366:0.0 	fall=2.1263:0.0
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+				[Clock				[clock record - input] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=0.0:0.0 	fall=0.0:0.0
+			.syn_ai_clock	
+				counter_chain|CLK_IN	
+					rise	[int]    1
+			i[35] R state=0x808	RESET_N	level=50
+				[Data				[data record - input] - MAX]
+					[event]		ref=(no clock):r cons=NIL history=NIL period=10.0
+					[arrival]	rise=8.2536:0.0 	fall=8.2433:0.0
+					[require]	rise=NaN:NaN 	fall=NaN:NaN
+			i[36] LD state=0x800	GND	level=10
+			i[37] EN state=0x800	tc_wire[2297]	level=62550
+				[Data				[data record - input] - MAX]
+					[event]		ref=counter_chain|CLK_IN:r cons=NIL history=NIL period=10.0
+					[arrival]	rise=2048.0529:0.0001 	fall=2048.0529:0.0001
+					[require]	rise=9.2682:-2038.7847 	fall=9.2682:-2038.7847
+			i[38] UPDN state=0x800	VCC	level=10
+
+End of Instances: 
+
+
+Instances list for Analyst x-probing: 
+
+select {  counter_gen_block€2298›ÆU_Counter_Inst.Q[15:0] counter_gen_block€2298›ÆU_Counter_Inst.TC counter_gen_block€2298›ÆU_Counter_Inst.TC_5 }
+End of Instances list for Analyst x-probing: 
+

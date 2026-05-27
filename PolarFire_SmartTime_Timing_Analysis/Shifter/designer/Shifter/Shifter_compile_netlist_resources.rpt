@@ -1,0 +1,137 @@
+Compile Report
+Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)
+Date: Sun Oct 12 02:36:51 2025
+
+Device Selection
++------------------------+--------------+
+| Family                 | PolarFireSoC |
+| Device                 | MPFS025T     |
+| Package                | FCSG325      |
+| Speed Grade            | -1           |
+| Core Voltage           | 1.0V         |
+| Part Range             | EXT          |
+| Default I/O technology | LVCMOS 1.8V  |
++------------------------+--------------+
+
+Source Files
++---------+----------------------------------------------------------+
+| Topcell | Shifter                                                  |
+| Format  | Verilog                                                  |
+| Source  | C:\Microschip_Prj\2025\prj1\Shifter\synthesis\Shifter.vm |
++---------+----------------------------------------------------------+
+
+Options
++----------------------------------------------------+----+
+| Limit the number of high fanout nets to display to | 10 |
++----------------------------------------------------+----+
+
+Resource Usage
++---------------------------+------+-------+------------+
+| Type                      | Used | Total | Percentage |
++---------------------------+------+-------+------------+
+| 4LUT                      | 8    | 22956 | 0.03       |
+| DFF                       | 37   | 22956 | 0.16       |
+| I/O Register              | 0    | 240   | 0.00       |
+| User I/O                  | 20   | 80    | 25.00      |
+| -- Single-ended I/O       | 20   | 80    | 25.00      |
+| -- Differential I/O Pairs | 0    | 40    | 0.00       |
+| uSRAM                     | 0    | 204   | 0.00       |
+| LSRAM                     | 0    | 84    | 0.00       |
+| Math                      | 0    | 68    | 0.00       |
+| H-Chip Global             | 1    | 24    | 4.17       |
+| PLL                       | 0    | 8     | 0.00       |
+| DLL                       | 0    | 8     | 0.00       |
+| Transceiver Lanes         | 0    | 2     | 0.00       |
+| Transceiver PCIe          | 0    | 2     | 0.00       |
+| MSS                       | 0    | 1     | 0.00       |
++---------------------------+------+-------+------------+
+
+Detailed Logic Resource Usage
++-----------------------+------+-----+
+| Type                  | 4LUT | DFF |
++-----------------------+------+-----+
+| Fabric Logic          | 8    | 37  |
+| uSRAM Interface Logic | 0    | 0   |
+| LSRAM Interface Logic | 0    | 0   |
+| Math Interface Logic  | 0    | 0   |
+| Total Used            | 8    | 37  |
++-----------------------+------+-----+
+
+I/O Function
++-------------------------------+--------------+-------------+-----------------+
+| Type                          | w/o register | w/ register | w/ DDR register |
++-------------------------------+--------------+-------------+-----------------+
+| Input I/O                     | 4            | 0           | 0               |
+| Output I/O                    | 16           | 0           | 0               |
+| Bidirectional I/O             | 0            | 0           | 0               |
+| Differential Input I/O Pairs  | 0            | 0           | 0               |
+| Differential Output I/O Pairs | 0            | 0           | 0               |
++-------------------------------+--------------+-------------+-----------------+
+
+Nets assigned to chip global resources
++--------+---------+---------------------+
+| Fanout | Type    | Name                |
++--------+---------+---------------------+
+| 37     | INT_NET | Net   : NN_1        |
+|        |         | Driver: I_1/U0_RGB1 |
+|        |         | Source: NETLIST     |
++--------+---------+---------------------+
+
+Nets assigned to row global resources
++--------+------+------+
+| Fanout | Type | Name |
++--------+------+------+
++--------+------+------+
+
+High fanout nets
++--------+---------+---------------------+
+| Fanout | Type    | Name                |
++--------+---------+---------------------+
+| 38     | INT_NET | Net   : reset_c     |
+|        |         | Driver: reset_ibuf  |
+| 16     | INT_NET | Net   : enable_or_Z |
+|        |         | Driver: enable_or   |
+| 16     | INT_NET | Net   : ld_reg_or_Z |
+|        |         | Driver: ld_reg_or   |
+| 4      | INT_NET | Net   : count_Z[0]  |
+|        |         | Driver: count[0]    |
+| 4      | INT_NET | Net   : enable_c    |
+|        |         | Driver: enable_ibuf |
+| 3      | INT_NET | Net   : count_Z[2]  |
+|        |         | Driver: count[2]    |
+| 3      | INT_NET | Net   : count_Z[1]  |
+|        |         | Driver: count[1]    |
+| 2      | INT_NET | Net   : Q_Z[14]     |
+|        |         | Driver: Q[14]       |
+| 2      | INT_NET | Net   : Q_Z[13]     |
+|        |         | Driver: Q[13]       |
+| 2      | INT_NET | Net   : Q_Z[12]     |
+|        |         | Driver: Q[12]       |
++--------+---------+---------------------+
+
+High fanout nets (through buffer trees)
++--------+---------+---------------------+
+| Fanout | Type    | Name                |
++--------+---------+---------------------+
+| 38     | INT_NET | Net   : reset_c     |
+|        |         | Driver: reset_ibuf  |
+| 16     | INT_NET | Net   : enable_or_Z |
+|        |         | Driver: enable_or   |
+| 16     | INT_NET | Net   : ld_reg_or_Z |
+|        |         | Driver: ld_reg_or   |
+| 4      | INT_NET | Net   : count_Z[0]  |
+|        |         | Driver: count[0]    |
+| 4      | INT_NET | Net   : enable_c    |
+|        |         | Driver: enable_ibuf |
+| 3      | INT_NET | Net   : count_Z[2]  |
+|        |         | Driver: count[2]    |
+| 3      | INT_NET | Net   : count_Z[1]  |
+|        |         | Driver: count[1]    |
+| 2      | INT_NET | Net   : Q_Z[14]     |
+|        |         | Driver: Q[14]       |
+| 2      | INT_NET | Net   : Q_Z[13]     |
+|        |         | Driver: Q[13]       |
+| 2      | INT_NET | Net   : Q_Z[12]     |
+|        |         | Driver: Q[12]       |
++--------+---------+---------------------+
+

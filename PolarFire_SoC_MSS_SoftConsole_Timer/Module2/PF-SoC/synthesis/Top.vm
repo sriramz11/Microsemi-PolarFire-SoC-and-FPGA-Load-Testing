@@ -1,0 +1,6106 @@
+//
+// Written by Synplify Pro 
+// Product Version "V-2023.09M-3"
+// Program "Synplify Pro", Mapper "map202309actp1, Build 008R"
+// Wed Oct 15 15:47:31 2025
+//
+// Source file index table:
+// Object locations will have the form <file>:<line>
+// file 0 "\c:\microchip\libero_soc_v2024.2\synplifypro\lib\generic\acg5.v "
+// file 1 "\c:\microchip\libero_soc_v2024.2\synplifypro\lib\vlog\hypermods.v "
+// file 2 "\c:\microchip\libero_soc_v2024.2\synplifypro\lib\vlog\scemi_objects.v "
+// file 3 "\c:\microchip\libero_soc_v2024.2\synplifypro\lib\vlog\scemi_pipes.svh "
+// file 4 "\c:\microchip_prj\module2\pf-soc\component\polarfire_syn_comps.v "
+// file 5 "\c:\microchip_prj\module2\pf-soc\component\work\corereset_pf_c0\corereset_pf_c0_0\core\corereset_pf.v "
+// file 6 "\c:\microchip_prj\module2\pf-soc\component\work\corereset_pf_c0\corereset_pf_c0.v "
+// file 7 "\c:\microchip_prj\module2\pf-soc\component\actel\directcore\coreapb3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v "
+// file 8 "\c:\microchip_prj\module2\pf-soc\component\actel\directcore\coreapb3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v "
+// file 9 "\c:\microchip_prj\module2\pf-soc\component\actel\directcore\coreapb3\4.2.100\rtl\vlog\core\coreapb3.v "
+// file 10 "\c:\microchip_prj\module2\pf-soc\component\work\coreapb3_c0\coreapb3_c0.v "
+// file 11 "\c:\microchip_prj\module2\pf-soc\component\actel\directcore\coretimer\2.0.103\rtl\vlog\core\coretimer.v "
+// file 12 "\c:\microchip_prj\module2\pf-soc\component\work\coretimer_c0\coretimer_c0.v "
+// file 13 "\c:\microchip_prj\module2\pf-soc\component\work\pfsoc_init_monitor_c0\pfsoc_init_monitor_c0_0\pfsoc_init_monitor_c0_pfsoc_init_monitor_c0_0_pfsoc_init_monitor.v "
+// file 14 "\c:\microchip_prj\module2\pf-soc\component\work\pfsoc_init_monitor_c0\pfsoc_init_monitor_c0.v "
+// file 15 "\c:\microchip_prj\module2\pf-soc\component\work\pfsoc_mss_c0\mss_byp_byp_byp_nobyp_byp_syn_comps.v "
+// file 16 "\c:\microchip_prj\module2\pf-soc\component\work\pfsoc_mss_c0\pfsoc_mss_c0.v "
+// file 17 "\c:\microchip_prj\module2\pf-soc\component\work\pf_ccc_c0\pf_ccc_c0_0\pf_ccc_c0_pf_ccc_c0_0_pf_ccc.v "
+// file 18 "\c:\microchip_prj\module2\pf-soc\component\work\pf_ccc_c0\pf_ccc_c0.v "
+// file 19 "\c:\microchip_prj\module2\pf-soc\component\work\pf_osc_c0\pf_osc_c0_0\pf_osc_c0_pf_osc_c0_0_pf_osc.v "
+// file 20 "\c:\microchip_prj\module2\pf-soc\component\work\pf_osc_c0\pf_osc_c0.v "
+// file 21 "\c:\microchip_prj\module2\pf-soc\component\work\top\top.v "
+// file 22 "\c:\microchip\libero_soc_v2024.2\synplifypro\lib\nlconst.dat "
+// file 23 "\c:\microchip_prj\module2\pf-soc\designer\top\synthesis.fdc "
+// file 24 "\c:/microchip_prj/module2/pf-soc/designer/top/synthesis.fdc "
+
+`timescale 100 ps/100 ps
+(* PSEL_SL16="5'b10000" , PSEL_SL15="5'b01111" , PSEL_SL14="5'b01110" , PSEL_SL13="5'b01101" , PSEL_SL12="5'b01100" , PSEL_SL11="5'b01011" , PSEL_SL10="5'b01010" , PSEL_SL9="5'b01001" , PSEL_SL8="5'b01000" , PSEL_SL7="5'b00111" , PSEL_SL6="5'b00110" , PSEL_SL5="5'b00101" , PSEL_SL4="5'b00100" , PSEL_SL3="5'b00011" , PSEL_SL2="5'b00010" , PSEL_SL1="5'b00001" , PSEL_SL0="5'b00000" *)module COREAPB3_MUXPTOB3 (
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA,
+  CoreAPB3_C0_0_APBmslave0_PRDATA,
+  CoreAPB3_C0_0_APBmslave0_PSELx
+)
+;
+output [31:0] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA ;
+input [31:0] CoreAPB3_C0_0_APBmslave0_PRDATA ;
+input CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire GND ;
+wire VCC ;
+// @7:89
+  CFG2 \PRDATA[0]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[0]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[0])
+);
+defparam \PRDATA[0] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[1]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[1]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[1])
+);
+defparam \PRDATA[1] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[8]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[8]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[8])
+);
+defparam \PRDATA[8] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[9]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[9]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[9])
+);
+defparam \PRDATA[9] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[16]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[16]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[16])
+);
+defparam \PRDATA[16] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[23]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[23]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[23])
+);
+defparam \PRDATA[23] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[24]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[24]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[24])
+);
+defparam \PRDATA[24] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[31]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[31]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[31])
+);
+defparam \PRDATA[31] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[30]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[30]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[30])
+);
+defparam \PRDATA[30] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[29]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[29]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[29])
+);
+defparam \PRDATA[29] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[28]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[28]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[28])
+);
+defparam \PRDATA[28] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[27]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[27]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[27])
+);
+defparam \PRDATA[27] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[26]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[26]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[26])
+);
+defparam \PRDATA[26] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[25]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[25]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[25])
+);
+defparam \PRDATA[25] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[22]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[22]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[22])
+);
+defparam \PRDATA[22] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[21]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[21]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[21])
+);
+defparam \PRDATA[21] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[20]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[20]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[20])
+);
+defparam \PRDATA[20] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[19]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[19]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[19])
+);
+defparam \PRDATA[19] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[18]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[18]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[18])
+);
+defparam \PRDATA[18] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[17]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[17]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[17])
+);
+defparam \PRDATA[17] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[15]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[15]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[15])
+);
+defparam \PRDATA[15] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[14]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[14]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[14])
+);
+defparam \PRDATA[14] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[13]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[13]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[13])
+);
+defparam \PRDATA[13] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[12]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[12]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[12])
+);
+defparam \PRDATA[12] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[11]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[11]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[11])
+);
+defparam \PRDATA[11] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[10]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[10]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[10])
+);
+defparam \PRDATA[10] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[7]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[7]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[7])
+);
+defparam \PRDATA[7] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[6]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[6]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[6])
+);
+defparam \PRDATA[6] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[5]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[5]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[5])
+);
+defparam \PRDATA[5] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[4]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[4]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[4])
+);
+defparam \PRDATA[4] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[3]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[3]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[3])
+);
+defparam \PRDATA[3] .INIT=4'h8;
+// @7:89
+  CFG2 \PRDATA[2]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PRDATA[2]),
+	.Y(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[2])
+);
+defparam \PRDATA[2] .INIT=4'h8;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* COREAPB3_MUXPTOB3 */
+
+module CoreAPB3_Z1 (
+  CoreAPB3_C0_0_APBmslave0_PRDATA,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR,
+  CoreAPB3_C0_0_APBmslave0_PSELx,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx
+)
+;
+input [31:0] CoreAPB3_C0_0_APBmslave0_PRDATA ;
+output [31:0] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA ;
+input [27:24] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR ;
+output CoreAPB3_C0_0_APBmslave0_PSELx ;
+input PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx ;
+wire CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx ;
+wire [0:0] iPSELS_1_Z;
+wire GND ;
+wire VCC ;
+// @9:265
+  CFG2 \iPSELS_1[0]  (
+	.A(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[25]),
+	.B(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[24]),
+	.Y(iPSELS_1_Z[0])
+);
+defparam \iPSELS_1[0] .INIT=4'h1;
+// @9:265
+  CFG4 \iPSELS[0]  (
+	.A(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx),
+	.B(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[26]),
+	.C(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[27]),
+	.D(iPSELS_1_Z[0]),
+	.Y(CoreAPB3_C0_0_APBmslave0_PSELx)
+);
+defparam \iPSELS[0] .INIT=16'h0200;
+// @9:443
+  COREAPB3_MUXPTOB3 u_mux_p_to_b3 (
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[31:0]),
+	.CoreAPB3_C0_0_APBmslave0_PRDATA(CoreAPB3_C0_0_APBmslave0_PRDATA[31:0]),
+	.CoreAPB3_C0_0_APBmslave0_PSELx(CoreAPB3_C0_0_APBmslave0_PSELx)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* CoreAPB3_Z1 */
+
+module CoreAPB3_C0 (
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA,
+  CoreAPB3_C0_0_APBmslave0_PRDATA,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx,
+  CoreAPB3_C0_0_APBmslave0_PSELx
+)
+;
+input [27:24] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR ;
+output [31:0] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA ;
+input [31:0] CoreAPB3_C0_0_APBmslave0_PRDATA ;
+input PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx ;
+output CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx ;
+wire CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire GND ;
+wire VCC ;
+// @10:232
+  CoreAPB3_Z1 CoreAPB3_C0_0 (
+	.CoreAPB3_C0_0_APBmslave0_PRDATA(CoreAPB3_C0_0_APBmslave0_PRDATA[31:0]),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[31:0]),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[27:24]),
+	.CoreAPB3_C0_0_APBmslave0_PSELx(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* CoreAPB3_C0 */
+
+module CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF (
+  EXT_RST_N_c,
+  PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS,
+  PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE,
+  PF_CCC_C0_0_PLL_LOCK_0,
+  dff,
+  PF_CCC_C0_0_OUT0_FABCLK_0
+)
+;
+input EXT_RST_N_c ;
+input PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+input PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+input PF_CCC_C0_0_PLL_LOCK_0 ;
+output dff ;
+input PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire EXT_RST_N_c ;
+wire PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+wire PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+wire PF_CCC_C0_0_PLL_LOCK_0 ;
+wire dff ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire [0:0] dff_10_Z;
+wire [0:0] dff_9_Z;
+wire [0:0] dff_8_Z;
+wire [0:0] dff_7_Z;
+wire [0:0] dff_6_Z;
+wire [0:0] dff_5_Z;
+wire [0:0] dff_4_Z;
+wire [0:0] dff_3_Z;
+wire [0:0] dff_2_Z;
+wire [0:0] dff_1_Z;
+wire [0:0] dff_0_Z;
+wire [0:0] dff_14_Z;
+wire [0:0] dff_13_Z;
+wire [0:0] dff_12_Z;
+wire [0:0] dff_11_Z;
+wire VCC ;
+wire un1_INTERNAL_RST_i ;
+wire GND ;
+// @5:58
+  SLE \dff_10[0]  (
+	.Q(dff_10_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_9_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_9[0]  (
+	.Q(dff_9_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_8_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_8[0]  (
+	.Q(dff_8_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_7_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_7[0]  (
+	.Q(dff_7_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_6_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_6[0]  (
+	.Q(dff_6_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_5_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_5[0]  (
+	.Q(dff_5_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_4_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_4[0]  (
+	.Q(dff_4_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_3_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_3[0]  (
+	.Q(dff_3_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_2_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_2[0]  (
+	.Q(dff_2_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_1_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_1[0]  (
+	.Q(dff_1_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_0_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_0[0]  (
+	.Q(dff_0_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(VCC),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_15[0]  (
+	.Q(dff),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_14_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_14[0]  (
+	.Q(dff_14_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_13_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_13[0]  (
+	.Q(dff_13_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_12_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_12[0]  (
+	.Q(dff_12_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_11_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:58
+  SLE \dff_11[0]  (
+	.Q(dff_11_Z[0]),
+	.ADn(VCC),
+	.ALn(un1_INTERNAL_RST_i),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(dff_10_Z[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:53
+  CFG4 un1_D (
+	.A(PF_CCC_C0_0_PLL_LOCK_0),
+	.B(PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE),
+	.C(PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS),
+	.D(EXT_RST_N_c),
+	.Y(un1_INTERNAL_RST_i)
+);
+defparam un1_D.INIT=16'h8000;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF */
+
+module CORERESET_PF_C0 (
+  PF_CCC_C0_0_OUT0_FABCLK_0,
+  dff,
+  PF_CCC_C0_0_PLL_LOCK_0,
+  PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE,
+  PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS,
+  EXT_RST_N_c
+)
+;
+input PF_CCC_C0_0_OUT0_FABCLK_0 ;
+output dff ;
+input PF_CCC_C0_0_PLL_LOCK_0 ;
+input PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+input PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+input EXT_RST_N_c ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire dff ;
+wire PF_CCC_C0_0_PLL_LOCK_0 ;
+wire PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+wire PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+wire EXT_RST_N_c ;
+wire GND ;
+wire VCC ;
+// @6:81
+  CORERESET_PF_C0_CORERESET_PF_C0_0_CORERESET_PF CORERESET_PF_C0_0 (
+	.EXT_RST_N_c(EXT_RST_N_c),
+	.PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS(PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS),
+	.PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE(PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE),
+	.PF_CCC_C0_0_PLL_LOCK_0(PF_CCC_C0_0_PLL_LOCK_0),
+	.dff(dff),
+	.PF_CCC_C0_0_OUT0_FABCLK_0(PF_CCC_C0_0_OUT0_FABCLK_0)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* CORERESET_PF_C0 */
+
+module PF_CCC_C0_PF_CCC_C0_0_PF_CCC (
+  PF_OSC_C0_0_RCOSC_160MHZ_GL,
+  PF_CCC_C0_0_PLL_LOCK_0,
+  CORERESET_PF_C0_0_PLL_POWERDOWN_B,
+  PF_CCC_C0_0_OUT0_FABCLK_0
+)
+;
+input PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+output PF_CCC_C0_0_PLL_LOCK_0 ;
+input CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+output PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire PF_CCC_C0_0_PLL_LOCK_0 ;
+wire CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire [7:0] SSCG_WAVE_TABLE_ADDR;
+wire [32:0] DRI_RDATA;
+wire pll_inst_0_clkint_0 ;
+wire VCC ;
+wire GND ;
+wire DELAY_LINE_OUT_OF_RANGE ;
+wire OUT1 ;
+wire OUT2 ;
+wire OUT3 ;
+wire DRI_INTERRUPT ;
+// @17:18
+  CLKINT clkint_0 (
+	.Y(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.A(pll_inst_0_clkint_0)
+);
+// @17:39
+  PLL pll_inst_0 (
+	.POWERDOWN_N(CORERESET_PF_C0_0_PLL_POWERDOWN_B),
+	.OUT0_EN(VCC),
+	.OUT1_EN(GND),
+	.OUT2_EN(GND),
+	.OUT3_EN(GND),
+	.REF_CLK_SEL(GND),
+	.BYPASS_EN_N(VCC),
+	.LOAD_PHASE_N(VCC),
+	.SSCG_WAVE_TABLE({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.PHASE_DIRECTION(GND),
+	.PHASE_ROTATE(GND),
+	.PHASE_OUT0_SEL(GND),
+	.PHASE_OUT1_SEL(GND),
+	.PHASE_OUT2_SEL(GND),
+	.PHASE_OUT3_SEL(GND),
+	.DELAY_LINE_MOVE(GND),
+	.DELAY_LINE_DIRECTION(GND),
+	.DELAY_LINE_WIDE(GND),
+	.DELAY_LINE_LOAD(VCC),
+	.LOCK(PF_CCC_C0_0_PLL_LOCK_0),
+	.SSCG_WAVE_TABLE_ADDR(SSCG_WAVE_TABLE_ADDR[7:0]),
+	.DELAY_LINE_OUT_OF_RANGE(DELAY_LINE_OUT_OF_RANGE),
+	.REFCLK_SYNC_EN(GND),
+	.REF_CLK_0(PF_OSC_C0_0_RCOSC_160MHZ_GL),
+	.REF_CLK_1(GND),
+	.FB_CLK(GND),
+	.OUT0(pll_inst_0_clkint_0),
+	.OUT1(OUT1),
+	.OUT2(OUT2),
+	.OUT3(OUT3),
+	.DRI_CLK(GND),
+	.DRI_CTRL({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.DRI_WDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.DRI_ARST_N(VCC),
+	.DRI_RDATA(DRI_RDATA[32:0]),
+	.DRI_INTERRUPT(DRI_INTERRUPT)
+);
+defparam pll_inst_0.VCOFREQUENCY=5000;
+defparam pll_inst_0.DELAY_LINE_SIMULATION_MODE="";
+defparam pll_inst_0.DATA_RATE=0.0;
+defparam pll_inst_0.FORMAL_NAME="";
+defparam pll_inst_0.INTERFACE_NAME="";
+defparam pll_inst_0.INTERFACE_LEVEL=3'h0;
+defparam pll_inst_0.SOFTRESET=1'b0;
+defparam pll_inst_0.SOFT_POWERDOWN_N=1'b1;
+defparam pll_inst_0.RFDIV_EN=1'b1;
+defparam pll_inst_0.OUT0_DIV_EN=1'b1;
+defparam pll_inst_0.OUT1_DIV_EN=1'b0;
+defparam pll_inst_0.OUT2_DIV_EN=1'b0;
+defparam pll_inst_0.OUT3_DIV_EN=1'b0;
+defparam pll_inst_0.SOFT_REF_CLK_SEL=1'b0;
+defparam pll_inst_0.RESET_ON_LOCK=1'b1;
+defparam pll_inst_0.BYPASS_CLK_SEL=4'h0;
+defparam pll_inst_0.BYPASS_GO_EN_N=1'b1;
+defparam pll_inst_0.BYPASS_PLL=4'h0;
+defparam pll_inst_0.BYPASS_OUT_DIVIDER=4'h0;
+defparam pll_inst_0.FF_REQUIRES_LOCK=1'b0;
+defparam pll_inst_0.FSE_N=1'b0;
+defparam pll_inst_0.FB_CLK_SEL_0=2'h0;
+defparam pll_inst_0.FB_CLK_SEL_1=1'b0;
+defparam pll_inst_0.RFDIV=6'h04;
+defparam pll_inst_0.FRAC_EN=1'b0;
+defparam pll_inst_0.FRAC_DAC_EN=1'b0;
+defparam pll_inst_0.DIV0_RST_DELAY=3'h0;
+defparam pll_inst_0.DIV0_VAL=7'h0A;
+defparam pll_inst_0.DIV1_RST_DELAY=3'h0;
+defparam pll_inst_0.DIV1_VAL=7'h01;
+defparam pll_inst_0.DIV2_RST_DELAY=3'h0;
+defparam pll_inst_0.DIV2_VAL=7'h01;
+defparam pll_inst_0.DIV3_RST_DELAY=3'h0;
+defparam pll_inst_0.DIV3_VAL=7'h01;
+defparam pll_inst_0.DIV3_CLK_SEL=1'b0;
+defparam pll_inst_0.BW_INT_CTRL=2'h0;
+defparam pll_inst_0.BW_PROP_CTRL=2'h1;
+defparam pll_inst_0.IREF_EN=1'b1;
+defparam pll_inst_0.IREF_TOGGLE=1'b0;
+defparam pll_inst_0.LOCK_CNT=4'h8;
+defparam pll_inst_0.DESKEW_CAL_CNT=3'h6;
+defparam pll_inst_0.DESKEW_CAL_EN=1'b1;
+defparam pll_inst_0.DESKEW_CAL_BYPASS=1'b0;
+defparam pll_inst_0.SYNC_REF_DIV_EN=1'b0;
+defparam pll_inst_0.SYNC_REF_DIV_EN_2=1'b0;
+defparam pll_inst_0.OUT0_PHASE_SEL=3'h0;
+defparam pll_inst_0.OUT1_PHASE_SEL=3'h0;
+defparam pll_inst_0.OUT2_PHASE_SEL=3'h0;
+defparam pll_inst_0.OUT3_PHASE_SEL=3'h0;
+defparam pll_inst_0.SOFT_LOAD_PHASE_N=1'b1;
+defparam pll_inst_0.SSM_DIV_VAL=6'h01;
+defparam pll_inst_0.FB_FRAC_VAL=24'h000000;
+defparam pll_inst_0.SSM_SPREAD_MODE=1'b0;
+defparam pll_inst_0.SSM_MODULATION=5'h05;
+defparam pll_inst_0.FB_INT_VAL=12'h07D;
+defparam pll_inst_0.SSM_EN_N=1'b1;
+defparam pll_inst_0.SSM_EXT_WAVE_EN=2'h0;
+defparam pll_inst_0.SSM_EXT_WAVE_MAX_ADDR=8'h00;
+defparam pll_inst_0.SSM_RANDOM_EN=1'b0;
+defparam pll_inst_0.SSM_RANDOM_PATTERN_SEL=2'h0;
+defparam pll_inst_0.CDMUX0_SEL=2'h0;
+defparam pll_inst_0.CDMUX1_SEL=1'b1;
+defparam pll_inst_0.CDMUX2_SEL=1'b0;
+defparam pll_inst_0.CDELAY0_SEL=8'h00;
+defparam pll_inst_0.CDELAY0_EN=1'b0;
+defparam pll_inst_0.DRI_EN=1'b1;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* PF_CCC_C0_PF_CCC_C0_0_PF_CCC */
+
+module PF_CCC_C0 (
+  PF_CCC_C0_0_OUT0_FABCLK_0,
+  CORERESET_PF_C0_0_PLL_POWERDOWN_B,
+  PF_CCC_C0_0_PLL_LOCK_0,
+  PF_OSC_C0_0_RCOSC_160MHZ_GL
+)
+;
+output PF_CCC_C0_0_OUT0_FABCLK_0 ;
+input CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+output PF_CCC_C0_0_PLL_LOCK_0 ;
+input PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+wire PF_CCC_C0_0_PLL_LOCK_0 ;
+wire PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire GND ;
+wire VCC ;
+// @18:323
+  PF_CCC_C0_PF_CCC_C0_0_PF_CCC PF_CCC_C0_0 (
+	.PF_OSC_C0_0_RCOSC_160MHZ_GL(PF_OSC_C0_0_RCOSC_160MHZ_GL),
+	.PF_CCC_C0_0_PLL_LOCK_0(PF_CCC_C0_0_PLL_LOCK_0),
+	.CORERESET_PF_C0_0_PLL_POWERDOWN_B(CORERESET_PF_C0_0_PLL_POWERDOWN_B),
+	.PF_CCC_C0_0_OUT0_FABCLK_0(PF_CCC_C0_0_OUT0_FABCLK_0)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* PF_CCC_C0 */
+
+module PF_OSC_C0_PF_OSC_C0_0_PF_OSC (
+  PF_OSC_C0_0_RCOSC_160MHZ_GL
+)
+;
+output PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire I_OSC_160_CLK_c ;
+wire VCC ;
+wire GND ;
+// @19:16
+  CLKINT I_OSC_160_INT (
+	.Y(PF_OSC_C0_0_RCOSC_160MHZ_GL),
+	.A(I_OSC_160_CLK_c)
+);
+// @19:13
+  OSC_RC160MHZ I_OSC_160 (
+	.OSC_160MHZ_ON(VCC),
+	.CLK(I_OSC_160_CLK_c)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* PF_OSC_C0_PF_OSC_C0_0_PF_OSC */
+
+module PF_OSC_C0 (
+  PF_OSC_C0_0_RCOSC_160MHZ_GL
+)
+;
+output PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire GND ;
+wire VCC ;
+// @20:50
+  PF_OSC_C0_PF_OSC_C0_0_PF_OSC PF_OSC_C0_0 (
+	.PF_OSC_C0_0_RCOSC_160MHZ_GL(PF_OSC_C0_0_RCOSC_160MHZ_GL)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* PF_OSC_C0 */
+
+module PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR (
+  PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE,
+  CORERESET_PF_C0_0_PLL_POWERDOWN_B,
+  PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS
+)
+;
+output PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+output CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+output PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+wire PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+wire CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+wire PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+wire [10:7] RFU;
+wire GPIO_ACTIVE ;
+wire HSIO_ACTIVE ;
+wire PCIE_INIT_DONE ;
+wire XCVR_INIT_DONE ;
+wire USRAM_INIT_FROM_SNVM_DONE ;
+wire USRAM_INIT_FROM_UPROM_DONE ;
+wire USRAM_INIT_FROM_SPI_DONE ;
+wire SRAM_INIT_FROM_SNVM_DONE ;
+wire SRAM_INIT_FROM_UPROM_DONE ;
+wire SRAM_INIT_FROM_SPI_DONE ;
+wire AUTOCALIB_DONE ;
+wire SRAM_INIT_DONE ;
+wire USRAM_INIT_DONE ;
+wire GND ;
+wire VCC ;
+// @13:52
+  BANKEN I_BEN_0 (
+	.BANK_EN(PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS)
+);
+defparam I_BEN_0.BANK_EN_SIMULATION_DELAY=1000;
+defparam I_BEN_0.BANK_NUMBER="bank0";
+// @13:42
+  INIT I_INIT (
+	.FABRIC_POR_N(CORERESET_PF_C0_0_PLL_POWERDOWN_B),
+	.GPIO_ACTIVE(GPIO_ACTIVE),
+	.HSIO_ACTIVE(HSIO_ACTIVE),
+	.PCIE_INIT_DONE(PCIE_INIT_DONE),
+	.RFU({AUTOCALIB_DONE, RFU[10:7], SRAM_INIT_FROM_SPI_DONE, SRAM_INIT_FROM_UPROM_DONE, SRAM_INIT_FROM_SNVM_DONE, USRAM_INIT_FROM_SPI_DONE, USRAM_INIT_FROM_UPROM_DONE, USRAM_INIT_FROM_SNVM_DONE, XCVR_INIT_DONE}),
+	.SRAM_INIT_DONE(SRAM_INIT_DONE),
+	.UIC_INIT_DONE(PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE),
+	.USRAM_INIT_DONE(USRAM_INIT_DONE)
+);
+defparam I_INIT.FABRIC_POR_N_SIMULATION_DELAY=1000;
+defparam I_INIT.PCIE_INIT_DONE_SIMULATION_DELAY=4000;
+defparam I_INIT.SRAM_INIT_DONE_SIMULATION_DELAY=6000;
+defparam I_INIT.UIC_INIT_DONE_SIMULATION_DELAY=12000;
+defparam I_INIT.USRAM_INIT_DONE_SIMULATION_DELAY=9000;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR */
+
+module PFSOC_INIT_MONITOR_C0 (
+  PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS,
+  CORERESET_PF_C0_0_PLL_POWERDOWN_B,
+  PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE
+)
+;
+output PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+output CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+output PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+wire PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+wire CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+wire PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+wire GND ;
+wire VCC ;
+// @14:180
+  PFSOC_INIT_MONITOR_C0_PFSOC_INIT_MONITOR_C0_0_PFSOC_INIT_MONITOR PFSOC_INIT_MONITOR_C0_0 (
+	.PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE(PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE),
+	.CORERESET_PF_C0_0_PLL_POWERDOWN_B(CORERESET_PF_C0_0_PLL_POWERDOWN_B),
+	.PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS(PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* PFSOC_INIT_MONITOR_C0 */
+
+module PFSOC_MSS_C0 (
+  CoreAPB3_C0_0_APBmslave0_PWDATA,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR,
+  CoreAPB3_C0_0_APBmslave0_PADDR,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA,
+  GPIO_2_M2F_19_c,
+  GPIO_2_M2F_18_c,
+  GPIO_2_M2F_17_c,
+  GPIO_2_M2F_16_c,
+  MMUART_2_TXD_M2F_c,
+  CoreAPB3_C0_0_APBmslave0_PENABLE,
+  CoreAPB3_C0_0_APBmslave0_PWRITE,
+  PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx,
+  dff,
+  CoreTimer_C0_0_TIMINT,
+  GPIO_2_F2M_31_c,
+  GPIO_2_F2M_30_c,
+  MMUART_2_RXD_F2M_c,
+  PF_CCC_C0_0_OUT0_FABCLK_0,
+  REFCLK,
+  REFCLK_N,
+  MMUART_1_TXD,
+  MMUART_1_RXD,
+  MMUART_4_TXD,
+  MMUART_4_RXD
+)
+;
+output [31:0] CoreAPB3_C0_0_APBmslave0_PWDATA ;
+output [27:24] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR ;
+output [4:2] CoreAPB3_C0_0_APBmslave0_PADDR ;
+input [31:0] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA ;
+output GPIO_2_M2F_19_c ;
+output GPIO_2_M2F_18_c ;
+output GPIO_2_M2F_17_c ;
+output GPIO_2_M2F_16_c ;
+output MMUART_2_TXD_M2F_c ;
+output CoreAPB3_C0_0_APBmslave0_PENABLE ;
+output CoreAPB3_C0_0_APBmslave0_PWRITE ;
+output PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx ;
+input dff ;
+input CoreTimer_C0_0_TIMINT ;
+input GPIO_2_F2M_31_c ;
+input GPIO_2_F2M_30_c ;
+input MMUART_2_RXD_F2M_c ;
+input PF_CCC_C0_0_OUT0_FABCLK_0 ;
+input REFCLK ;
+input REFCLK_N ;
+output MMUART_1_TXD ;
+input MMUART_1_RXD ;
+output MMUART_4_TXD ;
+input MMUART_4_RXD ;
+wire GPIO_2_M2F_19_c ;
+wire GPIO_2_M2F_18_c ;
+wire GPIO_2_M2F_17_c ;
+wire GPIO_2_M2F_16_c ;
+wire MMUART_2_TXD_M2F_c ;
+wire CoreAPB3_C0_0_APBmslave0_PENABLE ;
+wire CoreAPB3_C0_0_APBmslave0_PWRITE ;
+wire PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx ;
+wire dff ;
+wire CoreTimer_C0_0_TIMINT ;
+wire GPIO_2_F2M_31_c ;
+wire GPIO_2_F2M_30_c ;
+wire MMUART_2_RXD_F2M_c ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire REFCLK ;
+wire REFCLK_N ;
+wire MMUART_1_TXD ;
+wire MMUART_1_RXD ;
+wire MMUART_4_TXD ;
+wire MMUART_4_RXD ;
+wire [7:0] FIC_0_AXI4_M_AWID;
+wire [37:0] FIC_0_AXI4_M_AWADDR;
+wire [7:0] FIC_0_AXI4_M_AWLEN;
+wire [2:0] FIC_0_AXI4_M_AWSIZE;
+wire [1:0] FIC_0_AXI4_M_AWBURST;
+wire [3:0] FIC_0_AXI4_M_AWQOS;
+wire [3:0] FIC_0_AXI4_M_AWCACHE;
+wire [2:0] FIC_0_AXI4_M_AWPROT;
+wire [63:0] FIC_0_AXI4_M_WDATA;
+wire [7:0] FIC_0_AXI4_M_WSTRB;
+wire [7:0] FIC_0_AXI4_M_ARID;
+wire [37:0] FIC_0_AXI4_M_ARADDR;
+wire [7:0] FIC_0_AXI4_M_ARLEN;
+wire [2:0] FIC_0_AXI4_M_ARSIZE;
+wire [1:0] FIC_0_AXI4_M_ARBURST;
+wire [3:0] FIC_0_AXI4_M_ARQOS;
+wire [3:0] FIC_0_AXI4_M_ARCACHE;
+wire [2:0] FIC_0_AXI4_M_ARPROT;
+wire [3:0] FIC_0_AXI4_S_BID;
+wire [1:0] FIC_0_AXI4_S_BRESP;
+wire [3:0] FIC_0_AXI4_S_RID;
+wire [63:0] FIC_0_AXI4_S_RDATA;
+wire [1:0] FIC_0_AXI4_S_RRESP;
+wire [7:0] FIC_1_AXI4_M_AWID;
+wire [37:0] FIC_1_AXI4_M_AWADDR;
+wire [7:0] FIC_1_AXI4_M_AWLEN;
+wire [2:0] FIC_1_AXI4_M_AWSIZE;
+wire [1:0] FIC_1_AXI4_M_AWBURST;
+wire [3:0] FIC_1_AXI4_M_AWQOS;
+wire [3:0] FIC_1_AXI4_M_AWCACHE;
+wire [2:0] FIC_1_AXI4_M_AWPROT;
+wire [63:0] FIC_1_AXI4_M_WDATA;
+wire [7:0] FIC_1_AXI4_M_WSTRB;
+wire [7:0] FIC_1_AXI4_M_ARID;
+wire [37:0] FIC_1_AXI4_M_ARADDR;
+wire [7:0] FIC_1_AXI4_M_ARLEN;
+wire [2:0] FIC_1_AXI4_M_ARSIZE;
+wire [1:0] FIC_1_AXI4_M_ARBURST;
+wire [3:0] FIC_1_AXI4_M_ARQOS;
+wire [3:0] FIC_1_AXI4_M_ARCACHE;
+wire [2:0] FIC_1_AXI4_M_ARPROT;
+wire [3:0] FIC_1_AXI4_S_BID;
+wire [1:0] FIC_1_AXI4_S_BRESP;
+wire [3:0] FIC_1_AXI4_S_RID;
+wire [63:0] FIC_1_AXI4_S_RDATA;
+wire [1:0] FIC_1_AXI4_S_RRESP;
+wire [3:0] FIC_2_AXI4_S_BID;
+wire [1:0] FIC_2_AXI4_S_BRESP;
+wire [3:0] FIC_2_AXI4_S_RID;
+wire [63:0] FIC_2_AXI4_S_RDATA;
+wire [1:0] FIC_2_AXI4_S_RRESP;
+wire [28:0] FIC_3_APB_M_PADDR_1;
+wire [3:0] FIC_3_APB_M_PSTRB;
+wire [3:0] QSPI_DATA_M2F;
+wire [3:0] QSPI_DATA_OE_M2F;
+wire [31:0] GPIO_2_M2F;
+wire [31:0] GPIO_2_OE_M2F;
+wire [15:0] MSS_INT_M2F;
+wire [37:0] SPARE_M2F;
+wire [16:0] MSS_STATUS_M2F;
+wire [4:0] SPARE_2_M2F;
+wire [2:0] SPARE_4_M2F;
+wire [6:0] SPARE_5_M2F;
+wire [1:0] CPU_CLK_DIVIDER_M2F;
+wire [1:0] AXI_CLK_DIVIDER_M2F;
+wire [1:0] AHB_APB_CLK_DIVIDER_M2F;
+wire [7:0] USOC_CONTROL_DATA_M2F;
+wire [7:0] MAC_0_GMII_MII_TXD_M2F;
+wire [3:0] MAC_0_SPEED_MODE_M2F;
+wire [7:0] MAC_1_GMII_MII_TXD_M2F;
+wire [3:0] MAC_1_SPEED_MODE_M2F;
+wire [127:0] MAC_0_FILTER_DATA_M2F;
+wire [127:0] MAC_1_FILTER_DATA_M2F;
+wire [93:0] MAC_0_TSU_TIMER_CNT_M2F;
+wire [93:0] MAC_1_TSU_TIMER_CNT_M2F;
+wire [31:0] CRYPTO_AHB_M_HADDR;
+wire [31:0] CRYPTO_AHB_M_HWDATA;
+wire [1:0] CRYPTO_AHB_M_HSIZE;
+wire [1:0] CRYPTO_AHB_M_HTRANS;
+wire [31:0] CRYPTO_AHB_S_HRDATA;
+wire [9:0] CRYPTO_XWADDR_M2F;
+wire [31:0] CRYPTO_XRDATA_M2F;
+wire [9:0] CRYPTO_XRADDR_M2F;
+wire Y_MSSIO15_IN_IOINST_net ;
+wire D_MSSIO16_OUT_IOINST_net ;
+wire Y_MSSIO19_IN_IOINST_net ;
+wire D_MSSIO20_OUT_IOINST_net ;
+wire Y_REFCLK_IOINST_net ;
+wire GND ;
+wire VCC ;
+wire FIC_0_DLL_LOCK_M2F ;
+wire FIC_1_DLL_LOCK_M2F ;
+wire FIC_2_DLL_LOCK_M2F ;
+wire FIC_3_DLL_LOCK_M2F ;
+wire FIC_0_AXI4_M_AWLOCK ;
+wire FIC_0_AXI4_M_AWVALID ;
+wire FIC_0_AXI4_M_WLAST ;
+wire FIC_0_AXI4_M_WVALID ;
+wire FIC_0_AXI4_M_BREADY ;
+wire FIC_0_AXI4_M_ARLOCK ;
+wire FIC_0_AXI4_M_ARVALID ;
+wire FIC_0_AXI4_M_RREADY ;
+wire FIC_0_AXI4_S_AWREADY ;
+wire FIC_0_AXI4_S_WREADY ;
+wire FIC_0_AXI4_S_BVALID ;
+wire FIC_0_AXI4_S_ARREADY ;
+wire FIC_0_AXI4_S_RLAST ;
+wire FIC_0_AXI4_S_RVALID ;
+wire FIC_1_AXI4_M_AWLOCK ;
+wire FIC_1_AXI4_M_AWVALID ;
+wire FIC_1_AXI4_M_WLAST ;
+wire FIC_1_AXI4_M_WVALID ;
+wire FIC_1_AXI4_M_BREADY ;
+wire FIC_1_AXI4_M_ARLOCK ;
+wire FIC_1_AXI4_M_ARVALID ;
+wire FIC_1_AXI4_M_RREADY ;
+wire FIC_1_AXI4_S_AWREADY ;
+wire FIC_1_AXI4_S_WREADY ;
+wire FIC_1_AXI4_S_BVALID ;
+wire FIC_1_AXI4_S_ARREADY ;
+wire FIC_1_AXI4_S_RLAST ;
+wire FIC_1_AXI4_S_RVALID ;
+wire FIC_2_AXI4_S_AWREADY ;
+wire FIC_2_AXI4_S_WREADY ;
+wire FIC_2_AXI4_S_BVALID ;
+wire FIC_2_AXI4_S_ARREADY ;
+wire FIC_2_AXI4_S_RLAST ;
+wire FIC_2_AXI4_S_RVALID ;
+wire MMUART_0_DTR_M2F ;
+wire MMUART_0_RTS_M2F ;
+wire MMUART_0_TXD_M2F ;
+wire MMUART_0_TXD_OE_M2F ;
+wire MMUART_1_DTR_M2F ;
+wire MMUART_1_RTS_M2F ;
+wire MMUART_1_TXD_M2F ;
+wire MMUART_1_TXD_OE_M2F ;
+wire MMUART_0_OUT1N_M2F ;
+wire MMUART_0_OUT2N_M2F ;
+wire MMUART_0_TE_M2F ;
+wire MMUART_0_ESWM_M2F ;
+wire MMUART_0_CLK_M2F ;
+wire MMUART_0_CLK_OE_M2F ;
+wire MMUART_1_OUT1N_M2F ;
+wire MMUART_1_OUT2N_M2F ;
+wire MMUART_1_TE_M2F ;
+wire MMUART_1_ESWM_M2F ;
+wire MMUART_1_CLK_M2F ;
+wire MMUART_1_CLK_OE_M2F ;
+wire MMUART_3_TXD_M2F ;
+wire MMUART_4_TXD_M2F ;
+wire CAN_0_TX_EBL_M2F ;
+wire CAN_0_TXBUS_M2F ;
+wire CAN_1_TX_EBL_M2F ;
+wire CAN_1_TXBUS_M2F ;
+wire QSPI_SEL_M2F ;
+wire QSPI_SEL_OE_M2F ;
+wire QSPI_CLK_M2F ;
+wire QSPI_CLK_OE_M2F ;
+wire SPI_0_SS1_M2F ;
+wire SPI_0_SS1_OE_M2F ;
+wire SPI_1_SS1_M2F ;
+wire SPI_1_SS1_OE_M2F ;
+wire SPI_0_DO_M2F ;
+wire SPI_0_DO_OE_M2F ;
+wire SPI_0_CLK_M2F ;
+wire SPI_0_CLK_OE_M2F ;
+wire SPI_1_DO_M2F ;
+wire SPI_1_DO_OE_M2F ;
+wire SPI_1_CLK_M2F ;
+wire SPI_1_CLK_OE_M2F ;
+wire I2C_0_SCL_OE_M2F ;
+wire I2C_0_SDA_OE_M2F ;
+wire I2C_1_SCL_OE_M2F ;
+wire I2C_1_SDA_OE_M2F ;
+wire I2C_0_SMBALERT_NO_M2F ;
+wire I2C_0_SMBSUS_NO_M2F ;
+wire I2C_1_SMBALERT_NO_M2F ;
+wire I2C_1_SMBSUS_NO_M2F ;
+wire MAC_0_MDO_M2F ;
+wire MAC_0_MDO_OE_M2F ;
+wire MAC_0_MDC_M2F ;
+wire MAC_1_MDO_M2F ;
+wire MAC_1_MDO_OE_M2F ;
+wire MAC_1_MDC_M2F ;
+wire JTAG_TDO_M2F ;
+wire JTAG_TDO_OE_M2F ;
+wire PLL_CPU_LOCK_M2F ;
+wire PLL_DDR_LOCK_M2F ;
+wire PLL_SGMII_LOCK_M2F ;
+wire BOOT_FAIL_ERROR_M2F ;
+wire MSS_RESET_N_M2F ;
+wire SPARE_3_M2F ;
+wire WDOG_0_INTERRUPT_M2F ;
+wire WDOG_1_INTERRUPT_M2F ;
+wire WDOG_2_INTERRUPT_M2F ;
+wire WDOG_3_INTERRUPT_M2F ;
+wire WDOG_4_INTERRUPT_M2F ;
+wire MPU_VIOLATION_FROM_FIC_0_M2F ;
+wire MPU_VIOLATION_FROM_FIC_1_M2F ;
+wire MPU_VIOLATION_FROM_FIC_2_M2F ;
+wire MPU_VIOLATION_FROM_CRYPTO_M2F ;
+wire MPU_VIOLATION_FROM_MAC_0_M2F ;
+wire MPU_VIOLATION_FROM_MAC_1_M2F ;
+wire MPU_VIOLATION_FROM_USB_M2F ;
+wire MPU_VIOLATION_FROM_EMMC_SD_M2F ;
+wire MPU_VIOLATION_FROM_SCB_M2F ;
+wire MPU_VIOLATION_FROM_TRACE_M2F ;
+wire REBOOT_REQUESTED_M2F ;
+wire CPU_IN_RESET_M2F ;
+wire AXI_IN_RESET_M2F ;
+wire SCB_PERIPH_RESET_OCCURRED_M2F ;
+wire SCB_MSS_RESET_OCCURRED_M2F ;
+wire SCB_CPU_RESET_OCCURRED_M2F ;
+wire DEBUGGER_RESET_OCCURRED_M2F ;
+wire FABRIC_RESET_OCCURRED_M2F ;
+wire WDOG_RESET_OCCURRED_M2F ;
+wire GPIO_RESET_OCCURRED_M2F ;
+wire SCB_BUS_RESET_OCCURRED_M2F ;
+wire CPU_SOFT_RESET_OCCURRED_M2F ;
+wire MAC_0_GMII_MII_TX_EN_M2F ;
+wire MAC_0_GMII_MII_TX_ER_M2F ;
+wire MAC_0_LOCAL_LOOPBACK_M2F ;
+wire MAC_0_LOOPBACK_M2F ;
+wire MAC_0_HALF_DUPLEX_M2F ;
+wire MAC_1_GMII_MII_TX_EN_M2F ;
+wire MAC_1_GMII_MII_TX_ER_M2F ;
+wire MAC_1_LOCAL_LOOPBACK_M2F ;
+wire MAC_1_LOOPBACK_M2F ;
+wire MAC_1_HALF_DUPLEX_M2F ;
+wire MAC_0_FILTER_SA_STB_M2F ;
+wire MAC_0_FILTER_DA_STB_M2F ;
+wire MAC_0_FILTER_TYPE_STB_M2F ;
+wire MAC_0_FILTER_VLAN_TAG1_STB_M2F ;
+wire MAC_0_FILTER_VLAN_TAG2_STB_M2F ;
+wire MAC_0_FILTER_IP_SA_STB_M2F ;
+wire MAC_0_FILTER_IP_DA_STB_M2F ;
+wire MAC_0_FILTER_SP_STB_M2F ;
+wire MAC_0_FILTER_DP_STB_M2F ;
+wire MAC_0_FILTER_IPV6_M2F ;
+wire MAC_0_WOL_M2F ;
+wire MAC_1_FILTER_SA_STB_M2F ;
+wire MAC_1_FILTER_DA_STB_M2F ;
+wire MAC_1_FILTER_TYPE_STB_M2F ;
+wire MAC_1_FILTER_VLAN_TAG1_STB_M2F ;
+wire MAC_1_FILTER_VLAN_TAG2_STB_M2F ;
+wire MAC_1_FILTER_IP_SA_STB_M2F ;
+wire MAC_1_FILTER_IP_DA_STB_M2F ;
+wire MAC_1_FILTER_SP_STB_M2F ;
+wire MAC_1_FILTER_DP_STB_M2F ;
+wire MAC_1_FILTER_IPV6_M2F ;
+wire MAC_1_WOL_M2F ;
+wire MAC_0_TSU_SOF_TX_M2F ;
+wire MAC_0_TSU_SYNC_FRAME_TX_M2F ;
+wire MAC_0_TSU_DELAY_REQ_TX_M2F ;
+wire MAC_0_TSU_PDELAY_REQ_TX_M2F ;
+wire MAC_0_TSU_PDELAY_RESP_TX_M2F ;
+wire MAC_0_TSU_SOF_RX_M2F ;
+wire MAC_0_TSU_SYNC_FRAME_RX_M2F ;
+wire MAC_0_TSU_DELAY_REQ_RX_M2F ;
+wire MAC_0_TSU_PDELAY_REQ_RX_M2F ;
+wire MAC_0_TSU_PDELAY_RESP_RX_M2F ;
+wire MAC_0_TSU_TIMER_CMP_VAL_M2F ;
+wire MAC_1_TSU_SOF_TX_M2F ;
+wire MAC_1_TSU_SYNC_FRAME_TX_M2F ;
+wire MAC_1_TSU_DELAY_REQ_TX_M2F ;
+wire MAC_1_TSU_PDELAY_REQ_TX_M2F ;
+wire MAC_1_TSU_PDELAY_RESP_TX_M2F ;
+wire MAC_1_TSU_SOF_RX_M2F ;
+wire MAC_1_TSU_SYNC_FRAME_RX_M2F ;
+wire MAC_1_TSU_DELAY_REQ_RX_M2F ;
+wire MAC_1_TSU_PDELAY_REQ_RX_M2F ;
+wire MAC_1_TSU_PDELAY_RESP_RX_M2F ;
+wire MAC_1_TSU_TIMER_CMP_VAL_M2F ;
+wire CRYPTO_DLL_LOCK_M2F ;
+wire CRYPTO_AHB_M_HWRITE ;
+wire CRYPTO_AHB_M_HMASTLOCK ;
+wire CRYPTO_AHB_S_HREADYOUT ;
+wire CRYPTO_AHB_S_HRESP ;
+wire CRYPTO_BUSY_M2F ;
+wire CRYPTO_COMPLETE_M2F ;
+wire CRYPTO_ALARM_M2F ;
+wire CRYPTO_BUSERROR_M2F ;
+wire CRYPTO_MSS_REQUEST_M2F ;
+wire CRYPTO_MSS_RELEASE_M2F ;
+wire CRYPTO_OWNER_M2F ;
+wire CRYPTO_MSS_OWNER_M2F ;
+wire CRYPTO_XINACCEPT_M2F ;
+wire CRYPTO_XVALIDOUT_M2F ;
+wire CRYPTO_MESH_ERROR_M2F ;
+wire MSSIO37_OUT ;
+wire MSSIO37_OE ;
+wire MSSIO36_OUT ;
+wire MSSIO36_OE ;
+wire MSSIO35_OUT ;
+wire MSSIO35_OE ;
+wire MSSIO34_OUT ;
+wire MSSIO34_OE ;
+wire MSSIO33_OUT ;
+wire MSSIO33_OE ;
+wire MSSIO32_OUT ;
+wire MSSIO32_OE ;
+wire MSSIO31_OUT ;
+wire MSSIO31_OE ;
+wire MSSIO30_OUT ;
+wire MSSIO30_OE ;
+wire MSSIO29_OUT ;
+wire MSSIO29_OE ;
+wire MSSIO28_OUT ;
+wire MSSIO28_OE ;
+wire MSSIO27_OUT ;
+wire MSSIO27_OE ;
+wire MSSIO26_OUT ;
+wire MSSIO26_OE ;
+wire MSSIO25_OUT ;
+wire MSSIO25_OE ;
+wire MSSIO24_OUT ;
+wire MSSIO24_OE ;
+wire MSSIO23_OUT ;
+wire MSSIO23_OE ;
+wire MSSIO22_OUT ;
+wire MSSIO22_OE ;
+wire MSSIO21_OUT ;
+wire MSSIO21_OE ;
+wire MSSIO20_OE ;
+wire MSSIO19_OUT ;
+wire MSSIO19_OE ;
+wire MSSIO18_OUT ;
+wire MSSIO18_OE ;
+wire MSSIO17_OUT ;
+wire MSSIO17_OE ;
+wire MSSIO16_OE ;
+wire MSSIO15_OUT ;
+wire MSSIO15_OE ;
+wire MSSIO14_OUT ;
+wire MSSIO14_OE ;
+wire MSSIO13_OUT ;
+wire MSSIO13_OE ;
+wire MSSIO12_OUT ;
+wire MSSIO12_OE ;
+wire MSSIO11_OUT ;
+wire MSSIO11_OE ;
+wire MSSIO10_OUT ;
+wire MSSIO10_OE ;
+wire MSSIO9_OUT ;
+wire MSSIO9_OE ;
+wire MSSIO8_OUT ;
+wire MSSIO8_OE ;
+wire MSSIO7_OUT ;
+wire MSSIO7_OE ;
+wire MSSIO6_OUT ;
+wire MSSIO6_OE ;
+wire MSSIO5_OUT ;
+wire MSSIO5_OE ;
+wire MSSIO4_OUT ;
+wire MSSIO4_OE ;
+wire MSSIO3_OUT ;
+wire MSSIO3_OE ;
+wire MSSIO2_OUT ;
+wire MSSIO2_OE ;
+wire MSSIO1_OUT ;
+wire MSSIO1_OE ;
+wire MSSIO0_OUT ;
+wire MSSIO0_OE ;
+wire SGMII_TX1 ;
+wire SGMII_TX0 ;
+wire DDR_DQS4_OUT ;
+wire DDR_DQS4_OE ;
+wire DDR_DQS3_OUT ;
+wire DDR_DQS3_OE ;
+wire DDR_DQS2_OUT ;
+wire DDR_DQS2_OE ;
+wire DDR_DQS1_OUT ;
+wire DDR_DQS1_OE ;
+wire DDR_DQS0_OUT ;
+wire DDR_DQS0_OE ;
+wire DDR_CK1 ;
+wire DDR_CK0 ;
+wire DDR3_WE_N ;
+wire DDR_PARITY ;
+wire DDR_RAM_RST_N ;
+wire DDR_ACT_N ;
+wire DDR_A16 ;
+wire DDR_A15 ;
+wire DDR_A14 ;
+wire DDR_A13 ;
+wire DDR_A12 ;
+wire DDR_A11 ;
+wire DDR_A10 ;
+wire DDR_A9 ;
+wire DDR_A8 ;
+wire DDR_A7 ;
+wire DDR_A6 ;
+wire DDR_A5 ;
+wire DDR_A4 ;
+wire DDR_A3 ;
+wire DDR_A2 ;
+wire DDR_A1 ;
+wire DDR_A0 ;
+wire DDR_BA1 ;
+wire DDR_BA0 ;
+wire DDR_BG1 ;
+wire DDR_BG0 ;
+wire DDR_CKE1 ;
+wire DDR_CKE0 ;
+wire DDR_CS1 ;
+wire DDR_CS0 ;
+wire DDR_ODT1 ;
+wire DDR_ODT0 ;
+wire DDR_DQ35_OUT ;
+wire DDR_DQ35_OE ;
+wire DDR_DQ34_OUT ;
+wire DDR_DQ34_OE ;
+wire DDR_DQ33_OUT ;
+wire DDR_DQ33_OE ;
+wire DDR_DQ32_OUT ;
+wire DDR_DQ32_OE ;
+wire DDR_DQ31_OUT ;
+wire DDR_DQ31_OE ;
+wire DDR_DQ30_OUT ;
+wire DDR_DQ30_OE ;
+wire DDR_DQ29_OUT ;
+wire DDR_DQ29_OE ;
+wire DDR_DQ28_OUT ;
+wire DDR_DQ28_OE ;
+wire DDR_DQ27_OUT ;
+wire DDR_DQ27_OE ;
+wire DDR_DQ26_OUT ;
+wire DDR_DQ26_OE ;
+wire DDR_DQ25_OUT ;
+wire DDR_DQ25_OE ;
+wire DDR_DQ24_OUT ;
+wire DDR_DQ24_OE ;
+wire DDR_DQ23_OUT ;
+wire DDR_DQ23_OE ;
+wire DDR_DQ22_OUT ;
+wire DDR_DQ22_OE ;
+wire DDR_DQ21_OUT ;
+wire DDR_DQ21_OE ;
+wire DDR_DQ20_OUT ;
+wire DDR_DQ20_OE ;
+wire DDR_DQ19_OUT ;
+wire DDR_DQ19_OE ;
+wire DDR_DQ18_OUT ;
+wire DDR_DQ18_OE ;
+wire DDR_DQ17_OUT ;
+wire DDR_DQ17_OE ;
+wire DDR_DQ16_OUT ;
+wire DDR_DQ16_OE ;
+wire DDR_DQ15_OUT ;
+wire DDR_DQ15_OE ;
+wire DDR_DQ14_OUT ;
+wire DDR_DQ14_OE ;
+wire DDR_DQ13_OUT ;
+wire DDR_DQ13_OE ;
+wire DDR_DQ12_OUT ;
+wire DDR_DQ12_OE ;
+wire DDR_DQ11_OUT ;
+wire DDR_DQ11_OE ;
+wire DDR_DQ10_OUT ;
+wire DDR_DQ10_OE ;
+wire DDR_DQ9_OUT ;
+wire DDR_DQ9_OE ;
+wire DDR_DQ8_OUT ;
+wire DDR_DQ8_OE ;
+wire DDR_DQ7_OUT ;
+wire DDR_DQ7_OE ;
+wire DDR_DQ6_OUT ;
+wire DDR_DQ6_OE ;
+wire DDR_DQ5_OUT ;
+wire DDR_DQ5_OE ;
+wire DDR_DQ4_OUT ;
+wire DDR_DQ4_OE ;
+wire DDR_DQ3_OUT ;
+wire DDR_DQ3_OE ;
+wire DDR_DQ2_OUT ;
+wire DDR_DQ2_OE ;
+wire DDR_DQ1_OUT ;
+wire DDR_DQ1_OE ;
+wire DDR_DQ0_OUT ;
+wire DDR_DQ0_OE ;
+wire DDR_DM0_OUT ;
+wire DDR_DM0_OE ;
+wire DDR_DM1_OUT ;
+wire DDR_DM1_OE ;
+wire DDR_DM2_OUT ;
+wire DDR_DM2_OE ;
+wire DDR_DM3_OUT ;
+wire DDR_DM3_OE ;
+wire DDR_DM4_OUT ;
+wire DDR_DM4_OE ;
+// @16:1098
+  INBUF MSSIO15_IN_IOINST (
+	.Y(Y_MSSIO15_IN_IOINST_net),
+	.PAD(MMUART_4_RXD)
+);
+// @16:1096
+  OUTBUF MSSIO16_OUT_IOINST (
+	.PAD(MMUART_4_TXD),
+	.D(D_MSSIO16_OUT_IOINST_net)
+);
+// @16:1094
+  INBUF MSSIO19_IN_IOINST (
+	.Y(Y_MSSIO19_IN_IOINST_net),
+	.PAD(MMUART_1_RXD)
+);
+// @16:76
+  OUTBUF MSSIO20_OUT_IOINST (
+	.PAD(MMUART_1_TXD),
+	.D(D_MSSIO20_OUT_IOINST_net)
+);
+// @16:74
+  INBUF_DIFF REFCLK_IOINST (
+	.Y(Y_REFCLK_IOINST_net),
+	.PADN(REFCLK_N),
+	.PADP(REFCLK)
+);
+// @16:348
+  MSS I_MSS (
+	.FIC_0_ACLK(GND),
+	.FIC_0_AXI4_M_AWREADY(GND),
+	.FIC_0_AXI4_M_WREADY(GND),
+	.FIC_0_AXI4_M_BID({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_M_BRESP({GND, GND}),
+	.FIC_0_AXI4_M_BVALID(GND),
+	.FIC_0_AXI4_M_ARREADY(GND),
+	.FIC_0_AXI4_M_RID({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_M_RDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_M_RRESP({GND, GND}),
+	.FIC_0_AXI4_M_RLAST(GND),
+	.FIC_0_AXI4_M_RVALID(GND),
+	.FIC_0_AXI4_S_AWID({GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_AWADDR({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_AWLEN({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_AWSIZE({GND, GND, GND}),
+	.FIC_0_AXI4_S_AWBURST({GND, GND}),
+	.FIC_0_AXI4_S_AWQOS({GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_AWLOCK(GND),
+	.FIC_0_AXI4_S_AWCACHE({GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_AWPROT({GND, GND, GND}),
+	.FIC_0_AXI4_S_AWVALID(GND),
+	.FIC_0_AXI4_S_WDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_WSTRB({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_WLAST(GND),
+	.FIC_0_AXI4_S_WVALID(GND),
+	.FIC_0_AXI4_S_BREADY(GND),
+	.FIC_0_AXI4_S_ARID({GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_ARADDR({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_ARLEN({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_ARSIZE({GND, GND, GND}),
+	.FIC_0_AXI4_S_ARBURST({GND, GND}),
+	.FIC_0_AXI4_S_ARQOS({GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_ARLOCK(GND),
+	.FIC_0_AXI4_S_ARCACHE({GND, GND, GND, GND}),
+	.FIC_0_AXI4_S_ARPROT({GND, GND, GND}),
+	.FIC_0_AXI4_S_ARVALID(GND),
+	.FIC_0_AXI4_S_RREADY(GND),
+	.FIC_1_ACLK(GND),
+	.FIC_1_AXI4_M_AWREADY(GND),
+	.FIC_1_AXI4_M_WREADY(GND),
+	.FIC_1_AXI4_M_BID({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_M_BRESP({GND, GND}),
+	.FIC_1_AXI4_M_BVALID(GND),
+	.FIC_1_AXI4_M_ARREADY(GND),
+	.FIC_1_AXI4_M_RID({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_M_RDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_M_RRESP({GND, GND}),
+	.FIC_1_AXI4_M_RLAST(GND),
+	.FIC_1_AXI4_M_RVALID(GND),
+	.FIC_1_AXI4_S_AWID({GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_AWADDR({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_AWLEN({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_AWSIZE({GND, GND, GND}),
+	.FIC_1_AXI4_S_AWBURST({GND, GND}),
+	.FIC_1_AXI4_S_AWLOCK(GND),
+	.FIC_1_AXI4_S_AWCACHE({GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_AWQOS({GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_AWPROT({GND, GND, GND}),
+	.FIC_1_AXI4_S_AWVALID(GND),
+	.FIC_1_AXI4_S_WDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_WSTRB({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_WLAST(GND),
+	.FIC_1_AXI4_S_WVALID(GND),
+	.FIC_1_AXI4_S_BREADY(GND),
+	.FIC_1_AXI4_S_ARID({GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_ARADDR({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_ARLEN({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_ARSIZE({GND, GND, GND}),
+	.FIC_1_AXI4_S_ARBURST({GND, GND}),
+	.FIC_1_AXI4_S_ARQOS({GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_ARLOCK(GND),
+	.FIC_1_AXI4_S_ARCACHE({GND, GND, GND, GND}),
+	.FIC_1_AXI4_S_ARPROT({GND, GND, GND}),
+	.FIC_1_AXI4_S_ARVALID(GND),
+	.FIC_1_AXI4_S_RREADY(GND),
+	.FIC_2_ACLK(GND),
+	.SPARE_3_F2M(VCC),
+	.FIC_2_AXI4_S_AWID({GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_AWADDR({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_AWLEN({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_AWSIZE({GND, GND, GND}),
+	.FIC_2_AXI4_S_AWBURST({GND, GND}),
+	.FIC_2_AXI4_S_AWLOCK(GND),
+	.FIC_2_AXI4_S_AWCACHE({GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_AWQOS({GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_AWPROT({GND, GND, GND}),
+	.FIC_2_AXI4_S_AWVALID(GND),
+	.FIC_2_AXI4_S_WDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_WSTRB({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_WLAST(GND),
+	.FIC_2_AXI4_S_WVALID(GND),
+	.FIC_2_AXI4_S_BREADY(GND),
+	.FIC_2_AXI4_S_ARID({GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_ARADDR({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_ARLEN({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_ARSIZE({GND, GND, GND}),
+	.FIC_2_AXI4_S_ARBURST({GND, GND}),
+	.FIC_2_AXI4_S_ARLOCK(GND),
+	.FIC_2_AXI4_S_ARCACHE({GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_ARQOS({GND, GND, GND, GND}),
+	.FIC_2_AXI4_S_ARPROT({GND, GND, GND}),
+	.FIC_2_AXI4_S_ARVALID(GND),
+	.FIC_2_AXI4_S_RREADY(GND),
+	.FIC_3_PCLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.SPARE_4_F2M(VCC),
+	.FIC_3_APB_M_PRDATA(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[31:0]),
+	.FIC_3_APB_M_PREADY(VCC),
+	.FIC_3_APB_M_PSLVERR(GND),
+	.MMUART_0_DCD_F2M(GND),
+	.MMUART_0_RI_F2M(GND),
+	.MMUART_0_DSR_F2M(GND),
+	.MMUART_0_CTS_F2M(GND),
+	.MMUART_0_RXD_F2M(GND),
+	.MMUART_0_CLK_F2M(GND),
+	.MMUART_1_DCD_F2M(GND),
+	.MMUART_1_RI_F2M(GND),
+	.MMUART_1_DSR_F2M(GND),
+	.MMUART_1_CTS_F2M(GND),
+	.MMUART_1_RXD_F2M(GND),
+	.MMUART_1_CLK_F2M(GND),
+	.MMUART_2_RXD_F2M(MMUART_2_RXD_F2M_c),
+	.MMUART_3_RXD_F2M(GND),
+	.MMUART_4_RXD_F2M(GND),
+	.CAN_0_RXBUS_F2M(GND),
+	.CAN_1_RXBUS_F2M(GND),
+	.CAN_CLK_F2M(VCC),
+	.QSPI_DATA_F2M({GND, GND, GND, GND}),
+	.SPI_0_SS_F2M(GND),
+	.SPI_0_DI_F2M(GND),
+	.SPI_0_CLK_F2M(GND),
+	.SPI_1_SS_F2M(GND),
+	.SPI_1_DI_F2M(GND),
+	.SPI_1_CLK_F2M(GND),
+	.I2C_0_SCL_F2M(GND),
+	.I2C_1_SCL_F2M(GND),
+	.I2C_0_SDA_F2M(GND),
+	.I2C_1_SDA_F2M(GND),
+	.I2C_0_BCLK_F2M(GND),
+	.I2C_0_SMBALERT_NI_F2M(GND),
+	.I2C_0_SMBSUS_NI_F2M(GND),
+	.I2C_1_BCLK_F2M(GND),
+	.I2C_1_SMBALERT_NI_F2M(GND),
+	.I2C_1_SMBSUS_NI_F2M(GND),
+	.GPIO_2_F2M({GPIO_2_F2M_31_c, GPIO_2_F2M_30_c, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.MAC_0_MDI_F2M(GND),
+	.MAC_1_MDI_F2M(GND),
+	.JTAG_TMS_F2M(GND),
+	.JTAG_TCK_F2M(GND),
+	.JTAG_TDI_F2M(GND),
+	.JTAG_TRSTB_F2M(GND),
+	.MSS_INT_F2M({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, CoreTimer_C0_0_TIMINT}),
+	.SPARE_1_F2M({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.SPARE_2_F2M({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.BOOT_FAIL_CLEAR_F2M(GND),
+	.MSS_RESET_N_F2M(dff),
+	.GPIO_RESET_N_F2M(GND),
+	.USOC_TRACE_CLOCK_F2M(GND),
+	.USOC_TRACE_VALID_F2M(GND),
+	.USOC_TRACE_DATA_F2M({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.SPARE_5_F2M(VCC),
+	.MAC_0_GMII_MII_RXD_F2M({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.MAC_0_GMII_MII_RX_DV_F2M(GND),
+	.MAC_0_GMII_MII_RX_ER_F2M(GND),
+	.MAC_0_GMII_MII_RX_CRS_F2M(GND),
+	.MAC_0_GMII_MII_RX_COL_F2M(GND),
+	.MAC_0_GMII_MII_RX_CLK_F2M(GND),
+	.MAC_0_GMII_MII_TX_CLK_F2M(GND),
+	.MAC_0_TSU_CLK_F2M(GND),
+	.MAC_1_GMII_MII_RXD_F2M({GND, GND, GND, GND, GND, GND, GND, GND}),
+	.MAC_1_GMII_MII_RX_DV_F2M(GND),
+	.MAC_1_GMII_MII_RX_ER_F2M(GND),
+	.MAC_1_GMII_MII_RX_CRS_F2M(GND),
+	.MAC_1_GMII_MII_RX_COL_F2M(GND),
+	.MAC_1_GMII_MII_RX_CLK_F2M(GND),
+	.MAC_1_GMII_MII_TX_CLK_F2M(GND),
+	.MAC_1_TSU_CLK_F2M(GND),
+	.MAC_0_FILTER_MATCH1_F2M(GND),
+	.MAC_0_FILTER_MATCH2_F2M(GND),
+	.MAC_0_FILTER_MATCH3_F2M(GND),
+	.MAC_0_FILTER_MATCH4_F2M(GND),
+	.MAC_1_FILTER_MATCH1_F2M(GND),
+	.MAC_1_FILTER_MATCH2_F2M(GND),
+	.MAC_1_FILTER_MATCH3_F2M(GND),
+	.MAC_1_FILTER_MATCH4_F2M(GND),
+	.MAC_0_TSU_GEM_MS_F2M(GND),
+	.MAC_0_TSU_GEM_INC_CTRL_F2M({GND, GND}),
+	.MAC_1_TSU_GEM_MS_F2M(GND),
+	.MAC_1_TSU_GEM_INC_CTRL_F2M({GND, GND}),
+	.CRYPTO_HCLK(VCC),
+	.CRYPTO_HRESETN(VCC),
+	.CRYPTO_AHB_M_HREADY(GND),
+	.CRYPTO_AHB_M_HRESP(GND),
+	.CRYPTO_AHB_M_HRDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.CRYPTO_AHB_S_HSEL(GND),
+	.CRYPTO_AHB_S_HADDR({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.CRYPTO_AHB_S_HWDATA({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.CRYPTO_AHB_S_HSIZE({GND, GND}),
+	.CRYPTO_AHB_S_HTRANS({GND, GND}),
+	.CRYPTO_AHB_S_HWRITE(GND),
+	.CRYPTO_AHB_S_HREADY(GND),
+	.CRYPTO_STALL_F2M(VCC),
+	.CRYPTO_PURGE_F2M(VCC),
+	.CRYPTO_GO_F2M(VCC),
+	.CRYPTO_REQUEST_F2M(VCC),
+	.CRYPTO_RELEASE_F2M(VCC),
+	.CRYPTO_XENABLE_F2M(VCC),
+	.CRYPTO_XWDATA_F2M({VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC, VCC}),
+	.CRYPTO_XOUTACK_F2M(VCC),
+	.CRYPTO_MESH_CLEAR_F2M(GND),
+	.EMMC_SD_CLK_F2M(VCC),
+	.FIC_0_DLL_LOCK_M2F(FIC_0_DLL_LOCK_M2F),
+	.FIC_1_DLL_LOCK_M2F(FIC_1_DLL_LOCK_M2F),
+	.FIC_2_DLL_LOCK_M2F(FIC_2_DLL_LOCK_M2F),
+	.FIC_3_DLL_LOCK_M2F(FIC_3_DLL_LOCK_M2F),
+	.FIC_0_AXI4_M_AWID(FIC_0_AXI4_M_AWID[7:0]),
+	.FIC_0_AXI4_M_AWADDR(FIC_0_AXI4_M_AWADDR[37:0]),
+	.FIC_0_AXI4_M_AWLEN(FIC_0_AXI4_M_AWLEN[7:0]),
+	.FIC_0_AXI4_M_AWSIZE(FIC_0_AXI4_M_AWSIZE[2:0]),
+	.FIC_0_AXI4_M_AWBURST(FIC_0_AXI4_M_AWBURST[1:0]),
+	.FIC_0_AXI4_M_AWLOCK(FIC_0_AXI4_M_AWLOCK),
+	.FIC_0_AXI4_M_AWQOS(FIC_0_AXI4_M_AWQOS[3:0]),
+	.FIC_0_AXI4_M_AWCACHE(FIC_0_AXI4_M_AWCACHE[3:0]),
+	.FIC_0_AXI4_M_AWPROT(FIC_0_AXI4_M_AWPROT[2:0]),
+	.FIC_0_AXI4_M_AWVALID(FIC_0_AXI4_M_AWVALID),
+	.FIC_0_AXI4_M_WDATA(FIC_0_AXI4_M_WDATA[63:0]),
+	.FIC_0_AXI4_M_WSTRB(FIC_0_AXI4_M_WSTRB[7:0]),
+	.FIC_0_AXI4_M_WLAST(FIC_0_AXI4_M_WLAST),
+	.FIC_0_AXI4_M_WVALID(FIC_0_AXI4_M_WVALID),
+	.FIC_0_AXI4_M_BREADY(FIC_0_AXI4_M_BREADY),
+	.FIC_0_AXI4_M_ARID(FIC_0_AXI4_M_ARID[7:0]),
+	.FIC_0_AXI4_M_ARADDR(FIC_0_AXI4_M_ARADDR[37:0]),
+	.FIC_0_AXI4_M_ARLEN(FIC_0_AXI4_M_ARLEN[7:0]),
+	.FIC_0_AXI4_M_ARSIZE(FIC_0_AXI4_M_ARSIZE[2:0]),
+	.FIC_0_AXI4_M_ARBURST(FIC_0_AXI4_M_ARBURST[1:0]),
+	.FIC_0_AXI4_M_ARLOCK(FIC_0_AXI4_M_ARLOCK),
+	.FIC_0_AXI4_M_ARQOS(FIC_0_AXI4_M_ARQOS[3:0]),
+	.FIC_0_AXI4_M_ARCACHE(FIC_0_AXI4_M_ARCACHE[3:0]),
+	.FIC_0_AXI4_M_ARPROT(FIC_0_AXI4_M_ARPROT[2:0]),
+	.FIC_0_AXI4_M_ARVALID(FIC_0_AXI4_M_ARVALID),
+	.FIC_0_AXI4_M_RREADY(FIC_0_AXI4_M_RREADY),
+	.FIC_0_AXI4_S_AWREADY(FIC_0_AXI4_S_AWREADY),
+	.FIC_0_AXI4_S_WREADY(FIC_0_AXI4_S_WREADY),
+	.FIC_0_AXI4_S_BID(FIC_0_AXI4_S_BID[3:0]),
+	.FIC_0_AXI4_S_BRESP(FIC_0_AXI4_S_BRESP[1:0]),
+	.FIC_0_AXI4_S_BVALID(FIC_0_AXI4_S_BVALID),
+	.FIC_0_AXI4_S_ARREADY(FIC_0_AXI4_S_ARREADY),
+	.FIC_0_AXI4_S_RID(FIC_0_AXI4_S_RID[3:0]),
+	.FIC_0_AXI4_S_RDATA(FIC_0_AXI4_S_RDATA[63:0]),
+	.FIC_0_AXI4_S_RRESP(FIC_0_AXI4_S_RRESP[1:0]),
+	.FIC_0_AXI4_S_RLAST(FIC_0_AXI4_S_RLAST),
+	.FIC_0_AXI4_S_RVALID(FIC_0_AXI4_S_RVALID),
+	.FIC_1_AXI4_M_AWID(FIC_1_AXI4_M_AWID[7:0]),
+	.FIC_1_AXI4_M_AWADDR(FIC_1_AXI4_M_AWADDR[37:0]),
+	.FIC_1_AXI4_M_AWLEN(FIC_1_AXI4_M_AWLEN[7:0]),
+	.FIC_1_AXI4_M_AWSIZE(FIC_1_AXI4_M_AWSIZE[2:0]),
+	.FIC_1_AXI4_M_AWBURST(FIC_1_AXI4_M_AWBURST[1:0]),
+	.FIC_1_AXI4_M_AWLOCK(FIC_1_AXI4_M_AWLOCK),
+	.FIC_1_AXI4_M_AWQOS(FIC_1_AXI4_M_AWQOS[3:0]),
+	.FIC_1_AXI4_M_AWCACHE(FIC_1_AXI4_M_AWCACHE[3:0]),
+	.FIC_1_AXI4_M_AWPROT(FIC_1_AXI4_M_AWPROT[2:0]),
+	.FIC_1_AXI4_M_AWVALID(FIC_1_AXI4_M_AWVALID),
+	.FIC_1_AXI4_M_WDATA(FIC_1_AXI4_M_WDATA[63:0]),
+	.FIC_1_AXI4_M_WSTRB(FIC_1_AXI4_M_WSTRB[7:0]),
+	.FIC_1_AXI4_M_WLAST(FIC_1_AXI4_M_WLAST),
+	.FIC_1_AXI4_M_WVALID(FIC_1_AXI4_M_WVALID),
+	.FIC_1_AXI4_M_BREADY(FIC_1_AXI4_M_BREADY),
+	.FIC_1_AXI4_M_ARID(FIC_1_AXI4_M_ARID[7:0]),
+	.FIC_1_AXI4_M_ARADDR(FIC_1_AXI4_M_ARADDR[37:0]),
+	.FIC_1_AXI4_M_ARLEN(FIC_1_AXI4_M_ARLEN[7:0]),
+	.FIC_1_AXI4_M_ARSIZE(FIC_1_AXI4_M_ARSIZE[2:0]),
+	.FIC_1_AXI4_M_ARBURST(FIC_1_AXI4_M_ARBURST[1:0]),
+	.FIC_1_AXI4_M_ARLOCK(FIC_1_AXI4_M_ARLOCK),
+	.FIC_1_AXI4_M_ARQOS(FIC_1_AXI4_M_ARQOS[3:0]),
+	.FIC_1_AXI4_M_ARCACHE(FIC_1_AXI4_M_ARCACHE[3:0]),
+	.FIC_1_AXI4_M_ARPROT(FIC_1_AXI4_M_ARPROT[2:0]),
+	.FIC_1_AXI4_M_ARVALID(FIC_1_AXI4_M_ARVALID),
+	.FIC_1_AXI4_M_RREADY(FIC_1_AXI4_M_RREADY),
+	.FIC_1_AXI4_S_AWREADY(FIC_1_AXI4_S_AWREADY),
+	.FIC_1_AXI4_S_WREADY(FIC_1_AXI4_S_WREADY),
+	.FIC_1_AXI4_S_BID(FIC_1_AXI4_S_BID[3:0]),
+	.FIC_1_AXI4_S_BRESP(FIC_1_AXI4_S_BRESP[1:0]),
+	.FIC_1_AXI4_S_BVALID(FIC_1_AXI4_S_BVALID),
+	.FIC_1_AXI4_S_ARREADY(FIC_1_AXI4_S_ARREADY),
+	.FIC_1_AXI4_S_RID(FIC_1_AXI4_S_RID[3:0]),
+	.FIC_1_AXI4_S_RDATA(FIC_1_AXI4_S_RDATA[63:0]),
+	.FIC_1_AXI4_S_RRESP(FIC_1_AXI4_S_RRESP[1:0]),
+	.FIC_1_AXI4_S_RLAST(FIC_1_AXI4_S_RLAST),
+	.FIC_1_AXI4_S_RVALID(FIC_1_AXI4_S_RVALID),
+	.FIC_2_AXI4_S_AWREADY(FIC_2_AXI4_S_AWREADY),
+	.FIC_2_AXI4_S_WREADY(FIC_2_AXI4_S_WREADY),
+	.FIC_2_AXI4_S_BID(FIC_2_AXI4_S_BID[3:0]),
+	.FIC_2_AXI4_S_BRESP(FIC_2_AXI4_S_BRESP[1:0]),
+	.FIC_2_AXI4_S_BVALID(FIC_2_AXI4_S_BVALID),
+	.FIC_2_AXI4_S_ARREADY(FIC_2_AXI4_S_ARREADY),
+	.FIC_2_AXI4_S_RID(FIC_2_AXI4_S_RID[3:0]),
+	.FIC_2_AXI4_S_RDATA(FIC_2_AXI4_S_RDATA[63:0]),
+	.FIC_2_AXI4_S_RRESP(FIC_2_AXI4_S_RRESP[1:0]),
+	.FIC_2_AXI4_S_RLAST(FIC_2_AXI4_S_RLAST),
+	.FIC_2_AXI4_S_RVALID(FIC_2_AXI4_S_RVALID),
+	.FIC_3_APB_M_PSEL(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx),
+	.FIC_3_APB_M_PADDR({FIC_3_APB_M_PADDR_1[28], PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[27:24], FIC_3_APB_M_PADDR_1[23:5], CoreAPB3_C0_0_APBmslave0_PADDR[4:2], FIC_3_APB_M_PADDR_1[1:0]}),
+	.FIC_3_APB_M_PWRITE(CoreAPB3_C0_0_APBmslave0_PWRITE),
+	.FIC_3_APB_M_PENABLE(CoreAPB3_C0_0_APBmslave0_PENABLE),
+	.FIC_3_APB_M_PSTRB(FIC_3_APB_M_PSTRB[3:0]),
+	.FIC_3_APB_M_PWDATA(CoreAPB3_C0_0_APBmslave0_PWDATA[31:0]),
+	.MMUART_0_DTR_M2F(MMUART_0_DTR_M2F),
+	.MMUART_0_RTS_M2F(MMUART_0_RTS_M2F),
+	.MMUART_0_TXD_M2F(MMUART_0_TXD_M2F),
+	.MMUART_0_TXD_OE_M2F(MMUART_0_TXD_OE_M2F),
+	.MMUART_1_DTR_M2F(MMUART_1_DTR_M2F),
+	.MMUART_1_RTS_M2F(MMUART_1_RTS_M2F),
+	.MMUART_1_TXD_M2F(MMUART_1_TXD_M2F),
+	.MMUART_1_TXD_OE_M2F(MMUART_1_TXD_OE_M2F),
+	.MMUART_0_OUT1N_M2F(MMUART_0_OUT1N_M2F),
+	.MMUART_0_OUT2N_M2F(MMUART_0_OUT2N_M2F),
+	.MMUART_0_TE_M2F(MMUART_0_TE_M2F),
+	.MMUART_0_ESWM_M2F(MMUART_0_ESWM_M2F),
+	.MMUART_0_CLK_M2F(MMUART_0_CLK_M2F),
+	.MMUART_0_CLK_OE_M2F(MMUART_0_CLK_OE_M2F),
+	.MMUART_1_OUT1N_M2F(MMUART_1_OUT1N_M2F),
+	.MMUART_1_OUT2N_M2F(MMUART_1_OUT2N_M2F),
+	.MMUART_1_TE_M2F(MMUART_1_TE_M2F),
+	.MMUART_1_ESWM_M2F(MMUART_1_ESWM_M2F),
+	.MMUART_1_CLK_M2F(MMUART_1_CLK_M2F),
+	.MMUART_1_CLK_OE_M2F(MMUART_1_CLK_OE_M2F),
+	.MMUART_2_TXD_M2F(MMUART_2_TXD_M2F_c),
+	.MMUART_3_TXD_M2F(MMUART_3_TXD_M2F),
+	.MMUART_4_TXD_M2F(MMUART_4_TXD_M2F),
+	.CAN_0_TX_EBL_M2F(CAN_0_TX_EBL_M2F),
+	.CAN_0_TXBUS_M2F(CAN_0_TXBUS_M2F),
+	.CAN_1_TX_EBL_M2F(CAN_1_TX_EBL_M2F),
+	.CAN_1_TXBUS_M2F(CAN_1_TXBUS_M2F),
+	.QSPI_SEL_M2F(QSPI_SEL_M2F),
+	.QSPI_SEL_OE_M2F(QSPI_SEL_OE_M2F),
+	.QSPI_CLK_M2F(QSPI_CLK_M2F),
+	.QSPI_CLK_OE_M2F(QSPI_CLK_OE_M2F),
+	.QSPI_DATA_M2F(QSPI_DATA_M2F[3:0]),
+	.QSPI_DATA_OE_M2F(QSPI_DATA_OE_M2F[3:0]),
+	.SPI_0_SS1_M2F(SPI_0_SS1_M2F),
+	.SPI_0_SS1_OE_M2F(SPI_0_SS1_OE_M2F),
+	.SPI_1_SS1_M2F(SPI_1_SS1_M2F),
+	.SPI_1_SS1_OE_M2F(SPI_1_SS1_OE_M2F),
+	.SPI_0_DO_M2F(SPI_0_DO_M2F),
+	.SPI_0_DO_OE_M2F(SPI_0_DO_OE_M2F),
+	.SPI_0_CLK_M2F(SPI_0_CLK_M2F),
+	.SPI_0_CLK_OE_M2F(SPI_0_CLK_OE_M2F),
+	.SPI_1_DO_M2F(SPI_1_DO_M2F),
+	.SPI_1_DO_OE_M2F(SPI_1_DO_OE_M2F),
+	.SPI_1_CLK_M2F(SPI_1_CLK_M2F),
+	.SPI_1_CLK_OE_M2F(SPI_1_CLK_OE_M2F),
+	.I2C_0_SCL_OE_M2F(I2C_0_SCL_OE_M2F),
+	.I2C_0_SDA_OE_M2F(I2C_0_SDA_OE_M2F),
+	.I2C_1_SCL_OE_M2F(I2C_1_SCL_OE_M2F),
+	.I2C_1_SDA_OE_M2F(I2C_1_SDA_OE_M2F),
+	.I2C_0_SMBALERT_NO_M2F(I2C_0_SMBALERT_NO_M2F),
+	.I2C_0_SMBSUS_NO_M2F(I2C_0_SMBSUS_NO_M2F),
+	.I2C_1_SMBALERT_NO_M2F(I2C_1_SMBALERT_NO_M2F),
+	.I2C_1_SMBSUS_NO_M2F(I2C_1_SMBSUS_NO_M2F),
+	.GPIO_2_M2F({GPIO_2_M2F[31:20], GPIO_2_M2F_19_c, GPIO_2_M2F_18_c, GPIO_2_M2F_17_c, GPIO_2_M2F_16_c, GPIO_2_M2F[15:0]}),
+	.GPIO_2_OE_M2F(GPIO_2_OE_M2F[31:0]),
+	.MAC_0_MDO_M2F(MAC_0_MDO_M2F),
+	.MAC_0_MDO_OE_M2F(MAC_0_MDO_OE_M2F),
+	.MAC_0_MDC_M2F(MAC_0_MDC_M2F),
+	.MAC_1_MDO_M2F(MAC_1_MDO_M2F),
+	.MAC_1_MDO_OE_M2F(MAC_1_MDO_OE_M2F),
+	.MAC_1_MDC_M2F(MAC_1_MDC_M2F),
+	.JTAG_TDO_M2F(JTAG_TDO_M2F),
+	.JTAG_TDO_OE_M2F(JTAG_TDO_OE_M2F),
+	.MSS_INT_M2F(MSS_INT_M2F[15:0]),
+	.SPARE_M2F(SPARE_M2F[37:0]),
+	.PLL_CPU_LOCK_M2F(PLL_CPU_LOCK_M2F),
+	.PLL_DDR_LOCK_M2F(PLL_DDR_LOCK_M2F),
+	.PLL_SGMII_LOCK_M2F(PLL_SGMII_LOCK_M2F),
+	.MSS_STATUS_M2F(MSS_STATUS_M2F[16:0]),
+	.BOOT_FAIL_ERROR_M2F(BOOT_FAIL_ERROR_M2F),
+	.MSS_RESET_N_M2F(MSS_RESET_N_M2F),
+	.SPARE_2_M2F(SPARE_2_M2F[4:0]),
+	.SPARE_3_M2F(SPARE_3_M2F),
+	.SPARE_4_M2F(SPARE_4_M2F[2:0]),
+	.SPARE_5_M2F(SPARE_5_M2F[6:0]),
+	.WDOG_0_INTERRUPT_M2F(WDOG_0_INTERRUPT_M2F),
+	.WDOG_1_INTERRUPT_M2F(WDOG_1_INTERRUPT_M2F),
+	.WDOG_2_INTERRUPT_M2F(WDOG_2_INTERRUPT_M2F),
+	.WDOG_3_INTERRUPT_M2F(WDOG_3_INTERRUPT_M2F),
+	.WDOG_4_INTERRUPT_M2F(WDOG_4_INTERRUPT_M2F),
+	.MPU_VIOLATION_FROM_FIC_0_M2F(MPU_VIOLATION_FROM_FIC_0_M2F),
+	.MPU_VIOLATION_FROM_FIC_1_M2F(MPU_VIOLATION_FROM_FIC_1_M2F),
+	.MPU_VIOLATION_FROM_FIC_2_M2F(MPU_VIOLATION_FROM_FIC_2_M2F),
+	.MPU_VIOLATION_FROM_CRYPTO_M2F(MPU_VIOLATION_FROM_CRYPTO_M2F),
+	.MPU_VIOLATION_FROM_MAC_0_M2F(MPU_VIOLATION_FROM_MAC_0_M2F),
+	.MPU_VIOLATION_FROM_MAC_1_M2F(MPU_VIOLATION_FROM_MAC_1_M2F),
+	.MPU_VIOLATION_FROM_USB_M2F(MPU_VIOLATION_FROM_USB_M2F),
+	.MPU_VIOLATION_FROM_EMMC_SD_M2F(MPU_VIOLATION_FROM_EMMC_SD_M2F),
+	.MPU_VIOLATION_FROM_SCB_M2F(MPU_VIOLATION_FROM_SCB_M2F),
+	.MPU_VIOLATION_FROM_TRACE_M2F(MPU_VIOLATION_FROM_TRACE_M2F),
+	.REBOOT_REQUESTED_M2F(REBOOT_REQUESTED_M2F),
+	.CPU_IN_RESET_M2F(CPU_IN_RESET_M2F),
+	.AXI_IN_RESET_M2F(AXI_IN_RESET_M2F),
+	.SCB_PERIPH_RESET_OCCURRED_M2F(SCB_PERIPH_RESET_OCCURRED_M2F),
+	.SCB_MSS_RESET_OCCURRED_M2F(SCB_MSS_RESET_OCCURRED_M2F),
+	.SCB_CPU_RESET_OCCURRED_M2F(SCB_CPU_RESET_OCCURRED_M2F),
+	.DEBUGGER_RESET_OCCURRED_M2F(DEBUGGER_RESET_OCCURRED_M2F),
+	.FABRIC_RESET_OCCURRED_M2F(FABRIC_RESET_OCCURRED_M2F),
+	.WDOG_RESET_OCCURRED_M2F(WDOG_RESET_OCCURRED_M2F),
+	.GPIO_RESET_OCCURRED_M2F(GPIO_RESET_OCCURRED_M2F),
+	.SCB_BUS_RESET_OCCURRED_M2F(SCB_BUS_RESET_OCCURRED_M2F),
+	.CPU_SOFT_RESET_OCCURRED_M2F(CPU_SOFT_RESET_OCCURRED_M2F),
+	.CPU_CLK_DIVIDER_M2F(CPU_CLK_DIVIDER_M2F[1:0]),
+	.AXI_CLK_DIVIDER_M2F(AXI_CLK_DIVIDER_M2F[1:0]),
+	.AHB_APB_CLK_DIVIDER_M2F(AHB_APB_CLK_DIVIDER_M2F[1:0]),
+	.USOC_CONTROL_DATA_M2F(USOC_CONTROL_DATA_M2F[7:0]),
+	.MAC_0_GMII_MII_TXD_M2F(MAC_0_GMII_MII_TXD_M2F[7:0]),
+	.MAC_0_GMII_MII_TX_EN_M2F(MAC_0_GMII_MII_TX_EN_M2F),
+	.MAC_0_GMII_MII_TX_ER_M2F(MAC_0_GMII_MII_TX_ER_M2F),
+	.MAC_0_LOCAL_LOOPBACK_M2F(MAC_0_LOCAL_LOOPBACK_M2F),
+	.MAC_0_LOOPBACK_M2F(MAC_0_LOOPBACK_M2F),
+	.MAC_0_HALF_DUPLEX_M2F(MAC_0_HALF_DUPLEX_M2F),
+	.MAC_0_SPEED_MODE_M2F(MAC_0_SPEED_MODE_M2F[3:0]),
+	.MAC_1_GMII_MII_TXD_M2F(MAC_1_GMII_MII_TXD_M2F[7:0]),
+	.MAC_1_GMII_MII_TX_EN_M2F(MAC_1_GMII_MII_TX_EN_M2F),
+	.MAC_1_GMII_MII_TX_ER_M2F(MAC_1_GMII_MII_TX_ER_M2F),
+	.MAC_1_LOCAL_LOOPBACK_M2F(MAC_1_LOCAL_LOOPBACK_M2F),
+	.MAC_1_LOOPBACK_M2F(MAC_1_LOOPBACK_M2F),
+	.MAC_1_HALF_DUPLEX_M2F(MAC_1_HALF_DUPLEX_M2F),
+	.MAC_1_SPEED_MODE_M2F(MAC_1_SPEED_MODE_M2F[3:0]),
+	.MAC_0_FILTER_DATA_M2F(MAC_0_FILTER_DATA_M2F[127:0]),
+	.MAC_0_FILTER_SA_STB_M2F(MAC_0_FILTER_SA_STB_M2F),
+	.MAC_0_FILTER_DA_STB_M2F(MAC_0_FILTER_DA_STB_M2F),
+	.MAC_0_FILTER_TYPE_STB_M2F(MAC_0_FILTER_TYPE_STB_M2F),
+	.MAC_0_FILTER_VLAN_TAG1_STB_M2F(MAC_0_FILTER_VLAN_TAG1_STB_M2F),
+	.MAC_0_FILTER_VLAN_TAG2_STB_M2F(MAC_0_FILTER_VLAN_TAG2_STB_M2F),
+	.MAC_0_FILTER_IP_SA_STB_M2F(MAC_0_FILTER_IP_SA_STB_M2F),
+	.MAC_0_FILTER_IP_DA_STB_M2F(MAC_0_FILTER_IP_DA_STB_M2F),
+	.MAC_0_FILTER_SP_STB_M2F(MAC_0_FILTER_SP_STB_M2F),
+	.MAC_0_FILTER_DP_STB_M2F(MAC_0_FILTER_DP_STB_M2F),
+	.MAC_0_FILTER_IPV6_M2F(MAC_0_FILTER_IPV6_M2F),
+	.MAC_0_WOL_M2F(MAC_0_WOL_M2F),
+	.MAC_1_FILTER_DATA_M2F(MAC_1_FILTER_DATA_M2F[127:0]),
+	.MAC_1_FILTER_SA_STB_M2F(MAC_1_FILTER_SA_STB_M2F),
+	.MAC_1_FILTER_DA_STB_M2F(MAC_1_FILTER_DA_STB_M2F),
+	.MAC_1_FILTER_TYPE_STB_M2F(MAC_1_FILTER_TYPE_STB_M2F),
+	.MAC_1_FILTER_VLAN_TAG1_STB_M2F(MAC_1_FILTER_VLAN_TAG1_STB_M2F),
+	.MAC_1_FILTER_VLAN_TAG2_STB_M2F(MAC_1_FILTER_VLAN_TAG2_STB_M2F),
+	.MAC_1_FILTER_IP_SA_STB_M2F(MAC_1_FILTER_IP_SA_STB_M2F),
+	.MAC_1_FILTER_IP_DA_STB_M2F(MAC_1_FILTER_IP_DA_STB_M2F),
+	.MAC_1_FILTER_SP_STB_M2F(MAC_1_FILTER_SP_STB_M2F),
+	.MAC_1_FILTER_DP_STB_M2F(MAC_1_FILTER_DP_STB_M2F),
+	.MAC_1_FILTER_IPV6_M2F(MAC_1_FILTER_IPV6_M2F),
+	.MAC_1_WOL_M2F(MAC_1_WOL_M2F),
+	.MAC_0_TSU_SOF_TX_M2F(MAC_0_TSU_SOF_TX_M2F),
+	.MAC_0_TSU_SYNC_FRAME_TX_M2F(MAC_0_TSU_SYNC_FRAME_TX_M2F),
+	.MAC_0_TSU_DELAY_REQ_TX_M2F(MAC_0_TSU_DELAY_REQ_TX_M2F),
+	.MAC_0_TSU_PDELAY_REQ_TX_M2F(MAC_0_TSU_PDELAY_REQ_TX_M2F),
+	.MAC_0_TSU_PDELAY_RESP_TX_M2F(MAC_0_TSU_PDELAY_RESP_TX_M2F),
+	.MAC_0_TSU_SOF_RX_M2F(MAC_0_TSU_SOF_RX_M2F),
+	.MAC_0_TSU_SYNC_FRAME_RX_M2F(MAC_0_TSU_SYNC_FRAME_RX_M2F),
+	.MAC_0_TSU_DELAY_REQ_RX_M2F(MAC_0_TSU_DELAY_REQ_RX_M2F),
+	.MAC_0_TSU_PDELAY_REQ_RX_M2F(MAC_0_TSU_PDELAY_REQ_RX_M2F),
+	.MAC_0_TSU_PDELAY_RESP_RX_M2F(MAC_0_TSU_PDELAY_RESP_RX_M2F),
+	.MAC_0_TSU_TIMER_CNT_M2F(MAC_0_TSU_TIMER_CNT_M2F[93:0]),
+	.MAC_0_TSU_TIMER_CMP_VAL_M2F(MAC_0_TSU_TIMER_CMP_VAL_M2F),
+	.MAC_1_TSU_SOF_TX_M2F(MAC_1_TSU_SOF_TX_M2F),
+	.MAC_1_TSU_SYNC_FRAME_TX_M2F(MAC_1_TSU_SYNC_FRAME_TX_M2F),
+	.MAC_1_TSU_DELAY_REQ_TX_M2F(MAC_1_TSU_DELAY_REQ_TX_M2F),
+	.MAC_1_TSU_PDELAY_REQ_TX_M2F(MAC_1_TSU_PDELAY_REQ_TX_M2F),
+	.MAC_1_TSU_PDELAY_RESP_TX_M2F(MAC_1_TSU_PDELAY_RESP_TX_M2F),
+	.MAC_1_TSU_SOF_RX_M2F(MAC_1_TSU_SOF_RX_M2F),
+	.MAC_1_TSU_SYNC_FRAME_RX_M2F(MAC_1_TSU_SYNC_FRAME_RX_M2F),
+	.MAC_1_TSU_DELAY_REQ_RX_M2F(MAC_1_TSU_DELAY_REQ_RX_M2F),
+	.MAC_1_TSU_PDELAY_REQ_RX_M2F(MAC_1_TSU_PDELAY_REQ_RX_M2F),
+	.MAC_1_TSU_PDELAY_RESP_RX_M2F(MAC_1_TSU_PDELAY_RESP_RX_M2F),
+	.MAC_1_TSU_TIMER_CNT_M2F(MAC_1_TSU_TIMER_CNT_M2F[93:0]),
+	.MAC_1_TSU_TIMER_CMP_VAL_M2F(MAC_1_TSU_TIMER_CMP_VAL_M2F),
+	.CRYPTO_DLL_LOCK_M2F(CRYPTO_DLL_LOCK_M2F),
+	.CRYPTO_AHB_M_HADDR(CRYPTO_AHB_M_HADDR[31:0]),
+	.CRYPTO_AHB_M_HWDATA(CRYPTO_AHB_M_HWDATA[31:0]),
+	.CRYPTO_AHB_M_HSIZE(CRYPTO_AHB_M_HSIZE[1:0]),
+	.CRYPTO_AHB_M_HTRANS(CRYPTO_AHB_M_HTRANS[1:0]),
+	.CRYPTO_AHB_M_HWRITE(CRYPTO_AHB_M_HWRITE),
+	.CRYPTO_AHB_M_HMASTLOCK(CRYPTO_AHB_M_HMASTLOCK),
+	.CRYPTO_AHB_S_HREADYOUT(CRYPTO_AHB_S_HREADYOUT),
+	.CRYPTO_AHB_S_HRESP(CRYPTO_AHB_S_HRESP),
+	.CRYPTO_AHB_S_HRDATA(CRYPTO_AHB_S_HRDATA[31:0]),
+	.CRYPTO_BUSY_M2F(CRYPTO_BUSY_M2F),
+	.CRYPTO_COMPLETE_M2F(CRYPTO_COMPLETE_M2F),
+	.CRYPTO_ALARM_M2F(CRYPTO_ALARM_M2F),
+	.CRYPTO_BUSERROR_M2F(CRYPTO_BUSERROR_M2F),
+	.CRYPTO_MSS_REQUEST_M2F(CRYPTO_MSS_REQUEST_M2F),
+	.CRYPTO_MSS_RELEASE_M2F(CRYPTO_MSS_RELEASE_M2F),
+	.CRYPTO_OWNER_M2F(CRYPTO_OWNER_M2F),
+	.CRYPTO_MSS_OWNER_M2F(CRYPTO_MSS_OWNER_M2F),
+	.CRYPTO_XWADDR_M2F(CRYPTO_XWADDR_M2F[9:0]),
+	.CRYPTO_XINACCEPT_M2F(CRYPTO_XINACCEPT_M2F),
+	.CRYPTO_XRDATA_M2F(CRYPTO_XRDATA_M2F[31:0]),
+	.CRYPTO_XRADDR_M2F(CRYPTO_XRADDR_M2F[9:0]),
+	.CRYPTO_XVALIDOUT_M2F(CRYPTO_XVALIDOUT_M2F),
+	.CRYPTO_MESH_ERROR_M2F(CRYPTO_MESH_ERROR_M2F),
+	.MSSIO37_IN(GND),
+	.MSSIO37_OUT(MSSIO37_OUT),
+	.MSSIO37_OE(MSSIO37_OE),
+	.MSSIO36_IN(GND),
+	.MSSIO36_OUT(MSSIO36_OUT),
+	.MSSIO36_OE(MSSIO36_OE),
+	.MSSIO35_IN(GND),
+	.MSSIO35_OUT(MSSIO35_OUT),
+	.MSSIO35_OE(MSSIO35_OE),
+	.MSSIO34_IN(GND),
+	.MSSIO34_OUT(MSSIO34_OUT),
+	.MSSIO34_OE(MSSIO34_OE),
+	.MSSIO33_IN(GND),
+	.MSSIO33_OUT(MSSIO33_OUT),
+	.MSSIO33_OE(MSSIO33_OE),
+	.MSSIO32_IN(GND),
+	.MSSIO32_OUT(MSSIO32_OUT),
+	.MSSIO32_OE(MSSIO32_OE),
+	.MSSIO31_IN(GND),
+	.MSSIO31_OUT(MSSIO31_OUT),
+	.MSSIO31_OE(MSSIO31_OE),
+	.MSSIO30_IN(GND),
+	.MSSIO30_OUT(MSSIO30_OUT),
+	.MSSIO30_OE(MSSIO30_OE),
+	.MSSIO29_IN(GND),
+	.MSSIO29_OUT(MSSIO29_OUT),
+	.MSSIO29_OE(MSSIO29_OE),
+	.MSSIO28_IN(GND),
+	.MSSIO28_OUT(MSSIO28_OUT),
+	.MSSIO28_OE(MSSIO28_OE),
+	.MSSIO27_IN(GND),
+	.MSSIO27_OUT(MSSIO27_OUT),
+	.MSSIO27_OE(MSSIO27_OE),
+	.MSSIO26_IN(GND),
+	.MSSIO26_OUT(MSSIO26_OUT),
+	.MSSIO26_OE(MSSIO26_OE),
+	.MSSIO25_IN(GND),
+	.MSSIO25_OUT(MSSIO25_OUT),
+	.MSSIO25_OE(MSSIO25_OE),
+	.MSSIO24_IN(GND),
+	.MSSIO24_OUT(MSSIO24_OUT),
+	.MSSIO24_OE(MSSIO24_OE),
+	.MSSIO23_IN(GND),
+	.MSSIO23_OUT(MSSIO23_OUT),
+	.MSSIO23_OE(MSSIO23_OE),
+	.MSSIO22_IN(GND),
+	.MSSIO22_OUT(MSSIO22_OUT),
+	.MSSIO22_OE(MSSIO22_OE),
+	.MSSIO21_IN(GND),
+	.MSSIO21_OUT(MSSIO21_OUT),
+	.MSSIO21_OE(MSSIO21_OE),
+	.MSSIO20_IN(GND),
+	.MSSIO20_OUT(D_MSSIO20_OUT_IOINST_net),
+	.MSSIO20_OE(MSSIO20_OE),
+	.MSSIO19_IN(Y_MSSIO19_IN_IOINST_net),
+	.MSSIO19_OUT(MSSIO19_OUT),
+	.MSSIO19_OE(MSSIO19_OE),
+	.MSSIO18_IN(GND),
+	.MSSIO18_OUT(MSSIO18_OUT),
+	.MSSIO18_OE(MSSIO18_OE),
+	.MSSIO17_IN(GND),
+	.MSSIO17_OUT(MSSIO17_OUT),
+	.MSSIO17_OE(MSSIO17_OE),
+	.MSSIO16_IN(GND),
+	.MSSIO16_OUT(D_MSSIO16_OUT_IOINST_net),
+	.MSSIO16_OE(MSSIO16_OE),
+	.MSSIO15_IN(Y_MSSIO15_IN_IOINST_net),
+	.MSSIO15_OUT(MSSIO15_OUT),
+	.MSSIO15_OE(MSSIO15_OE),
+	.MSSIO14_IN(GND),
+	.MSSIO14_OUT(MSSIO14_OUT),
+	.MSSIO14_OE(MSSIO14_OE),
+	.MSSIO13_IN(GND),
+	.MSSIO13_OUT(MSSIO13_OUT),
+	.MSSIO13_OE(MSSIO13_OE),
+	.MSSIO12_IN(GND),
+	.MSSIO12_OUT(MSSIO12_OUT),
+	.MSSIO12_OE(MSSIO12_OE),
+	.MSSIO11_IN(GND),
+	.MSSIO11_OUT(MSSIO11_OUT),
+	.MSSIO11_OE(MSSIO11_OE),
+	.MSSIO10_IN(GND),
+	.MSSIO10_OUT(MSSIO10_OUT),
+	.MSSIO10_OE(MSSIO10_OE),
+	.MSSIO9_IN(GND),
+	.MSSIO9_OUT(MSSIO9_OUT),
+	.MSSIO9_OE(MSSIO9_OE),
+	.MSSIO8_IN(GND),
+	.MSSIO8_OUT(MSSIO8_OUT),
+	.MSSIO8_OE(MSSIO8_OE),
+	.MSSIO7_IN(GND),
+	.MSSIO7_OUT(MSSIO7_OUT),
+	.MSSIO7_OE(MSSIO7_OE),
+	.MSSIO6_IN(GND),
+	.MSSIO6_OUT(MSSIO6_OUT),
+	.MSSIO6_OE(MSSIO6_OE),
+	.MSSIO5_IN(GND),
+	.MSSIO5_OUT(MSSIO5_OUT),
+	.MSSIO5_OE(MSSIO5_OE),
+	.MSSIO4_IN(GND),
+	.MSSIO4_OUT(MSSIO4_OUT),
+	.MSSIO4_OE(MSSIO4_OE),
+	.MSSIO3_IN(GND),
+	.MSSIO3_OUT(MSSIO3_OUT),
+	.MSSIO3_OE(MSSIO3_OE),
+	.MSSIO2_IN(GND),
+	.MSSIO2_OUT(MSSIO2_OUT),
+	.MSSIO2_OE(MSSIO2_OE),
+	.MSSIO1_IN(GND),
+	.MSSIO1_OUT(MSSIO1_OUT),
+	.MSSIO1_OE(MSSIO1_OE),
+	.MSSIO0_IN(GND),
+	.MSSIO0_OUT(MSSIO0_OUT),
+	.MSSIO0_OE(MSSIO0_OE),
+	.REFCLK(Y_REFCLK_IOINST_net),
+	.SGMII_RX1(GND),
+	.SGMII_RX0(GND),
+	.SGMII_TX1(SGMII_TX1),
+	.SGMII_TX0(SGMII_TX0),
+	.DDR_DQS4_IN(GND),
+	.DDR_DQS4_OUT(DDR_DQS4_OUT),
+	.DDR_DQS4_OE(DDR_DQS4_OE),
+	.DDR_DQS3_IN(GND),
+	.DDR_DQS3_OUT(DDR_DQS3_OUT),
+	.DDR_DQS3_OE(DDR_DQS3_OE),
+	.DDR_DQS2_IN(GND),
+	.DDR_DQS2_OUT(DDR_DQS2_OUT),
+	.DDR_DQS2_OE(DDR_DQS2_OE),
+	.DDR_DQS1_IN(GND),
+	.DDR_DQS1_OUT(DDR_DQS1_OUT),
+	.DDR_DQS1_OE(DDR_DQS1_OE),
+	.DDR_DQS0_IN(GND),
+	.DDR_DQS0_OUT(DDR_DQS0_OUT),
+	.DDR_DQS0_OE(DDR_DQS0_OE),
+	.DDR_CK1(DDR_CK1),
+	.DDR_CK0(DDR_CK0),
+	.DDR3_WE_N(DDR3_WE_N),
+	.DDR_PARITY(DDR_PARITY),
+	.DDR_RAM_RST_N(DDR_RAM_RST_N),
+	.DDR_ALERT_N(GND),
+	.DDR_ACT_N(DDR_ACT_N),
+	.DDR_A16(DDR_A16),
+	.DDR_A15(DDR_A15),
+	.DDR_A14(DDR_A14),
+	.DDR_A13(DDR_A13),
+	.DDR_A12(DDR_A12),
+	.DDR_A11(DDR_A11),
+	.DDR_A10(DDR_A10),
+	.DDR_A9(DDR_A9),
+	.DDR_A8(DDR_A8),
+	.DDR_A7(DDR_A7),
+	.DDR_A6(DDR_A6),
+	.DDR_A5(DDR_A5),
+	.DDR_A4(DDR_A4),
+	.DDR_A3(DDR_A3),
+	.DDR_A2(DDR_A2),
+	.DDR_A1(DDR_A1),
+	.DDR_A0(DDR_A0),
+	.DDR_BA1(DDR_BA1),
+	.DDR_BA0(DDR_BA0),
+	.DDR_BG1(DDR_BG1),
+	.DDR_BG0(DDR_BG0),
+	.DDR_CKE1(DDR_CKE1),
+	.DDR_CKE0(DDR_CKE0),
+	.DDR_CS1(DDR_CS1),
+	.DDR_CS0(DDR_CS0),
+	.DDR_ODT1(DDR_ODT1),
+	.DDR_ODT0(DDR_ODT0),
+	.DDR_DQ35_IN(GND),
+	.DDR_DQ35_OUT(DDR_DQ35_OUT),
+	.DDR_DQ35_OE(DDR_DQ35_OE),
+	.DDR_DQ34_IN(GND),
+	.DDR_DQ34_OUT(DDR_DQ34_OUT),
+	.DDR_DQ34_OE(DDR_DQ34_OE),
+	.DDR_DQ33_IN(GND),
+	.DDR_DQ33_OUT(DDR_DQ33_OUT),
+	.DDR_DQ33_OE(DDR_DQ33_OE),
+	.DDR_DQ32_IN(GND),
+	.DDR_DQ32_OUT(DDR_DQ32_OUT),
+	.DDR_DQ32_OE(DDR_DQ32_OE),
+	.DDR_DQ31_IN(GND),
+	.DDR_DQ31_OUT(DDR_DQ31_OUT),
+	.DDR_DQ31_OE(DDR_DQ31_OE),
+	.DDR_DQ30_IN(GND),
+	.DDR_DQ30_OUT(DDR_DQ30_OUT),
+	.DDR_DQ30_OE(DDR_DQ30_OE),
+	.DDR_DQ29_IN(GND),
+	.DDR_DQ29_OUT(DDR_DQ29_OUT),
+	.DDR_DQ29_OE(DDR_DQ29_OE),
+	.DDR_DQ28_IN(GND),
+	.DDR_DQ28_OUT(DDR_DQ28_OUT),
+	.DDR_DQ28_OE(DDR_DQ28_OE),
+	.DDR_DQ27_IN(GND),
+	.DDR_DQ27_OUT(DDR_DQ27_OUT),
+	.DDR_DQ27_OE(DDR_DQ27_OE),
+	.DDR_DQ26_IN(GND),
+	.DDR_DQ26_OUT(DDR_DQ26_OUT),
+	.DDR_DQ26_OE(DDR_DQ26_OE),
+	.DDR_DQ25_IN(GND),
+	.DDR_DQ25_OUT(DDR_DQ25_OUT),
+	.DDR_DQ25_OE(DDR_DQ25_OE),
+	.DDR_DQ24_IN(GND),
+	.DDR_DQ24_OUT(DDR_DQ24_OUT),
+	.DDR_DQ24_OE(DDR_DQ24_OE),
+	.DDR_DQ23_IN(GND),
+	.DDR_DQ23_OUT(DDR_DQ23_OUT),
+	.DDR_DQ23_OE(DDR_DQ23_OE),
+	.DDR_DQ22_IN(GND),
+	.DDR_DQ22_OUT(DDR_DQ22_OUT),
+	.DDR_DQ22_OE(DDR_DQ22_OE),
+	.DDR_DQ21_IN(GND),
+	.DDR_DQ21_OUT(DDR_DQ21_OUT),
+	.DDR_DQ21_OE(DDR_DQ21_OE),
+	.DDR_DQ20_IN(GND),
+	.DDR_DQ20_OUT(DDR_DQ20_OUT),
+	.DDR_DQ20_OE(DDR_DQ20_OE),
+	.DDR_DQ19_IN(GND),
+	.DDR_DQ19_OUT(DDR_DQ19_OUT),
+	.DDR_DQ19_OE(DDR_DQ19_OE),
+	.DDR_DQ18_IN(GND),
+	.DDR_DQ18_OUT(DDR_DQ18_OUT),
+	.DDR_DQ18_OE(DDR_DQ18_OE),
+	.DDR_DQ17_IN(GND),
+	.DDR_DQ17_OUT(DDR_DQ17_OUT),
+	.DDR_DQ17_OE(DDR_DQ17_OE),
+	.DDR_DQ16_IN(GND),
+	.DDR_DQ16_OUT(DDR_DQ16_OUT),
+	.DDR_DQ16_OE(DDR_DQ16_OE),
+	.DDR_DQ15_IN(GND),
+	.DDR_DQ15_OUT(DDR_DQ15_OUT),
+	.DDR_DQ15_OE(DDR_DQ15_OE),
+	.DDR_DQ14_IN(GND),
+	.DDR_DQ14_OUT(DDR_DQ14_OUT),
+	.DDR_DQ14_OE(DDR_DQ14_OE),
+	.DDR_DQ13_IN(GND),
+	.DDR_DQ13_OUT(DDR_DQ13_OUT),
+	.DDR_DQ13_OE(DDR_DQ13_OE),
+	.DDR_DQ12_IN(GND),
+	.DDR_DQ12_OUT(DDR_DQ12_OUT),
+	.DDR_DQ12_OE(DDR_DQ12_OE),
+	.DDR_DQ11_IN(GND),
+	.DDR_DQ11_OUT(DDR_DQ11_OUT),
+	.DDR_DQ11_OE(DDR_DQ11_OE),
+	.DDR_DQ10_IN(GND),
+	.DDR_DQ10_OUT(DDR_DQ10_OUT),
+	.DDR_DQ10_OE(DDR_DQ10_OE),
+	.DDR_DQ9_IN(GND),
+	.DDR_DQ9_OUT(DDR_DQ9_OUT),
+	.DDR_DQ9_OE(DDR_DQ9_OE),
+	.DDR_DQ8_IN(GND),
+	.DDR_DQ8_OUT(DDR_DQ8_OUT),
+	.DDR_DQ8_OE(DDR_DQ8_OE),
+	.DDR_DQ7_IN(GND),
+	.DDR_DQ7_OUT(DDR_DQ7_OUT),
+	.DDR_DQ7_OE(DDR_DQ7_OE),
+	.DDR_DQ6_IN(GND),
+	.DDR_DQ6_OUT(DDR_DQ6_OUT),
+	.DDR_DQ6_OE(DDR_DQ6_OE),
+	.DDR_DQ5_IN(GND),
+	.DDR_DQ5_OUT(DDR_DQ5_OUT),
+	.DDR_DQ5_OE(DDR_DQ5_OE),
+	.DDR_DQ4_IN(GND),
+	.DDR_DQ4_OUT(DDR_DQ4_OUT),
+	.DDR_DQ4_OE(DDR_DQ4_OE),
+	.DDR_DQ3_IN(GND),
+	.DDR_DQ3_OUT(DDR_DQ3_OUT),
+	.DDR_DQ3_OE(DDR_DQ3_OE),
+	.DDR_DQ2_IN(GND),
+	.DDR_DQ2_OUT(DDR_DQ2_OUT),
+	.DDR_DQ2_OE(DDR_DQ2_OE),
+	.DDR_DQ1_IN(GND),
+	.DDR_DQ1_OUT(DDR_DQ1_OUT),
+	.DDR_DQ1_OE(DDR_DQ1_OE),
+	.DDR_DQ0_IN(GND),
+	.DDR_DQ0_OUT(DDR_DQ0_OUT),
+	.DDR_DQ0_OE(DDR_DQ0_OE),
+	.DDR_DM0_IN(VCC),
+	.DDR_DM0_OUT(DDR_DM0_OUT),
+	.DDR_DM0_OE(DDR_DM0_OE),
+	.DDR_DM1_IN(VCC),
+	.DDR_DM1_OUT(DDR_DM1_OUT),
+	.DDR_DM1_OE(DDR_DM1_OE),
+	.DDR_DM2_IN(VCC),
+	.DDR_DM2_OUT(DDR_DM2_OUT),
+	.DDR_DM2_OE(DDR_DM2_OE),
+	.DDR_DM3_IN(VCC),
+	.DDR_DM3_OUT(DDR_DM3_OUT),
+	.DDR_DM3_OE(DDR_DM3_OE),
+	.DDR_DM4_IN(VCC),
+	.DDR_DM4_OUT(DDR_DM4_OUT),
+	.DDR_DM4_OE(DDR_DM4_OE),
+	.REFCLK_0_PLL_NW(VCC),
+	.REFCLK_1_PLL_NW(VCC)
+);
+defparam I_MSS.MSS_CLK_DIV=1;
+defparam I_MSS.MSS_AHB_APB_CLK_DIV=4;
+defparam I_MSS.MSS_AXI_CLK_DIV=2;
+defparam I_MSS.MSS_CLK_FREQ=600.0;
+defparam I_MSS.MSS_DDR_CLK_FREQ=0.0;
+defparam I_MSS.PROGRAM_NAME="pfsoc_mss";
+defparam I_MSS.CORE_NAME="pfsoc_mss%2024.2";
+defparam I_MSS.DIE="MPFS095T";
+defparam I_MSS.PKG="FCSG325";
+defparam I_MSS.BANK2_VDDI="3.3";
+defparam I_MSS.BANK4_VDDI="3.3";
+defparam I_MSS.BANK5_VDDI="3.3";
+defparam I_MSS.REFCLK_IOSTD="LVDS25";
+defparam I_MSS.SGMII_IOSTD="LVDS33";
+defparam I_MSS.SPI0_CONTROL1_CFG_MODE=2'h0;
+defparam I_MSS.SPI1_CONTROL1_CFG_MODE=2'h0;
+defparam I_MSS.DDR_SEGS_SEG0_0_ADDRESS_OFFSET=15'h7F80;
+defparam I_MSS.DDR_SEGS_SEG0_1_ADDRESS_OFFSET=15'h0000;
+defparam I_MSS.DDR_SEGS_SEG1_2_ADDRESS_OFFSET=15'h7F70;
+defparam I_MSS.DDR_SEGS_SEG1_3_ADDRESS_OFFSET=15'h0000;
+defparam I_MSS.DDR_SEGS_SEG1_4_ADDRESS_OFFSET=15'h7F60;
+defparam I_MSS.DDR_SEGS_SEG1_5_ADDRESS_OFFSET=15'h0000;
+defparam I_MSS.DDR_SEGS_SEG1_6_ADDRESS_OFFSET=15'h0000;
+defparam I_MSS.DDR_DDRC_CFG_AXI_START_ADDRESS_AXI1_0=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_AXI_START_ADDRESS_AXI1_1=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_AXI_START_ADDRESS_AXI2_0=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_AXI_START_ADDRESS_AXI2_1=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_AXI_END_ADDRESS_AXI1_0=32'hFFFFFFFF;
+defparam I_MSS.DDR_DDRC_CFG_AXI_END_ADDRESS_AXI1_1=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_AXI_END_ADDRESS_AXI2_0=32'hFFFFFFFF;
+defparam I_MSS.DDR_DDRC_CFG_AXI_END_ADDRESS_AXI2_1=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_MEM_START_ADDRESS_AXI1_0=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_MEM_START_ADDRESS_AXI1_1=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_MEM_START_ADDRESS_AXI2_0=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_MEM_START_ADDRESS_AXI2_1=32'h00000000;
+defparam I_MSS.MSSIO_IOMUX0_CR_SPI0_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_SPI1_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_I2C0_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_I2C1_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_CAN0_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_CAN1_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_QSPI_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_MMUART0_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_MMUART1_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_MMUART2_FABRIC=1'b1;
+defparam I_MSS.MSSIO_IOMUX0_CR_MMUART3_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_MMUART4_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_MDIO0_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX0_CR_MDIO1_FABRIC=1'b0;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD0=4'hF;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD1=4'hF;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD2=4'hF;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD3=4'hF;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD4=4'hF;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD5=4'hF;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD6=4'hF;
+defparam I_MSS.MSSIO_IOMUX1_CR_PAD7=4'hF;
+defparam I_MSS.MSSIO_IOMUX2_CR_PAD8=4'hF;
+defparam I_MSS.MSSIO_IOMUX2_CR_PAD9=4'hF;
+defparam I_MSS.MSSIO_IOMUX2_CR_PAD10=4'hF;
+defparam I_MSS.MSSIO_IOMUX2_CR_PAD11=4'hF;
+defparam I_MSS.MSSIO_IOMUX2_CR_PAD12=4'hF;
+defparam I_MSS.MSSIO_IOMUX2_CR_PAD13=4'hF;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD14=4'hF;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD15=4'h5;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD16=4'h5;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD17=4'hF;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD18=4'hF;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD19=4'h5;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD20=4'h5;
+defparam I_MSS.MSSIO_IOMUX3_CR_PAD21=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD22=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD23=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD24=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD25=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD26=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD27=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD28=4'hF;
+defparam I_MSS.MSSIO_IOMUX4_CR_PAD29=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD30=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD31=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD32=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD33=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD34=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD35=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD36=4'hF;
+defparam I_MSS.MSSIO_IOMUX5_CR_PAD37=4'hF;
+defparam I_MSS.MSSIO_IOMUX6_CR_VLT_SEL=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_VLT_EN=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_VLT_CMD_DIR=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_VLT_DIR_0=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_VLT_DIR_1_3=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_SD_LED=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_SD_VOLT_0=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_SD_VOLT_1=1'b0;
+defparam I_MSS.MSSIO_IOMUX6_CR_SD_VOLT_2=1'b0;
+defparam I_MSS.MSSIO_MSSIO_BANK2_CFG_CR_BANK_PCODE=6'h07;
+defparam I_MSS.MSSIO_MSSIO_BANK2_CFG_CR_BANK_NCODE=6'h09;
+defparam I_MSS.MSSIO_MSSIO_BANK2_CFG_CR_VS=4'h8;
+defparam I_MSS.MSSIO_MSSIO_BANK4_CFG_CR_BANK_PCODE=6'h07;
+defparam I_MSS.MSSIO_MSSIO_BANK4_CFG_CR_BANK_NCODE=6'h09;
+defparam I_MSS.MSSIO_MSSIO_BANK4_CFG_CR_VS=4'h8;
+defparam I_MSS.SGMII_SGMII_MODE_REG_BC_VS=4'h8;
+defparam I_MSS.SGMII_SGMII_MODE_REG_PLL_EN=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_DLL_EN=1'b0;
+defparam I_MSS.SGMII_DYN_CNTL_REG_PLL_SOFT_RESET_PERIPH=1'b0;
+defparam I_MSS.SGMII_DYN_CNTL_REG_DLL_SOFT_RESET_PERIPH=1'b0;
+defparam I_MSS.SGMII_DYN_CNTL_REG_PVT_SOFT_RESET_PERIPH=1'b1;
+defparam I_MSS.SGMII_DYN_CNTL_REG_BC_SOFT_RESET_PERIPH=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_TX0_EN=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_RX0_EN=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_CH0_CDR_RESET_B=1'b1;
+defparam I_MSS.SGMII_DYN_CNTL_REG_LANE0_SOFT_RESET_PERIPH=1'b0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_TX0_WPU_P=1'b0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_TX0_WPD_P=1'b1;
+defparam I_MSS.SGMII_CH0_CNTL_REG_TX0_SLEW_P=2'h0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_TX0_DRV_P=4'h0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_TX0_ODT_P=4'h0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_TX0_ODT_STATIC_P=3'h0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_RX0_WPU_P=1'b0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_RX0_WPD_P=1'b1;
+defparam I_MSS.SGMII_CH0_CNTL_REG_RX0_IBUFMD_P=3'h7;
+defparam I_MSS.SGMII_CH0_CNTL_REG_RX0_ODT_P=4'h0;
+defparam I_MSS.SGMII_CH0_CNTL_REG_RX0_ODT_STATIC_P=3'h0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_TX1_EN=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_RX1_EN=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_CH1_CDR_RESET_B=1'b1;
+defparam I_MSS.SGMII_DYN_CNTL_REG_LANE1_SOFT_RESET_PERIPH=1'b0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_TX1_WPU_P=1'b0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_TX1_WPD_P=1'b1;
+defparam I_MSS.SGMII_CH1_CNTL_REG_TX1_SLEW_P=2'h0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_TX1_DRV_P=4'h0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_TX1_ODT_P=4'h0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_TX1_ODT_STATIC_P=3'h0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_RX1_WPU_P=1'b0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_RX1_WPD_P=1'b1;
+defparam I_MSS.SGMII_CH1_CNTL_REG_RX1_IBUFMD_P=3'h7;
+defparam I_MSS.SGMII_CH1_CNTL_REG_RX1_ODT_P=4'h0;
+defparam I_MSS.SGMII_CH1_CNTL_REG_RX1_ODT_STATIC_P=3'h0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_PVT_EN=1'b1;
+defparam I_MSS.SGMII_SGMII_MODE_REG_BC_VRGEN_EN=1'b1;
+defparam I_MSS.SGMII_RECAL_CNTL_REG_PVT_CALIB_START=1'b1;
+defparam I_MSS.SGMII_RECAL_CNTL_REG_PVT_CALIB_LOCK=1'b1;
+defparam I_MSS.SGMII_DYN_CNTL_REG_CLKMUX_SOFT_RESET_PERIPH=1'b0;
+defparam I_MSS.SGMII_CLK_CNTL_REG_REFCLK_EN_RXMODE_P=2'h3;
+defparam I_MSS.SGMII_CLK_CNTL_REG_REFCLK_EN_RXMODE_N=2'h3;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_RXMODE_P=2'h3;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_RXMODE_N=2'h3;
+defparam I_MSS.SGMII_SGMII_MODE_REG_REFCLK_EN_UDRIVE_P=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_REFCLK_EN_UDRIVE_N=1'b0;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_UDRIVE_P=1'b0;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_UDRIVE_N=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_REFCLK_EN_RDIFF=1'b1;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_RDIFF=1'b1;
+defparam I_MSS.SGMII_CLK_CNTL_REG_REFCLK_EN_TERM_P=2'h0;
+defparam I_MSS.SGMII_CLK_CNTL_REG_REFCLK_EN_TERM_N=2'h0;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_TERM_P=2'h0;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_TERM_N=2'h0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_REFCLK_EN_INS_HYST_P=1'b0;
+defparam I_MSS.SGMII_SGMII_MODE_REG_REFCLK_EN_INS_HYST_N=1'b0;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_INS_HYST_P=1'b0;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_EN_INS_HYST_N=1'b0;
+defparam I_MSS.SGMII_CLK_CNTL_REG_REFCLK_CLKBUF_EN_PULLUP=1'b0;
+defparam I_MSS.CLK_SGMII_CFM_CLK_XCVR_CLKBUF_EN_PULLUP=1'b0;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_0_1_CR_IO_CFG_0=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_0_1_CR_IO_CFG_1=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_2_3_CR_IO_CFG_2=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_2_3_CR_IO_CFG_3=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_4_5_CR_IO_CFG_4=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_4_5_CR_IO_CFG_5=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_6_7_CR_IO_CFG_6=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_6_7_CR_IO_CFG_7=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_8_9_CR_IO_CFG_8=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_8_9_CR_IO_CFG_9=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_10_11_CR_IO_CFG_10=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_10_11_CR_IO_CFG_11=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_12_13_CR_IO_CFG_12=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK4_IO_CFG_12_13_CR_IO_CFG_13=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_0_1_CR_IO_CFG_0=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_0_1_CR_IO_CFG_1=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_2_3_CR_IO_CFG_2=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_2_3_CR_IO_CFG_3=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_4_5_CR_IO_CFG_4=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_4_5_CR_IO_CFG_5=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_6_7_CR_IO_CFG_6=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_6_7_CR_IO_CFG_7=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_8_9_CR_IO_CFG_8=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_8_9_CR_IO_CFG_9=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_10_11_CR_IO_CFG_10=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_10_11_CR_IO_CFG_11=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_12_13_CR_IO_CFG_12=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_12_13_CR_IO_CFG_13=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_14_15_CR_IO_CFG_14=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_14_15_CR_IO_CFG_15=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_16_17_CR_IO_CFG_16=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_16_17_CR_IO_CFG_17=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_18_19_CR_IO_CFG_18=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_18_19_CR_IO_CFG_19=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_20_21_CR_IO_CFG_20=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_20_21_CR_IO_CFG_21=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_22_23_CR_IO_CFG_22=16'h0829;
+defparam I_MSS.MSSIO_MSSIO_BANK2_IO_CFG_22_23_CR_IO_CFG_23=16'h0829;
+defparam I_MSS.GENERAL_GPIO_CR_GPIO0_SOFT_RESET_SELECT=2'h3;
+defparam I_MSS.GENERAL_GPIO_CR_GPIO1_SOFT_RESET_SELECT=3'h7;
+defparam I_MSS.GENERAL_GPIO_CR_GPIO2_SOFT_RESET_SELECT=4'hF;
+defparam I_MSS.GENERAL_CRYPTO_CR_INFO_MSS_MODE=2'h0;
+defparam I_MSS.DDR_DDRC_CFG_CHIPADDR_MAP_CFG_CHIPADDR_MAP=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_BANKADDR_MAP_0_CFG_BANKADDR_MAP_0=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ROWADDR_MAP_0_CFG_ROWADDR_MAP_0=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ROWADDR_MAP_1_CFG_ROWADDR_MAP_1=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ROWADDR_MAP_2_CFG_ROWADDR_MAP_2=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ROWADDR_MAP_3_CFG_ROWADDR_MAP_3=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_COLADDR_MAP_0_CFG_COLADDR_MAP_0=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_COLADDR_MAP_1_CFG_COLADDR_MAP_1=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_COLADDR_MAP_2_CFG_COLADDR_MAP_2=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_MEM_COLBITS_CFG_MEM_COLBITS=32'h0000000A;
+defparam I_MSS.DDR_DDRC_CFG_MEM_ROWBITS_CFG_MEM_ROWBITS=32'h0000000E;
+defparam I_MSS.DDR_DDRC_CFG_MEM_BANKBITS_CFG_MEM_BANKBITS=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_CL_CFG_CL=32'h0000000C;
+defparam I_MSS.DDR_DDRC_CFG_CWL_CFG_CWL=32'h0000000A;
+defparam I_MSS.DDR_DDRC_CFG_NUM_RANKS_CFG_NUM_RANKS=32'h00000002;
+defparam I_MSS.DDR_DDRC_CFG_ZQINIT_CAL_DURATION_CFG_ZQINIT_CAL_DURATION=32'h000002AB;
+defparam I_MSS.DDR_DDRC_CFG_ZQ_CAL_L_DURATION_CFG_ZQ_CAL_L_DURATION=32'h00000156;
+defparam I_MSS.DDR_DDRC_CFG_ZQ_CAL_S_DURATION_CFG_ZQ_CAL_S_DURATION=32'h00000056;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS0_CFG_ODT_RD_MAP_CS0=32'h00000002;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS1_CFG_ODT_RD_MAP_CS1=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS0_CFG_ODT_WR_MAP_CS0=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS1_CFG_ODT_WR_MAP_CS1=32'h00000002;
+defparam I_MSS.DDR_DDRC_CFG_RAS_CFG_RAS=32'h00000026;
+defparam I_MSS.DDR_DDRC_CFG_RCD_CFG_RCD=32'h0000000C;
+defparam I_MSS.DDR_DDRC_CFG_RRD_CFG_RRD=32'h00000007;
+defparam I_MSS.DDR_DDRC_CFG_RP_CFG_RP=32'h0000000C;
+defparam I_MSS.DDR_DDRC_CFG_RC_CFG_RC=32'h00000032;
+defparam I_MSS.DDR_DDRC_CFG_FAW_CFG_FAW=32'h0000001B;
+defparam I_MSS.DDR_DDRC_CFG_RFC_CFG_RFC=32'h00000076;
+defparam I_MSS.DDR_DDRC_CFG_RTP_CFG_RTP=32'h00000008;
+defparam I_MSS.DDR_DDRC_CFG_WR_CFG_WR=32'h00000010;
+defparam I_MSS.DDR_DDRC_CFG_REF_PER_CFG_REF_PER=32'h0000207C;
+defparam I_MSS.DDR_DDRC_CFG_STARTUP_DELAY_CFG_STARTUP_DELAY=32'h000000C8;
+defparam I_MSS.DDR_DDRC_CFG_ZQ_CAL_PER_CFG_ZQ_CAL_PER=32'h00003F40;
+defparam I_MSS.DDR_DDRC_CFG_WTR_CFG_WTR=32'h00000008;
+defparam I_MSS.DDR_DDRC_CFG_MOD_CFG_MOD=32'h00000010;
+defparam I_MSS.DDR_DDRC_CFG_XS_CFG_XS=32'h00000080;
+defparam I_MSS.DDR_DDRC_CFG_XPR_CFG_XPR=32'h00000080;
+defparam I_MSS.DDR_DDRC_CFG_MANUAL_ADDRESS_MAP_CFG_MANUAL_ADDRESS_MAP=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_LOOKAHEAD_PCH_CFG_LOOKAHEAD_PCH=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_LOOKAHEAD_ACT_CFG_LOOKAHEAD_ACT=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_AUTO_REF_EN_CFG_AUTO_REF_EN=32'h00000001;
+defparam I_MSS.DDR_DDRC_PHY_PC_RANK_PHY_PC_RANK=32'h00000000;
+defparam I_MSS.DDR_DDRC_PHY_RANKS_TO_TRAIN_PHY_RANKS_TO_TRAIN=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_RMW_EN_CFG_RMW_EN=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_ECC_CORRECTION_EN_CFG_ECC_CORRECTION_EN=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_ONLY_SRANK_CMDS_CFG_ONLY_SRANK_CMDS=32'h00000000;
+defparam I_MSS.DDR_DDRC_INIT_RDIMM_COMPLETE_INIT_RDIMM_COMPLETE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_DM_EN_CFG_DM_EN=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_AL_MODE_CFG_AL_MODE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_BL_MODE_CFG_BL_MODE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RTT_WR_CFG_RTT_WR=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_SRT_CFG_SRT=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ADDR_MIRROR_CFG_ADDR_MIRROR=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ZQ_CAL_TYPE_CFG_ZQ_CAL_TYPE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_REGDIMM_CFG_REGDIMM=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_PASR_CFG_PASR=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_BT_CFG_BT=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_DS_CFG_DS=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RTT_CFG_RTT=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_BANKADDR_MAP_1_CFG_BANKADDR_MAP_1=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_NIBBLE_DEVICES_CFG_NIBBLE_DEVICES=32'h00000000;
+defparam I_MSS.DDR_DDRC_CTRLR_SOFT_RESET_N_CTRLR_SOFT_RESET_N=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_READ_TO_WRITE_CFG_READ_TO_WRITE=32'h00000002;
+defparam I_MSS.DDR_DDRC_CFG_WRITE_TO_WRITE_CFG_WRITE_TO_WRITE=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_READ_TO_READ_CFG_READ_TO_READ=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_WRITE_TO_READ_CFG_WRITE_TO_READ=32'h00000008;
+defparam I_MSS.DDR_DDRC_CFG_READ_TO_WRITE_ODT_CFG_READ_TO_WRITE_ODT=32'h00000002;
+defparam I_MSS.DDR_DDRC_CFG_WRITE_TO_WRITE_ODT_CFG_WRITE_TO_WRITE_ODT=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_READ_TO_READ_ODT_CFG_READ_TO_READ_ODT=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_WRITE_TO_READ_ODT_CFG_WRITE_TO_READ_ODT=32'h00000002;
+defparam I_MSS.DDR_DDRC_CFG_MIN_READ_IDLE_CFG_MIN_READ_IDLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_QOFF_CFG_QOFF=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_DLL_DISABLE_CFG_DLL_DISABLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS2_CFG_ODT_RD_MAP_CS2=32'h00000008;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS3_CFG_ODT_RD_MAP_CS3=32'h00000004;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS4_CFG_ODT_RD_MAP_CS4=32'h00000020;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS5_CFG_ODT_RD_MAP_CS5=32'h00000010;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS6_CFG_ODT_RD_MAP_CS6=32'h00000080;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_MAP_CS7_CFG_ODT_RD_MAP_CS7=32'h00000040;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS2_CFG_ODT_WR_MAP_CS2=32'h00000004;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS3_CFG_ODT_WR_MAP_CS3=32'h00000008;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS4_CFG_ODT_WR_MAP_CS4=32'h00000010;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS5_CFG_ODT_WR_MAP_CS5=32'h00000020;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS6_CFG_ODT_WR_MAP_CS6=32'h00000040;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_MAP_CS7_CFG_ODT_WR_MAP_CS7=32'h00000080;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_TURN_ON_CFG_ODT_RD_TURN_ON=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_TURN_ON_CFG_ODT_WR_TURN_ON=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODT_RD_TURN_OFF_CFG_ODT_RD_TURN_OFF=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODT_WR_TURN_OFF_CFG_ODT_WR_TURN_OFF=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_EMR3_CFG_EMR3=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_TWO_T_CFG_TWO_T=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_TWO_T_SEL_CYCLE_CFG_TWO_T_SEL_CYCLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_TDQS_CFG_TDQS=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_AUTO_SR_CFG_AUTO_SR=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_AUTO_ZQ_CAL_EN_CFG_AUTO_ZQ_CAL_EN=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_MEMORY_TYPE_CFG_MEMORY_TYPE=32'h00000008;
+defparam I_MSS.DDR_DDRC_CFG_QUAD_RANK_CFG_QUAD_RANK=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_EARLY_RANK_TO_WR_START_CFG_EARLY_RANK_TO_WR_START=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_EARLY_RANK_TO_RD_START_CFG_EARLY_RANK_TO_RD_START=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_CAL_READ_PERIOD_CFG_CAL_READ_PERIOD=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_NUM_CAL_READS_CFG_NUM_CAL_READS=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_CTRLR_INIT_DISABLE_CFG_CTRLR_INIT_DISABLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RDIMM_LAT_CFG_RDIMM_LAT=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_CTRLUPD_TRIG_CFG_CTRLUPD_TRIG=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_CTRLUPD_START_DELAY_CFG_CTRLUPD_START_DELAY=32'h00000016;
+defparam I_MSS.DDR_DDRC_CFG_DFI_T_CTRLUPD_MAX_CFG_DFI_T_CTRLUPD_MAX=32'h000000C8;
+defparam I_MSS.DDR_DDRC_CFG_DFI_T_RDDATA_EN_CFG_DFI_T_RDDATA_EN=32'h00000011;
+defparam I_MSS.DDR_DDRC_CFG_DFI_T_PHY_WRLAT_CFG_DFI_T_PHY_WRLAT=32'h00000005;
+defparam I_MSS.DDR_DDRC_PHY_DFI_INIT_START_PHY_DFI_INIT_START=32'h00000000;
+defparam I_MSS.DDR_DDRC_PHY_RESET_CONTROL_PHY_RESET_CONTROL=32'h0000800D;
+defparam I_MSS.DDR_DDRC_PHY_GATE_TRAIN_DELAY_PHY_GATE_TRAIN_DELAY=32'h0000001E;
+defparam I_MSS.DDR_DDRC_PHY_EYE_TRAIN_DELAY_PHY_EYE_TRAIN_DELAY=32'h00000028;
+defparam I_MSS.DDR_DDRC_PHY_TRAIN_STEP_ENABLE_PHY_TRAIN_STEP_ENABLE=32'h00000018;
+defparam I_MSS.DDR_DDRC_PHY_INDPNDT_TRAINING_PHY_INDPNDT_TRAINING=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_DQ_WIDTH_CFG_DQ_WIDTH=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_CA_PARITY_ERR_STATUS_CFG_CA_PARITY_ERR_STATUS=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_PARITY_RDIMM_DELAY_CFG_PARITY_RDIMM_DELAY=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_DFI_T_PHY_RDLAT_CFG_DFI_T_PHY_RDLAT=32'h00000006;
+defparam I_MSS.DDR_DDRC_CFG_DATA_MASK_CFG_DATA_MASK=32'h00000004;
+defparam I_MSS.DDR_MODEL_DATA_LANES_USED_DATA_LANES=3'h4;
+defparam I_MSS.DDR_DDRC_CFG_CCD_S_CFG_CCD_S=32'h00000005;
+defparam I_MSS.DDR_DDRC_CFG_CCD_L_CFG_CCD_L=32'h00000006;
+defparam I_MSS.DDR_DDRC_CFG_RRD_S_CFG_RRD_S=32'h00000004;
+defparam I_MSS.DDR_DDRC_CFG_RRD_L_CFG_RRD_L=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_WTR_S_CFG_WTR_S=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_WTR_L_CFG_WTR_L=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_WTR_S_CRC_DM_CFG_WTR_S_CRC_DM=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_WTR_L_CRC_DM_CFG_WTR_L_CRC_DM=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_WR_CRC_DM_CFG_WR_CRC_DM=32'h00000006;
+defparam I_MSS.DDR_DDRC_CFG_VREFDQ_TRN_VALUE_CFG_VREFDQ_TRN_VALUE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RFC1_CFG_RFC1=32'h00000036;
+defparam I_MSS.DDR_DDRC_CFG_RFC2_CFG_RFC2=32'h00000036;
+defparam I_MSS.DDR_DDRC_CFG_RFC4_CFG_RFC4=32'h00000036;
+defparam I_MSS.DDR_DDRC_CFG_FINE_GRAN_REF_MODE_CFG_FINE_GRAN_REF_MODE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RD_PREAMBLE_CFG_RD_PREAMBLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_SR_ABORT_CFG_SR_ABORT=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_INT_VREF_MON_CFG_INT_VREF_MON=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_TEMP_CTRL_REF_MODE_CFG_TEMP_CTRL_REF_MODE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_TEMP_CTRL_REF_RANGE_CFG_TEMP_CTRL_REF_RANGE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RTT_PARK_CFG_RTT_PARK=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODT_INBUF_4_PD_CFG_ODT_INBUF_4_PD=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_CA_PARITY_LATENCY_CFG_CA_PARITY_LATENCY=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_VREFDQ_TRN_ENABLE_CFG_VREFDQ_TRN_ENABLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_VREFDQ_TRN_RANGE_CFG_VREFDQ_TRN_RANGE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_LP_ASR_CFG_LP_ASR=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_WR_PREAMBLE_CFG_WR_PREAMBLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RFC_DLR1_CFG_RFC_DLR1=32'h00000048;
+defparam I_MSS.DDR_DDRC_CFG_RFC_DLR2_CFG_RFC_DLR2=32'h0000002C;
+defparam I_MSS.DDR_DDRC_CFG_RFC_DLR4_CFG_RFC_DLR4=32'h00000020;
+defparam I_MSS.DDR_DDRC_CFG_RRD_DLR_CFG_RRD_DLR=32'h00000004;
+defparam I_MSS.DDR_DDRC_CFG_FAW_DLR_CFG_FAW_DLR=32'h00000010;
+defparam I_MSS.DDR_DDRC_CFG_BG_INTERLEAVE_CFG_BG_INTERLEAVE=32'h00000001;
+defparam I_MSS.DDR_DDRC_CFG_MRR_CFG_MRR=32'h00000002;
+defparam I_MSS.DDR_DDRC_CFG_MRW_CFG_MRW=32'h00000010;
+defparam I_MSS.DDR_DDRC_CFG_XP_CFG_XP=32'h00000003;
+defparam I_MSS.DDR_DDRC_CFG_XSR_CFG_XSR=32'h00000024;
+defparam I_MSS.DDR_DDRC_CFG_INIT_DURATION_CFG_INIT_DURATION=32'h000029B0;
+defparam I_MSS.DDR_DDRC_CFG_ZQ_CAL_R_DURATION_CFG_ZQ_CAL_R_DURATION=32'h0000000B;
+defparam I_MSS.DDR_DDRC_CFG_ODT_POWERDOWN_CFG_ODT_POWERDOWN=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_WL_CFG_WL=32'h00000009;
+defparam I_MSS.DDR_DDRC_CFG_RL_CFG_RL=32'h0000000C;
+defparam I_MSS.DDR_DDRC_CFG_BL_CFG_BL=32'h00000000;
+defparam I_MSS.DDR_OPTIONS_TIP_CFG_PARAMS_ADDCMD_OFFSET=3'h0;
+defparam I_MSS.DDR_DDRC_CFG_ZQLATCH_DURATION_CFG_ZQLATCH_DURATION=32'h00000030;
+defparam I_MSS.DDR_DDRC_CFG_ZQ_CAL_DURATION_CFG_ZQ_CAL_DURATION=32'h00000640;
+defparam I_MSS.DDR_DDRC_CFG_MRRI_CFG_MRRI=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_WR_POSTAMBLE_CFG_WR_POSTAMBLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_SOC_ODT_CFG_SOC_ODT=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODTE_CK_CFG_ODTE_CK=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODTE_CS_CFG_ODTE_CS=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_ODTD_CA_CFG_ODTD_CA=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RD_PREAMB_TOGGLE_CFG_RD_PREAMB_TOGGLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_RD_POSTAMBLE_CFG_RD_POSTAMBLE=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_PU_CAL_CFG_PU_CAL=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_DQ_ODT_CFG_DQ_ODT=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_CA_ODT_CFG_CA_ODT=32'h00000000;
+defparam I_MSS.DDR_DDRC_CFG_MRD_CFG_MRD=32'h00000010;
+defparam I_MSS.DDR_DDRC_CFG_LPDDR4_FSP_OP_CFG_LPDDR4_FSP_OP=32'h00000000;
+defparam I_MSS.CLK_MSS_SYS_CLOCK_CONFIG_CR_DIVIDER_CPU=2'h0;
+defparam I_MSS.CLK_MSS_SYS_CLOCK_CONFIG_CR_DIVIDER_AXI=2'h1;
+defparam I_MSS.CLK_MSS_SYS_CLOCK_CONFIG_CR_DIVIDER_APB_AHB=2'h2;
+defparam I_MSS.CLK_MSS_CFM_PLL_CKMUX_PLL1_RFCLK0_SEL=2'h1;
+defparam I_MSS.CLK_MSS_CFM_PLL_CKMUX_PLL1_RFCLK1_SEL=2'h1;
+defparam I_MSS.CLK_MSS_CFM_PLL_CKMUX_PLL0_RFCLK0_SEL=2'h1;
+defparam I_MSS.CLK_MSS_CFM_PLL_CKMUX_PLL0_RFCLK1_SEL=2'h1;
+defparam I_MSS.CLK_MSS_CFM_PLL_CKMUX_CLK_IN_MAC_TSU_SEL=2'h1;
+defparam I_MSS.SGMII_CLK_CNTL_REG_CLKMUX_PLL0_RFCLK0_SEL=2'h1;
+defparam I_MSS.SGMII_CLK_CNTL_REG_CLKMUX_PLL0_RFCLK1_SEL=2'h1;
+defparam I_MSS.CLK_MSS_CFM_MSSCLKMUX_MSSCLK_MUX_SEL=2'h3;
+defparam I_MSS.CLK_MSS_CFM_MSSCLKMUX_CLK_STANDBY_SEL=1'b0;
+defparam I_MSS.CLK_MSS_CFM_BCLKMUX_BCLK0_SEL=5'h08;
+defparam I_MSS.CLK_MSS_CFM_BCLKMUX_BCLK1_SEL=5'h10;
+defparam I_MSS.CLK_MSS_CFM_BCLKMUX_BCLK2_SEL=5'h00;
+defparam I_MSS.CLK_MSS_CFM_BCLKMUX_BCLK3_SEL=5'h00;
+defparam I_MSS.CLK_MSS_CFM_BCLKMUX_BCLK4_SEL=5'h00;
+defparam I_MSS.CLK_MSS_CFM_BCLKMUX_BCLK5_SEL=5'h00;
+defparam I_MSS.CLK_MSS_PLL_PLL_CTRL_REG_RFCLK_SEL=1'b0;
+defparam I_MSS.CLK_SGMII_PLL_PLL_CTRL_REG_RFCLK_SEL=1'b0;
+defparam I_MSS.CLK_DDR_PLL_PLL_CTRL_REG_RFCLK_SEL=1'b0;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_DDRMODE=3'h7;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_POWER_DOWN=1'b1;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_CRC=1'b0;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_ECC=1'b1;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_BUS_WIDTH=3'h1;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_DMI_DBI=1'b1;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_RANK=1'b1;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_DQ_DRIVE=2'h0;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_DQS_DRIVE=2'h0;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_ADD_CMD_DRIVE=2'h0;
+defparam I_MSS.DDR_MODEL_DDRPHY_MODE_CLOCK_OUT_DRIVE=2'h0;
+defparam I_MSS.DDR_IOBANK_RPC_ODT_DQ_RPC_ODT_DQ=32'h00000004;
+defparam I_MSS.DDR_IOBANK_RPC_ODT_DQS_RPC_ODT_DQS=32'h00000004;
+defparam I_MSS.DDR_IOBANK_DPC_BITS_DPC_VRGEN_V=6'h1E;
+defparam I_MSS.DDR_IOBANK_DPC_BITS_DPC_VRGEN_H=6'h3C;
+defparam I_MSS.DDR_IOBANK_DPC_BITS_DPC_VRGEN_EN_V=1'b1;
+defparam I_MSS.DDR_IOBANK_DPC_BITS_DPC_VRGEN_EN_H=1'b1;
+defparam I_MSS.DDR_IOBANK_DPC_BITS_DPC_MOVE_EN_V=1'b0;
+defparam I_MSS.DDR_IOBANK_DPC_BITS_DPC_MOVE_EN_H=1'b0;
+defparam I_MSS.DDR_IOBANK_DPC_BITS_DPC_VS=4'h5;
+defparam I_MSS.DDR_IOBANK_RPC_ODT_STATIC_DQ_RPC_ODT_STATIC_DQ=32'h00000007;
+defparam I_MSS.DDR_IOBANK_RPC_ODT_STATIC_DQS_RPC_ODT_STATIC_DQS=32'h00000007;
+defparam I_MSS.DDR_IOBANK_RPC_ODT_STATIC_ADDCMD_RPC_ODT_STATIC_ADDCMD=32'h00000007;
+defparam I_MSS.DDR_IOBANK_RPC_ODT_STATIC_CLKP_RPC_ODT_STATIC_CLKP=32'h00000007;
+defparam I_MSS.DDR_IOBANK_RPC_ODT_STATIC_CLKN_RPC_ODT_STATIC_CLKN=32'h00000007;
+defparam I_MSS.DDR_IOBANK_RPC_IBUFMD_ADDCMD_RPC_IBUFMD_ADDCMD=32'h00000003;
+defparam I_MSS.DDR_IOBANK_RPC_IBUFMD_CLK_RPC_IBUFMD_CLK=32'h00000004;
+defparam I_MSS.DDR_IOBANK_RPC_IBUFMD_DQ_RPC_IBUFMD_DQ=32'h00000003;
+defparam I_MSS.DDR_IOBANK_RPC_IBUFMD_DQS_RPC_IBUFMD_DQS=32'h00000004;
+defparam I_MSS.DDR_IOBANK_RPC_SPARE0_DQ_RPC_SPARE0_DQ=32'h00000000;
+defparam I_MSS.SGMII_SPARE_CNTL_REG_SPARE=32'h00000000;
+defparam I_MSS.TRACE_CR_ULTRASOC_FABRIC=1'b0;
+defparam I_MSS.MSS_IO_LOCKDOWN_CR_MSSIO_B2_LOCKDN_EN=1'b0;
+defparam I_MSS.MSS_IO_LOCKDOWN_CR_MSSIO_B4_LOCKDN_EN=1'b0;
+defparam I_MSS.MSS_IO_LOCKDOWN_CR_SGMII_IO_LOCKDN_EN=1'b0;
+defparam I_MSS.MSS_IO_LOCKDOWN_CR_DDR_IO_LOCKDN_EN=1'b0;
+defparam I_MSS.DLL0_CTRL0_PHASE_P=2'h3;
+defparam I_MSS.DLL0_CTRL0_PHASE_S=2'h3;
+defparam I_MSS.DLL0_CTRL0_SEL_P=2'h0;
+defparam I_MSS.DLL0_CTRL0_SEL_S=2'h0;
+defparam I_MSS.DLL0_CTRL0_REF_SEL=1'b0;
+defparam I_MSS.DLL0_CTRL0_FB_SEL=1'b0;
+defparam I_MSS.DLL0_CTRL0_DIV_SEL=1'b0;
+defparam I_MSS.DLL0_CTRL0_ALU_UPD=2'h0;
+defparam I_MSS.DLL0_CTRL0_LOCK_FRC=1'b0;
+defparam I_MSS.DLL0_CTRL0_LOCK_FLT=2'h1;
+defparam I_MSS.DLL0_CTRL0_LOCK_HIGH=4'h8;
+defparam I_MSS.DLL0_CTRL0_LOCK_LOW=4'h8;
+defparam I_MSS.DLL0_CTRL1_SET_ALU=8'h00;
+defparam I_MSS.DLL0_CTRL1_ADJ_DEL4=7'h00;
+defparam I_MSS.DLL0_CTRL1_TEST_S=1'b0;
+defparam I_MSS.DLL0_CTRL1_TEST_RING=1'b0;
+defparam I_MSS.DLL0_CTRL1_INIT_CODE=6'h00;
+defparam I_MSS.DLL0_CTRL1_RELOCK_FAST=1'b0;
+defparam I_MSS.DLL0_STAT0_RESET=1'b0;
+defparam I_MSS.DLL0_STAT0_BYPASS=1'b0;
+defparam I_MSS.DLL0_STAT0_PHASE_MOVE_CLK=1'b1;
+defparam I_MSS.DLL1_CTRL0_PHASE_P=2'h3;
+defparam I_MSS.DLL1_CTRL0_PHASE_S=2'h3;
+defparam I_MSS.DLL1_CTRL0_SEL_P=2'h0;
+defparam I_MSS.DLL1_CTRL0_SEL_S=2'h0;
+defparam I_MSS.DLL1_CTRL0_REF_SEL=1'b0;
+defparam I_MSS.DLL1_CTRL0_FB_SEL=1'b0;
+defparam I_MSS.DLL1_CTRL0_DIV_SEL=1'b0;
+defparam I_MSS.DLL1_CTRL0_ALU_UPD=2'h0;
+defparam I_MSS.DLL1_CTRL0_LOCK_FRC=1'b0;
+defparam I_MSS.DLL1_CTRL0_LOCK_FLT=2'h1;
+defparam I_MSS.DLL1_CTRL0_LOCK_HIGH=4'h8;
+defparam I_MSS.DLL1_CTRL0_LOCK_LOW=4'h8;
+defparam I_MSS.DLL1_CTRL1_SET_ALU=8'h00;
+defparam I_MSS.DLL1_CTRL1_ADJ_DEL4=7'h00;
+defparam I_MSS.DLL1_CTRL1_TEST_S=1'b0;
+defparam I_MSS.DLL1_CTRL1_TEST_RING=1'b0;
+defparam I_MSS.DLL1_CTRL1_INIT_CODE=6'h00;
+defparam I_MSS.DLL1_CTRL1_RELOCK_FAST=1'b0;
+defparam I_MSS.DLL1_STAT0_RESET=1'b0;
+defparam I_MSS.DLL1_STAT0_BYPASS=1'b0;
+defparam I_MSS.DLL1_STAT0_PHASE_MOVE_CLK=1'b1;
+defparam I_MSS.DLL2_CTRL0_PHASE_P=2'h3;
+defparam I_MSS.DLL2_CTRL0_PHASE_S=2'h3;
+defparam I_MSS.DLL2_CTRL0_SEL_P=2'h0;
+defparam I_MSS.DLL2_CTRL0_SEL_S=2'h0;
+defparam I_MSS.DLL2_CTRL0_REF_SEL=1'b0;
+defparam I_MSS.DLL2_CTRL0_FB_SEL=1'b0;
+defparam I_MSS.DLL2_CTRL0_DIV_SEL=1'b0;
+defparam I_MSS.DLL2_CTRL0_ALU_UPD=2'h0;
+defparam I_MSS.DLL2_CTRL0_LOCK_FRC=1'b0;
+defparam I_MSS.DLL2_CTRL0_LOCK_FLT=2'h1;
+defparam I_MSS.DLL2_CTRL0_LOCK_HIGH=4'h8;
+defparam I_MSS.DLL2_CTRL0_LOCK_LOW=4'h8;
+defparam I_MSS.DLL2_CTRL1_SET_ALU=8'h00;
+defparam I_MSS.DLL2_CTRL1_ADJ_DEL4=7'h00;
+defparam I_MSS.DLL2_CTRL1_TEST_S=1'b0;
+defparam I_MSS.DLL2_CTRL1_TEST_RING=1'b0;
+defparam I_MSS.DLL2_CTRL1_INIT_CODE=6'h00;
+defparam I_MSS.DLL2_CTRL1_RELOCK_FAST=1'b0;
+defparam I_MSS.DLL2_STAT0_RESET=1'b0;
+defparam I_MSS.DLL2_STAT0_BYPASS=1'b0;
+defparam I_MSS.DLL2_STAT0_PHASE_MOVE_CLK=1'b1;
+defparam I_MSS.DLL3_CTRL0_PHASE_P=2'h3;
+defparam I_MSS.DLL3_CTRL0_PHASE_S=2'h3;
+defparam I_MSS.DLL3_CTRL0_SEL_P=2'h0;
+defparam I_MSS.DLL3_CTRL0_SEL_S=2'h0;
+defparam I_MSS.DLL3_CTRL0_REF_SEL=1'b0;
+defparam I_MSS.DLL3_CTRL0_FB_SEL=1'b0;
+defparam I_MSS.DLL3_CTRL0_DIV_SEL=1'b0;
+defparam I_MSS.DLL3_CTRL0_ALU_UPD=2'h0;
+defparam I_MSS.DLL3_CTRL0_LOCK_FRC=1'b0;
+defparam I_MSS.DLL3_CTRL0_LOCK_FLT=2'h1;
+defparam I_MSS.DLL3_CTRL0_LOCK_HIGH=4'h8;
+defparam I_MSS.DLL3_CTRL0_LOCK_LOW=4'h8;
+defparam I_MSS.DLL3_CTRL1_SET_ALU=8'h00;
+defparam I_MSS.DLL3_CTRL1_ADJ_DEL4=7'h00;
+defparam I_MSS.DLL3_CTRL1_TEST_S=1'b0;
+defparam I_MSS.DLL3_CTRL1_TEST_RING=1'b0;
+defparam I_MSS.DLL3_CTRL1_INIT_CODE=6'h00;
+defparam I_MSS.DLL3_CTRL1_RELOCK_FAST=1'b0;
+defparam I_MSS.DLL3_STAT0_RESET=1'b0;
+defparam I_MSS.DLL3_STAT0_BYPASS=1'b0;
+defparam I_MSS.DLL3_STAT0_PHASE_MOVE_CLK=1'b1;
+defparam I_MSS.CRYPTO_SOFT_RESET_PERIPH=1'b1;
+defparam I_MSS.CRYPTO_DLL_CTRL0_PHASE_P=2'h3;
+defparam I_MSS.CRYPTO_DLL_CTRL0_PHASE_S=2'h3;
+defparam I_MSS.CRYPTO_DLL_CTRL0_SEL_P=2'h0;
+defparam I_MSS.CRYPTO_DLL_CTRL0_SEL_S=2'h0;
+defparam I_MSS.CRYPTO_DLL_CTRL0_REF_SEL=1'b0;
+defparam I_MSS.CRYPTO_DLL_CTRL0_FB_SEL=1'b0;
+defparam I_MSS.CRYPTO_DLL_CTRL0_DIV_SEL=1'b0;
+defparam I_MSS.CRYPTO_DLL_CTRL0_ALU_UPD=2'h0;
+defparam I_MSS.CRYPTO_DLL_CTRL0_LOCK_FRC=1'b0;
+defparam I_MSS.CRYPTO_DLL_CTRL0_LOCK_FLT=2'h1;
+defparam I_MSS.CRYPTO_DLL_CTRL0_LOCK_HIGH=4'h8;
+defparam I_MSS.CRYPTO_DLL_CTRL0_LOCK_LOW=4'h8;
+defparam I_MSS.CRYPTO_DLL_CTRL1_SET_ALU=8'h00;
+defparam I_MSS.CRYPTO_DLL_CTRL1_ADJ_DEL4=7'h00;
+defparam I_MSS.CRYPTO_DLL_CTRL1_TEST_S=1'b0;
+defparam I_MSS.CRYPTO_DLL_CTRL1_TEST_RING=1'b0;
+defparam I_MSS.CRYPTO_DLL_CTRL1_INIT_CODE=6'h00;
+defparam I_MSS.CRYPTO_DLL_CTRL1_RELOCK_FAST=1'b0;
+defparam I_MSS.CRYPTO_DLL_STAT0_RESET=1'b0;
+defparam I_MSS.CRYPTO_DLL_STAT0_BYPASS=1'b0;
+defparam I_MSS.CRYPTO_DLL_STAT0_PHASE_MOVE_CLK=1'b1;
+defparam I_MSS.CRYPTO_CONTROL_USER_SCB_CONTROL=1'b0;
+defparam I_MSS.CRYPTO_CONTROL_USER_RESET=1'b0;
+defparam I_MSS.CRYPTO_CONTROL_USER_CLOCK_ENABLE=1'b1;
+defparam I_MSS.CRYPTO_CONTROL_USER_CLOCK_SELECT=2'h1;
+defparam I_MSS.CRYPTO_CONTROL_USER_RAMS_ON=1'b1;
+defparam I_MSS.CRYPTO_CONTROL_USER_DLL_ON=1'b1;
+defparam I_MSS.CRYPTO_CONTROL_USER_RING_OSC_ON=1'b1;
+defparam I_MSS.CRYPTO_CONTROL_USER_PURGE=1'b0;
+defparam I_MSS.CRYPTO_CONTROL_USER_GO=1'b0;
+defparam I_MSS.CRYPTO_INTERRUPT_ENABLE_COMPLETE=1'b0;
+defparam I_MSS.CRYPTO_INTERRUPT_ENABLE_ALARM=1'b0;
+defparam I_MSS.CRYPTO_INTERRUPT_ENABLE_BUSERROR=1'b0;
+defparam I_MSS.CRYPTO_MARGIN_RAM=3'h0;
+defparam I_MSS.CRYPTO_MARGIN_ROM=3'h0;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* PFSOC_MSS_C0 */
+
+module CoreTimer_32s_1s_19s_0s (
+  CoreAPB3_C0_0_APBmslave0_PADDR,
+  CoreAPB3_C0_0_APBmslave0_PRDATA,
+  CoreAPB3_C0_0_APBmslave0_PWDATA,
+  CoreAPB3_C0_0_APBmslave0_PENABLE,
+  CoreAPB3_C0_0_APBmslave0_PWRITE,
+  CoreAPB3_C0_0_APBmslave0_PSELx,
+  CoreTimer_C0_0_TIMINT,
+  PF_CCC_C0_0_OUT0_FABCLK_0,
+  dff
+)
+;
+input [4:2] CoreAPB3_C0_0_APBmslave0_PADDR ;
+output [31:0] CoreAPB3_C0_0_APBmslave0_PRDATA ;
+input [31:0] CoreAPB3_C0_0_APBmslave0_PWDATA ;
+input CoreAPB3_C0_0_APBmslave0_PENABLE ;
+input CoreAPB3_C0_0_APBmslave0_PWRITE ;
+input CoreAPB3_C0_0_APBmslave0_PSELx ;
+output CoreTimer_C0_0_TIMINT ;
+input PF_CCC_C0_0_OUT0_FABCLK_0 ;
+input dff ;
+wire CoreAPB3_C0_0_APBmslave0_PENABLE ;
+wire CoreAPB3_C0_0_APBmslave0_PWRITE ;
+wire CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire CoreTimer_C0_0_TIMINT ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire dff ;
+wire [31:0] Count_Z;
+wire [31:0] Count_s;
+wire [9:0] PreScale_Z;
+wire [9:0] PreScale_lm;
+wire [31:0] Load_Z;
+wire [31:0] PrdataNext_1;
+wire [2:0] CtrlReg_Z;
+wire [3:0] TimerPre_Z;
+wire [30:0] Count_cry;
+wire [0:0] Load_RNILHNDD1_Y;
+wire [1:1] Load_RNI0HGE92_Y;
+wire [2:2] Load_RNIDI9F53_Y;
+wire [3:3] Load_RNISL2G14_Y;
+wire [4:4] Load_RNIDRRGT4_Y;
+wire [5:5] Load_RNI03LHP5_Y;
+wire [6:6] Load_RNILCEIL6_Y;
+wire [7:7] Load_RNICO7JH7_Y;
+wire [8:8] Load_RNI561KD8_Y;
+wire [9:9] Load_RNI0MQK99_Y;
+wire [10:10] Load_RNIBTRF1A_Y;
+wire [11:11] Load_RNIO6TAPA_Y;
+wire [12:12] Load_RNI7IU5HB_Y;
+wire [13:13] Load_RNIOVV09C_Y;
+wire [14:14] Load_RNIBF1S0D_Y;
+wire [15:15] Load_RNI013NOD_Y;
+wire [16:16] Load_RNINK4IGE_Y;
+wire [17:17] Load_RNIGA6D8F_Y;
+wire [18:18] Load_RNIB2880G_Y;
+wire [19:19] Load_RNI8S93OG_Y;
+wire [20:20] Load_RNIL7DUFH_Y;
+wire [21:21] Load_RNI4LGP7I_Y;
+wire [22:22] Load_RNIL4KKVI_Y;
+wire [23:23] Load_RNI8MNFNJ_Y;
+wire [24:24] Load_RNIT9RAFK_Y;
+wire [25:25] Load_RNIKVU57L_Y;
+wire [26:26] Load_RNIDN21VL_Y;
+wire [27:27] Load_RNI8H6SMM_Y;
+wire [28:28] Load_RNI5DANEN_Y;
+wire [29:29] Load_RNI4BEI6O_Y;
+wire [31:31] Count_RNO_FCO;
+wire [31:31] Count_RNO_Y;
+wire [30:30] Load_RNIJQJDUO_Y;
+wire [8:1] PreScale_cry_Z;
+wire [8:1] PreScale_s;
+wire [8:1] PreScale_cry_Y;
+wire [9:9] PreScale_s_FCO;
+wire [9:9] PreScale_s_Z;
+wire [9:9] PreScale_s_Y;
+wire [3:3] PrdataNext_1_0_iv_1_Z;
+wire [0:0] PrdataNext_1_iv_2_1_Z;
+wire [0:0] PrdataNext_1_iv_2_Z;
+wire [2:1] CtrlReg_m_0;
+wire [0:0] TimerPre_m_0;
+wire [2:1] Load_m;
+wire [0:0] PrdataNext_1_iv_1_Z;
+wire [2:1] PrdataNext_1_0_iv_0_Z;
+wire GND ;
+wire Counte ;
+wire VCC ;
+wire CountPulse_Z ;
+wire NextCountPulse ;
+wire RawTimInt_Z ;
+wire NxtRawTimInt_Z ;
+wire CountIsZeroReg_Z ;
+wire un2_CountIsZero_Z ;
+wire IntClr_Z ;
+wire IntClrEn_Z ;
+wire LoadEnReg_Z ;
+wire LoadEn_Z ;
+wire CtrlEn_Z ;
+wire PrescaleEn_Z ;
+wire Count_cry_cy ;
+wire un2_CountIsZero_28_RNICKUCH_S ;
+wire un2_CountIsZero_28_RNICKUCH_Y ;
+wire un2_CountIsZero_29_Z ;
+wire un2_CountIsZero_28_Z ;
+wire PreScale_s_42_FCO ;
+wire PreScale_s_42_S ;
+wire PreScale_s_42_Y ;
+wire un1_NextCountPulse75 ;
+wire NextCountPulse75 ;
+wire un2_PrescaleEn_Z ;
+wire PrdataNextEn_Z ;
+wire DataOut_0_sqmuxa_Z ;
+wire DataOut_1_sqmuxa_Z ;
+wire RawTimInt_m_2 ;
+wire OneShotClr_0_Z ;
+wire NextCountPulse_0_sqmuxa_6_0 ;
+wire NextCountPulse_0_sqmuxa_i_2 ;
+wire NextCountPulse_0_sqmuxa_5_i_3 ;
+wire NextCountPulse_0_sqmuxa_4_i_4 ;
+wire un2_CountIsZero_23_Z ;
+wire un2_CountIsZero_22_Z ;
+wire un2_CountIsZero_21_Z ;
+wire un2_CountIsZero_20_Z ;
+wire un2_CountIsZero_19_Z ;
+wire un2_CountIsZero_18_Z ;
+wire un2_CountIsZero_17_Z ;
+wire un2_CountIsZero_16_Z ;
+wire NextCountPulse_0_sqmuxa_2_1_Z ;
+wire un4_CtrlEn_Z ;
+wire NextCountPulse_0_sqmuxa_3_i_4 ;
+wire un2_LoadEn_Z ;
+wire NextCountPulse_0_sqmuxa_Z ;
+wire NextCountPulse_0_sqmuxa_1_Z ;
+wire NextCountPulse_0_sqmuxa_6_Z ;
+wire NextCountPulse_0_sqmuxa_2_Z ;
+wire NextCountPulse_iv_3_Z ;
+wire OneShotClr_1_Z ;
+wire NextCountPulse_0_sqmuxa_5_Z ;
+wire NextCountPulse_0_sqmuxa_7_i_3_0 ;
+wire NextCountPulse_0_sqmuxa_4_Z ;
+wire NextCountPulse_0_sqmuxa_3_Z ;
+wire NextCountPulse_iv_5_Z ;
+wire NextCountPulse_0_sqmuxa_8_Z ;
+wire NextCountPulse59_m ;
+wire NextCountPulse_0_sqmuxa_7_Z ;
+wire OneShotClr_2_Z ;
+wire Countlde_0 ;
+// @11:262
+  SLE \Count[31]  (
+	.Q(Count_Z[31]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[31]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[30]  (
+	.Q(Count_Z[30]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[30]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[29]  (
+	.Q(Count_Z[29]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[29]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[28]  (
+	.Q(Count_Z[28]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[28]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[27]  (
+	.Q(Count_Z[27]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[27]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[26]  (
+	.Q(Count_Z[26]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[26]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[25]  (
+	.Q(Count_Z[25]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[25]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[24]  (
+	.Q(Count_Z[24]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[24]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[23]  (
+	.Q(Count_Z[23]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[23]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[22]  (
+	.Q(Count_Z[22]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[22]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[21]  (
+	.Q(Count_Z[21]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[21]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[20]  (
+	.Q(Count_Z[20]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[20]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[19]  (
+	.Q(Count_Z[19]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[19]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[18]  (
+	.Q(Count_Z[18]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[18]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[17]  (
+	.Q(Count_Z[17]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[17]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[16]  (
+	.Q(Count_Z[16]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[16]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[15]  (
+	.Q(Count_Z[15]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[15]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[14]  (
+	.Q(Count_Z[14]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[14]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[13]  (
+	.Q(Count_Z[13]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[13]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[12]  (
+	.Q(Count_Z[12]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[12]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[11]  (
+	.Q(Count_Z[11]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[11]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[10]  (
+	.Q(Count_Z[10]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[10]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[9]  (
+	.Q(Count_Z[9]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[9]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[8]  (
+	.Q(Count_Z[8]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[8]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[7]  (
+	.Q(Count_Z[7]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[7]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[6]  (
+	.Q(Count_Z[6]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[6]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[5]  (
+	.Q(Count_Z[5]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[5]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[4]  (
+	.Q(Count_Z[4]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[4]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[3]  (
+	.Q(Count_Z[3]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[3]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[2]  (
+	.Q(Count_Z[2]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[2]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[1]  (
+	.Q(Count_Z[1]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[1]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:262
+  SLE \Count[0]  (
+	.Q(Count_Z[0]),
+	.ADn(GND),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(Count_s[0]),
+	.EN(Counte),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[9]  (
+	.Q(PreScale_Z[9]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[9]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[8]  (
+	.Q(PreScale_Z[8]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[8]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[7]  (
+	.Q(PreScale_Z[7]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[7]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[6]  (
+	.Q(PreScale_Z[6]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[6]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[5]  (
+	.Q(PreScale_Z[5]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[5]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[4]  (
+	.Q(PreScale_Z[4]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[4]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[3]  (
+	.Q(PreScale_Z[3]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[3]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[2]  (
+	.Q(PreScale_Z[2]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[2]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[1]  (
+	.Q(PreScale_Z[1]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[1]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:211
+  SLE \PreScale[0]  (
+	.Q(PreScale_Z[0]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PreScale_lm[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:251
+  SLE CountPulse (
+	.Q(CountPulse_Z),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(NextCountPulse),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:303
+  SLE RawTimInt (
+	.Q(RawTimInt_Z),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(NxtRawTimInt_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:282
+  SLE CountIsZeroReg (
+	.Q(CountIsZeroReg_Z),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(un2_CountIsZero_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:323
+  SLE IntClr (
+	.Q(IntClr_Z),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(IntClrEn_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:190
+  SLE LoadEnReg (
+	.Q(LoadEnReg_Z),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(LoadEn_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[0]  (
+	.Q(Load_Z[0]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[0]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[15]  (
+	.Q(Load_Z[15]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[15]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[14]  (
+	.Q(Load_Z[14]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[14]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[13]  (
+	.Q(Load_Z[13]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[13]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[12]  (
+	.Q(Load_Z[12]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[12]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[11]  (
+	.Q(Load_Z[11]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[11]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[10]  (
+	.Q(Load_Z[10]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[10]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[9]  (
+	.Q(Load_Z[9]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[9]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[8]  (
+	.Q(Load_Z[8]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[8]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[7]  (
+	.Q(Load_Z[7]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[7]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[6]  (
+	.Q(Load_Z[6]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[6]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[5]  (
+	.Q(Load_Z[5]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[5]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[4]  (
+	.Q(Load_Z[4]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[4]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[3]  (
+	.Q(Load_Z[3]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[3]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[2]  (
+	.Q(Load_Z[2]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[2]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[1]  (
+	.Q(Load_Z[1]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[1]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[30]  (
+	.Q(Load_Z[30]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[30]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[29]  (
+	.Q(Load_Z[29]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[29]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[28]  (
+	.Q(Load_Z[28]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[28]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[27]  (
+	.Q(Load_Z[27]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[27]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[26]  (
+	.Q(Load_Z[26]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[26]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[25]  (
+	.Q(Load_Z[25]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[25]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[24]  (
+	.Q(Load_Z[24]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[24]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[23]  (
+	.Q(Load_Z[23]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[23]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[22]  (
+	.Q(Load_Z[22]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[22]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[21]  (
+	.Q(Load_Z[21]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[21]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[20]  (
+	.Q(Load_Z[20]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[20]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[19]  (
+	.Q(Load_Z[19]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[19]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[18]  (
+	.Q(Load_Z[18]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[18]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[17]  (
+	.Q(Load_Z[17]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[17]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[16]  (
+	.Q(Load_Z[16]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[16]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[6]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[6]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[6]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[5]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[5]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[5]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[4]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[4]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[4]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[3]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[3]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[3]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[2]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[2]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[2]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[1]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[1]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[1]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[0]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[0]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:146
+  SLE \CtrlReg[2]  (
+	.Q(CtrlReg_Z[2]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[2]),
+	.EN(CtrlEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:146
+  SLE \CtrlReg[1]  (
+	.Q(CtrlReg_Z[1]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[1]),
+	.EN(CtrlEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:146
+  SLE \CtrlReg[0]  (
+	.Q(CtrlReg_Z[0]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[0]),
+	.EN(CtrlEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:173
+  SLE \TimerPre[3]  (
+	.Q(TimerPre_Z[3]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[3]),
+	.EN(PrescaleEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:173
+  SLE \TimerPre[2]  (
+	.Q(TimerPre_Z[2]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[2]),
+	.EN(PrescaleEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:173
+  SLE \TimerPre[1]  (
+	.Q(TimerPre_Z[1]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[1]),
+	.EN(PrescaleEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:173
+  SLE \TimerPre[0]  (
+	.Q(TimerPre_Z[0]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[0]),
+	.EN(PrescaleEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:199
+  SLE \Load[31]  (
+	.Q(Load_Z[31]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(CoreAPB3_C0_0_APBmslave0_PWDATA[31]),
+	.EN(LoadEn_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[21]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[21]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[21]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[20]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[20]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[20]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[19]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[19]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[19]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[18]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[18]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[18]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[17]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[17]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[17]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[16]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[16]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[16]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[15]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[15]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[15]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[14]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[14]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[14]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[13]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[13]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[13]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[12]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[12]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[12]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[11]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[11]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[11]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[10]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[10]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[10]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[9]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[9]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[9]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[8]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[8]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[8]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[7]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[7]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[7]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[31]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[31]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[31]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[30]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[30]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[30]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[29]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[29]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[29]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[28]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[28]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[28]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[27]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[27]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[27]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[26]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[26]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[26]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[25]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[25]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[25]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[24]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[24]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[24]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[23]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[23]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[23]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @11:378
+  SLE \iPRDATA[22]  (
+	.Q(CoreAPB3_C0_0_APBmslave0_PRDATA[22]),
+	.ADn(VCC),
+	.ALn(dff),
+	.CLK(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.D(PrdataNext_1[22]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+  ARI1 un2_CountIsZero_28_RNICKUCH (
+	.FCO(Count_cry_cy),
+	.S(un2_CountIsZero_28_RNICKUCH_S),
+	.Y(un2_CountIsZero_28_RNICKUCH_Y),
+	.B(LoadEnReg_Z),
+	.C(un2_CountIsZero_29_Z),
+	.D(un2_CountIsZero_28_Z),
+	.A(VCC),
+	.FCI(VCC)
+);
+defparam un2_CountIsZero_28_RNICKUCH.INIT=20'h4EA00;
+  ARI1 \Load_RNILHNDD1[0]  (
+	.FCO(Count_cry[0]),
+	.S(Count_s[0]),
+	.Y(Load_RNILHNDD1_Y[0]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[0]),
+	.D(Load_Z[0]),
+	.A(VCC),
+	.FCI(Count_cry_cy)
+);
+defparam \Load_RNILHNDD1[0] .INIT=20'h61B00;
+  ARI1 \Load_RNI0HGE92[1]  (
+	.FCO(Count_cry[1]),
+	.S(Count_s[1]),
+	.Y(Load_RNI0HGE92_Y[1]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[1]),
+	.D(Load_Z[1]),
+	.A(VCC),
+	.FCI(Count_cry[0])
+);
+defparam \Load_RNI0HGE92[1] .INIT=20'h61B00;
+  ARI1 \Load_RNIDI9F53[2]  (
+	.FCO(Count_cry[2]),
+	.S(Count_s[2]),
+	.Y(Load_RNIDI9F53_Y[2]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[2]),
+	.D(Load_Z[2]),
+	.A(VCC),
+	.FCI(Count_cry[1])
+);
+defparam \Load_RNIDI9F53[2] .INIT=20'h61B00;
+  ARI1 \Load_RNISL2G14[3]  (
+	.FCO(Count_cry[3]),
+	.S(Count_s[3]),
+	.Y(Load_RNISL2G14_Y[3]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[3]),
+	.D(Load_Z[3]),
+	.A(VCC),
+	.FCI(Count_cry[2])
+);
+defparam \Load_RNISL2G14[3] .INIT=20'h61B00;
+  ARI1 \Load_RNIDRRGT4[4]  (
+	.FCO(Count_cry[4]),
+	.S(Count_s[4]),
+	.Y(Load_RNIDRRGT4_Y[4]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[4]),
+	.D(Load_Z[4]),
+	.A(VCC),
+	.FCI(Count_cry[3])
+);
+defparam \Load_RNIDRRGT4[4] .INIT=20'h61B00;
+  ARI1 \Load_RNI03LHP5[5]  (
+	.FCO(Count_cry[5]),
+	.S(Count_s[5]),
+	.Y(Load_RNI03LHP5_Y[5]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[5]),
+	.D(Load_Z[5]),
+	.A(VCC),
+	.FCI(Count_cry[4])
+);
+defparam \Load_RNI03LHP5[5] .INIT=20'h61B00;
+  ARI1 \Load_RNILCEIL6[6]  (
+	.FCO(Count_cry[6]),
+	.S(Count_s[6]),
+	.Y(Load_RNILCEIL6_Y[6]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[6]),
+	.D(Load_Z[6]),
+	.A(VCC),
+	.FCI(Count_cry[5])
+);
+defparam \Load_RNILCEIL6[6] .INIT=20'h61B00;
+  ARI1 \Load_RNICO7JH7[7]  (
+	.FCO(Count_cry[7]),
+	.S(Count_s[7]),
+	.Y(Load_RNICO7JH7_Y[7]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[7]),
+	.D(Load_Z[7]),
+	.A(VCC),
+	.FCI(Count_cry[6])
+);
+defparam \Load_RNICO7JH7[7] .INIT=20'h61B00;
+  ARI1 \Load_RNI561KD8[8]  (
+	.FCO(Count_cry[8]),
+	.S(Count_s[8]),
+	.Y(Load_RNI561KD8_Y[8]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[8]),
+	.D(Load_Z[8]),
+	.A(VCC),
+	.FCI(Count_cry[7])
+);
+defparam \Load_RNI561KD8[8] .INIT=20'h61B00;
+  ARI1 \Load_RNI0MQK99[9]  (
+	.FCO(Count_cry[9]),
+	.S(Count_s[9]),
+	.Y(Load_RNI0MQK99_Y[9]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[9]),
+	.D(Load_Z[9]),
+	.A(VCC),
+	.FCI(Count_cry[8])
+);
+defparam \Load_RNI0MQK99[9] .INIT=20'h61B00;
+  ARI1 \Load_RNIBTRF1A[10]  (
+	.FCO(Count_cry[10]),
+	.S(Count_s[10]),
+	.Y(Load_RNIBTRF1A_Y[10]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[10]),
+	.D(Load_Z[10]),
+	.A(VCC),
+	.FCI(Count_cry[9])
+);
+defparam \Load_RNIBTRF1A[10] .INIT=20'h61B00;
+  ARI1 \Load_RNIO6TAPA[11]  (
+	.FCO(Count_cry[11]),
+	.S(Count_s[11]),
+	.Y(Load_RNIO6TAPA_Y[11]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[11]),
+	.D(Load_Z[11]),
+	.A(VCC),
+	.FCI(Count_cry[10])
+);
+defparam \Load_RNIO6TAPA[11] .INIT=20'h61B00;
+  ARI1 \Load_RNI7IU5HB[12]  (
+	.FCO(Count_cry[12]),
+	.S(Count_s[12]),
+	.Y(Load_RNI7IU5HB_Y[12]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[12]),
+	.D(Load_Z[12]),
+	.A(VCC),
+	.FCI(Count_cry[11])
+);
+defparam \Load_RNI7IU5HB[12] .INIT=20'h61B00;
+  ARI1 \Load_RNIOVV09C[13]  (
+	.FCO(Count_cry[13]),
+	.S(Count_s[13]),
+	.Y(Load_RNIOVV09C_Y[13]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[13]),
+	.D(Load_Z[13]),
+	.A(VCC),
+	.FCI(Count_cry[12])
+);
+defparam \Load_RNIOVV09C[13] .INIT=20'h61B00;
+  ARI1 \Load_RNIBF1S0D[14]  (
+	.FCO(Count_cry[14]),
+	.S(Count_s[14]),
+	.Y(Load_RNIBF1S0D_Y[14]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[14]),
+	.D(Load_Z[14]),
+	.A(VCC),
+	.FCI(Count_cry[13])
+);
+defparam \Load_RNIBF1S0D[14] .INIT=20'h61B00;
+  ARI1 \Load_RNI013NOD[15]  (
+	.FCO(Count_cry[15]),
+	.S(Count_s[15]),
+	.Y(Load_RNI013NOD_Y[15]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[15]),
+	.D(Load_Z[15]),
+	.A(VCC),
+	.FCI(Count_cry[14])
+);
+defparam \Load_RNI013NOD[15] .INIT=20'h61B00;
+  ARI1 \Load_RNINK4IGE[16]  (
+	.FCO(Count_cry[16]),
+	.S(Count_s[16]),
+	.Y(Load_RNINK4IGE_Y[16]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[16]),
+	.D(Load_Z[16]),
+	.A(VCC),
+	.FCI(Count_cry[15])
+);
+defparam \Load_RNINK4IGE[16] .INIT=20'h61B00;
+  ARI1 \Load_RNIGA6D8F[17]  (
+	.FCO(Count_cry[17]),
+	.S(Count_s[17]),
+	.Y(Load_RNIGA6D8F_Y[17]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[17]),
+	.D(Load_Z[17]),
+	.A(VCC),
+	.FCI(Count_cry[16])
+);
+defparam \Load_RNIGA6D8F[17] .INIT=20'h61B00;
+  ARI1 \Load_RNIB2880G[18]  (
+	.FCO(Count_cry[18]),
+	.S(Count_s[18]),
+	.Y(Load_RNIB2880G_Y[18]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[18]),
+	.D(Load_Z[18]),
+	.A(VCC),
+	.FCI(Count_cry[17])
+);
+defparam \Load_RNIB2880G[18] .INIT=20'h61B00;
+  ARI1 \Load_RNI8S93OG[19]  (
+	.FCO(Count_cry[19]),
+	.S(Count_s[19]),
+	.Y(Load_RNI8S93OG_Y[19]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[19]),
+	.D(Load_Z[19]),
+	.A(VCC),
+	.FCI(Count_cry[18])
+);
+defparam \Load_RNI8S93OG[19] .INIT=20'h61B00;
+  ARI1 \Load_RNIL7DUFH[20]  (
+	.FCO(Count_cry[20]),
+	.S(Count_s[20]),
+	.Y(Load_RNIL7DUFH_Y[20]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[20]),
+	.D(Load_Z[20]),
+	.A(VCC),
+	.FCI(Count_cry[19])
+);
+defparam \Load_RNIL7DUFH[20] .INIT=20'h61B00;
+  ARI1 \Load_RNI4LGP7I[21]  (
+	.FCO(Count_cry[21]),
+	.S(Count_s[21]),
+	.Y(Load_RNI4LGP7I_Y[21]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[21]),
+	.D(Load_Z[21]),
+	.A(VCC),
+	.FCI(Count_cry[20])
+);
+defparam \Load_RNI4LGP7I[21] .INIT=20'h61B00;
+  ARI1 \Load_RNIL4KKVI[22]  (
+	.FCO(Count_cry[22]),
+	.S(Count_s[22]),
+	.Y(Load_RNIL4KKVI_Y[22]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[22]),
+	.D(Load_Z[22]),
+	.A(VCC),
+	.FCI(Count_cry[21])
+);
+defparam \Load_RNIL4KKVI[22] .INIT=20'h61B00;
+  ARI1 \Load_RNI8MNFNJ[23]  (
+	.FCO(Count_cry[23]),
+	.S(Count_s[23]),
+	.Y(Load_RNI8MNFNJ_Y[23]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[23]),
+	.D(Load_Z[23]),
+	.A(VCC),
+	.FCI(Count_cry[22])
+);
+defparam \Load_RNI8MNFNJ[23] .INIT=20'h61B00;
+  ARI1 \Load_RNIT9RAFK[24]  (
+	.FCO(Count_cry[24]),
+	.S(Count_s[24]),
+	.Y(Load_RNIT9RAFK_Y[24]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[24]),
+	.D(Load_Z[24]),
+	.A(VCC),
+	.FCI(Count_cry[23])
+);
+defparam \Load_RNIT9RAFK[24] .INIT=20'h61B00;
+  ARI1 \Load_RNIKVU57L[25]  (
+	.FCO(Count_cry[25]),
+	.S(Count_s[25]),
+	.Y(Load_RNIKVU57L_Y[25]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[25]),
+	.D(Load_Z[25]),
+	.A(VCC),
+	.FCI(Count_cry[24])
+);
+defparam \Load_RNIKVU57L[25] .INIT=20'h61B00;
+  ARI1 \Load_RNIDN21VL[26]  (
+	.FCO(Count_cry[26]),
+	.S(Count_s[26]),
+	.Y(Load_RNIDN21VL_Y[26]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[26]),
+	.D(Load_Z[26]),
+	.A(VCC),
+	.FCI(Count_cry[25])
+);
+defparam \Load_RNIDN21VL[26] .INIT=20'h61B00;
+  ARI1 \Load_RNI8H6SMM[27]  (
+	.FCO(Count_cry[27]),
+	.S(Count_s[27]),
+	.Y(Load_RNI8H6SMM_Y[27]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[27]),
+	.D(Load_Z[27]),
+	.A(VCC),
+	.FCI(Count_cry[26])
+);
+defparam \Load_RNI8H6SMM[27] .INIT=20'h61B00;
+  ARI1 \Load_RNI5DANEN[28]  (
+	.FCO(Count_cry[28]),
+	.S(Count_s[28]),
+	.Y(Load_RNI5DANEN_Y[28]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[28]),
+	.D(Load_Z[28]),
+	.A(VCC),
+	.FCI(Count_cry[27])
+);
+defparam \Load_RNI5DANEN[28] .INIT=20'h61B00;
+  ARI1 \Load_RNI4BEI6O[29]  (
+	.FCO(Count_cry[29]),
+	.S(Count_s[29]),
+	.Y(Load_RNI4BEI6O_Y[29]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[29]),
+	.D(Load_Z[29]),
+	.A(VCC),
+	.FCI(Count_cry[28])
+);
+defparam \Load_RNI4BEI6O[29] .INIT=20'h61B00;
+  ARI1 \Count_RNO[31]  (
+	.FCO(Count_RNO_FCO[31]),
+	.S(Count_s[31]),
+	.Y(Count_RNO_Y[31]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[31]),
+	.D(Load_Z[31]),
+	.A(VCC),
+	.FCI(Count_cry[30])
+);
+defparam \Count_RNO[31] .INIT=20'h41B00;
+  ARI1 \Load_RNIJQJDUO[30]  (
+	.FCO(Count_cry[30]),
+	.S(Count_s[30]),
+	.Y(Load_RNIJQJDUO_Y[30]),
+	.B(un2_CountIsZero_28_RNICKUCH_Y),
+	.C(Count_Z[30]),
+	.D(Load_Z[30]),
+	.A(VCC),
+	.FCI(Count_cry[29])
+);
+defparam \Load_RNIJQJDUO[30] .INIT=20'h61B00;
+// @11:211
+  ARI1 PreScale_s_42 (
+	.FCO(PreScale_s_42_FCO),
+	.S(PreScale_s_42_S),
+	.Y(PreScale_s_42_Y),
+	.B(PreScale_Z[0]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(VCC)
+);
+defparam PreScale_s_42.INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[1]  (
+	.FCO(PreScale_cry_Z[1]),
+	.S(PreScale_s[1]),
+	.Y(PreScale_cry_Y[1]),
+	.B(PreScale_Z[1]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_s_42_FCO)
+);
+defparam \PreScale_cry[1] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[2]  (
+	.FCO(PreScale_cry_Z[2]),
+	.S(PreScale_s[2]),
+	.Y(PreScale_cry_Y[2]),
+	.B(PreScale_Z[2]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[1])
+);
+defparam \PreScale_cry[2] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[3]  (
+	.FCO(PreScale_cry_Z[3]),
+	.S(PreScale_s[3]),
+	.Y(PreScale_cry_Y[3]),
+	.B(PreScale_Z[3]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[2])
+);
+defparam \PreScale_cry[3] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[4]  (
+	.FCO(PreScale_cry_Z[4]),
+	.S(PreScale_s[4]),
+	.Y(PreScale_cry_Y[4]),
+	.B(PreScale_Z[4]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[3])
+);
+defparam \PreScale_cry[4] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[5]  (
+	.FCO(PreScale_cry_Z[5]),
+	.S(PreScale_s[5]),
+	.Y(PreScale_cry_Y[5]),
+	.B(PreScale_Z[5]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[4])
+);
+defparam \PreScale_cry[5] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[6]  (
+	.FCO(PreScale_cry_Z[6]),
+	.S(PreScale_s[6]),
+	.Y(PreScale_cry_Y[6]),
+	.B(PreScale_Z[6]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[5])
+);
+defparam \PreScale_cry[6] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[7]  (
+	.FCO(PreScale_cry_Z[7]),
+	.S(PreScale_s[7]),
+	.Y(PreScale_cry_Y[7]),
+	.B(PreScale_Z[7]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[6])
+);
+defparam \PreScale_cry[7] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_s[9]  (
+	.FCO(PreScale_s_FCO[9]),
+	.S(PreScale_s_Z[9]),
+	.Y(PreScale_s_Y[9]),
+	.B(PreScale_Z[9]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[8])
+);
+defparam \PreScale_s[9] .INIT=20'h4AA00;
+// @11:211
+  ARI1 \PreScale_cry[8]  (
+	.FCO(PreScale_cry_Z[8]),
+	.S(PreScale_s[8]),
+	.Y(PreScale_cry_Y[8]),
+	.B(PreScale_Z[8]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(PreScale_cry_Z[7])
+);
+defparam \PreScale_cry[8] .INIT=20'h4AA00;
+// @11:226
+  CFG4 \p_NextCountPulseComb.un1_NextCountPulse75  (
+	.A(TimerPre_Z[0]),
+	.B(TimerPre_Z[3]),
+	.C(TimerPre_Z[1]),
+	.D(TimerPre_Z[2]),
+	.Y(un1_NextCountPulse75)
+);
+defparam \p_NextCountPulseComb.un1_NextCountPulse75 .INIT=16'h3337;
+// @11:242
+  CFG4 \p_NextCountPulseComb.NextCountPulse75  (
+	.A(TimerPre_Z[1]),
+	.B(TimerPre_Z[2]),
+	.C(TimerPre_Z[0]),
+	.D(TimerPre_Z[3]),
+	.Y(NextCountPulse75)
+);
+defparam \p_NextCountPulseComb.NextCountPulse75 .INIT=16'h0100;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[3]  (
+	.A(TimerPre_Z[3]),
+	.B(un2_PrescaleEn_Z),
+	.C(PrdataNextEn_Z),
+	.D(PrdataNext_1_0_iv_1_Z[3]),
+	.Y(PrdataNext_1[3])
+);
+defparam \PrdataNext_1_0_iv[3] .INIT=16'h80FF;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv_1[3]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[3]),
+	.D(Count_Z[3]),
+	.Y(PrdataNext_1_0_iv_1_Z[3])
+);
+defparam \PrdataNext_1_0_iv_1[3] .INIT=16'h135F;
+// @11:375
+  CFG4 \PrdataNext_1_iv_2[0]  (
+	.A(PrdataNext_1_iv_2_1_Z[0]),
+	.B(PrdataNextEn_Z),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.D(RawTimInt_m_2),
+	.Y(PrdataNext_1_iv_2_Z[0])
+);
+defparam \PrdataNext_1_iv_2[0] .INIT=16'hCC80;
+// @11:375
+  CFG4 \PrdataNext_1_iv_2_1[0]  (
+	.A(CtrlReg_Z[0]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.D(CoreTimer_C0_0_TIMINT),
+	.Y(PrdataNext_1_iv_2_1_Z[0])
+);
+defparam \PrdataNext_1_iv_2_1[0] .INIT=16'h3202;
+// @11:163
+  CFG2 OneShotClr_0 (
+	.A(CoreAPB3_C0_0_APBmslave0_PWDATA[2]),
+	.B(CtrlReg_Z[2]),
+	.Y(OneShotClr_0_Z)
+);
+defparam OneShotClr_0.INIT=4'h4;
+// @11:238
+  CFG2 NextCountPulse_0_sqmuxa_6_0_0 (
+	.A(TimerPre_Z[0]),
+	.B(PreScale_Z[6]),
+	.Y(NextCountPulse_0_sqmuxa_6_0)
+);
+defparam NextCountPulse_0_sqmuxa_6_0_0.INIT=4'h4;
+// @11:312
+  CFG2 TIMINT (
+	.A(RawTimInt_Z),
+	.B(CtrlReg_Z[1]),
+	.Y(CoreTimer_C0_0_TIMINT)
+);
+defparam TIMINT.INIT=4'h8;
+// @11:228
+  CFG2 NextCountPulse_0_sqmuxa_1_2 (
+	.A(TimerPre_Z[2]),
+	.B(TimerPre_Z[1]),
+	.Y(NextCountPulse_0_sqmuxa_i_2)
+);
+defparam NextCountPulse_0_sqmuxa_1_2.INIT=4'h1;
+// @11:236
+  CFG2 NextCountPulse_0_sqmuxa_5_3 (
+	.A(PreScale_Z[4]),
+	.B(PreScale_Z[5]),
+	.Y(NextCountPulse_0_sqmuxa_5_i_3)
+);
+defparam NextCountPulse_0_sqmuxa_5_3.INIT=4'h8;
+// @11:234
+  CFG2 NextCountPulse_0_sqmuxa_4_4 (
+	.A(TimerPre_Z[3]),
+	.B(TimerPre_Z[1]),
+	.Y(NextCountPulse_0_sqmuxa_4_i_4)
+);
+defparam NextCountPulse_0_sqmuxa_4_4.INIT=4'h1;
+// @11:375
+  CFG4 \PrdataNext_1_iv_2_RNO[0]  (
+	.A(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.B(RawTimInt_Z),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.D(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.Y(RawTimInt_m_2)
+);
+defparam \PrdataNext_1_iv_2_RNO[0] .INIT=16'h4000;
+// @11:280
+  CFG4 un2_CountIsZero_23 (
+	.A(Count_Z[27]),
+	.B(Count_Z[26]),
+	.C(Count_Z[25]),
+	.D(Count_Z[24]),
+	.Y(un2_CountIsZero_23_Z)
+);
+defparam un2_CountIsZero_23.INIT=16'h0001;
+// @11:280
+  CFG4 un2_CountIsZero_22 (
+	.A(Count_Z[31]),
+	.B(Count_Z[30]),
+	.C(Count_Z[29]),
+	.D(Count_Z[28]),
+	.Y(un2_CountIsZero_22_Z)
+);
+defparam un2_CountIsZero_22.INIT=16'h0001;
+// @11:280
+  CFG4 un2_CountIsZero_21 (
+	.A(Count_Z[19]),
+	.B(Count_Z[18]),
+	.C(Count_Z[17]),
+	.D(Count_Z[16]),
+	.Y(un2_CountIsZero_21_Z)
+);
+defparam un2_CountIsZero_21.INIT=16'h0001;
+// @11:280
+  CFG4 un2_CountIsZero_20 (
+	.A(Count_Z[23]),
+	.B(Count_Z[22]),
+	.C(Count_Z[21]),
+	.D(Count_Z[20]),
+	.Y(un2_CountIsZero_20_Z)
+);
+defparam un2_CountIsZero_20.INIT=16'h0001;
+// @11:280
+  CFG4 un2_CountIsZero_19 (
+	.A(Count_Z[11]),
+	.B(Count_Z[10]),
+	.C(Count_Z[9]),
+	.D(Count_Z[8]),
+	.Y(un2_CountIsZero_19_Z)
+);
+defparam un2_CountIsZero_19.INIT=16'h0001;
+// @11:280
+  CFG4 un2_CountIsZero_18 (
+	.A(Count_Z[15]),
+	.B(Count_Z[14]),
+	.C(Count_Z[13]),
+	.D(Count_Z[12]),
+	.Y(un2_CountIsZero_18_Z)
+);
+defparam un2_CountIsZero_18.INIT=16'h0001;
+// @11:280
+  CFG4 un2_CountIsZero_17 (
+	.A(Count_Z[3]),
+	.B(Count_Z[2]),
+	.C(Count_Z[1]),
+	.D(Count_Z[0]),
+	.Y(un2_CountIsZero_17_Z)
+);
+defparam un2_CountIsZero_17.INIT=16'h0001;
+// @11:280
+  CFG4 un2_CountIsZero_16 (
+	.A(Count_Z[7]),
+	.B(Count_Z[6]),
+	.C(Count_Z[5]),
+	.D(Count_Z[4]),
+	.Y(un2_CountIsZero_16_Z)
+);
+defparam un2_CountIsZero_16.INIT=16'h0001;
+// @11:230
+  CFG4 NextCountPulse_0_sqmuxa_2_1 (
+	.A(PreScale_Z[2]),
+	.B(TimerPre_Z[2]),
+	.C(TimerPre_Z[0]),
+	.D(TimerPre_Z[3]),
+	.Y(NextCountPulse_0_sqmuxa_2_1_Z)
+);
+defparam NextCountPulse_0_sqmuxa_2_1.INIT=16'h0002;
+// @11:373
+  CFG3 PrdataNextEn (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PWRITE),
+	.C(CoreAPB3_C0_0_APBmslave0_PENABLE),
+	.Y(PrdataNextEn_Z)
+);
+defparam PrdataNextEn.INIT=8'h02;
+// @11:143
+  CFG3 un4_CtrlEn (
+	.A(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.B(CoreAPB3_C0_0_APBmslave0_PWRITE),
+	.C(CoreAPB3_C0_0_APBmslave0_PENABLE),
+	.Y(un4_CtrlEn_Z)
+);
+defparam un4_CtrlEn.INIT=8'h08;
+// @11:232
+  CFG4 NextCountPulse_0_sqmuxa_3_4 (
+	.A(PreScale_Z[3]),
+	.B(PreScale_Z[2]),
+	.C(PreScale_Z[1]),
+	.D(PreScale_Z[0]),
+	.Y(NextCountPulse_0_sqmuxa_3_i_4)
+);
+defparam NextCountPulse_0_sqmuxa_3_4.INIT=16'h8000;
+// @11:187
+  CFG3 un2_LoadEn (
+	.A(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.Y(un2_LoadEn_Z)
+);
+defparam un2_LoadEn.INIT=8'h01;
+// @11:170
+  CFG3 un2_PrescaleEn (
+	.A(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.Y(un2_PrescaleEn_Z)
+);
+defparam un2_PrescaleEn.INIT=8'h20;
+// @11:225
+  CFG4 NextCountPulse_iv_3 (
+	.A(NextCountPulse_0_sqmuxa_Z),
+	.B(NextCountPulse_0_sqmuxa_1_Z),
+	.C(NextCountPulse_0_sqmuxa_6_Z),
+	.D(NextCountPulse_0_sqmuxa_2_Z),
+	.Y(NextCountPulse_iv_3_Z)
+);
+defparam NextCountPulse_iv_3.INIT=16'hFFFE;
+// @11:163
+  CFG4 OneShotClr_1 (
+	.A(OneShotClr_0_Z),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.D(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.Y(OneShotClr_1_Z)
+);
+defparam OneShotClr_1.INIT=16'h0008;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv_0_RNO[2]  (
+	.A(CtrlReg_Z[2]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.D(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.Y(CtrlReg_m_0[2])
+);
+defparam \PrdataNext_1_0_iv_0_RNO[2] .INIT=16'h0008;
+// @11:375
+  CFG2 \PrdataNext_1_iv_1_RNO[0]  (
+	.A(un2_PrescaleEn_Z),
+	.B(TimerPre_Z[0]),
+	.Y(TimerPre_m_0[0])
+);
+defparam \PrdataNext_1_iv_1_RNO[0] .INIT=4'h8;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv_0_RNO[1]  (
+	.A(CtrlReg_Z[1]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.C(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.D(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.Y(CtrlReg_m_0[1])
+);
+defparam \PrdataNext_1_0_iv_0_RNO[1] .INIT=16'h0008;
+// @11:236
+  CFG3 NextCountPulse_0_sqmuxa_5 (
+	.A(NextCountPulse_0_sqmuxa_5_i_3),
+	.B(NextCountPulse_0_sqmuxa_3_i_4),
+	.C(NextCountPulse_0_sqmuxa_4_i_4),
+	.Y(NextCountPulse_0_sqmuxa_5_Z)
+);
+defparam NextCountPulse_0_sqmuxa_5.INIT=8'h80;
+// @11:240
+  CFG4 NextCountPulse_0_sqmuxa_7_3_0 (
+	.A(PreScale_Z[7]),
+	.B(PreScale_Z[6]),
+	.C(NextCountPulse_0_sqmuxa_5_i_3),
+	.D(NextCountPulse_0_sqmuxa_3_i_4),
+	.Y(NextCountPulse_0_sqmuxa_7_i_3_0)
+);
+defparam NextCountPulse_0_sqmuxa_7_3_0.INIT=16'h8000;
+// @11:234
+  CFG4 NextCountPulse_0_sqmuxa_4 (
+	.A(TimerPre_Z[0]),
+	.B(PreScale_Z[4]),
+	.C(NextCountPulse_0_sqmuxa_3_i_4),
+	.D(NextCountPulse_0_sqmuxa_4_i_4),
+	.Y(NextCountPulse_0_sqmuxa_4_Z)
+);
+defparam NextCountPulse_0_sqmuxa_4.INIT=16'h4000;
+// @11:226
+  CFG4 NextCountPulse_0_sqmuxa (
+	.A(TimerPre_Z[3]),
+	.B(NextCountPulse_0_sqmuxa_i_2),
+	.C(PreScale_Z[0]),
+	.D(TimerPre_Z[0]),
+	.Y(NextCountPulse_0_sqmuxa_Z)
+);
+defparam NextCountPulse_0_sqmuxa.INIT=16'h0040;
+// @11:228
+  CFG4 NextCountPulse_0_sqmuxa_1 (
+	.A(TimerPre_Z[3]),
+	.B(NextCountPulse_0_sqmuxa_i_2),
+	.C(PreScale_Z[1]),
+	.D(PreScale_Z[0]),
+	.Y(NextCountPulse_0_sqmuxa_1_Z)
+);
+defparam NextCountPulse_0_sqmuxa_1.INIT=16'h4000;
+// @11:230
+  CFG3 NextCountPulse_0_sqmuxa_2 (
+	.A(PreScale_Z[1]),
+	.B(PreScale_Z[0]),
+	.C(NextCountPulse_0_sqmuxa_2_1_Z),
+	.Y(NextCountPulse_0_sqmuxa_2_Z)
+);
+defparam NextCountPulse_0_sqmuxa_2.INIT=8'h80;
+// @11:373
+  CFG4 DataOut_1_sqmuxa (
+	.A(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.C(PrdataNextEn_Z),
+	.D(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.Y(DataOut_1_sqmuxa_Z)
+);
+defparam DataOut_1_sqmuxa.INIT=16'h0020;
+// @11:321
+  CFG4 IntClrEn (
+	.A(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.C(un4_CtrlEn_Z),
+	.D(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.Y(IntClrEn_Z)
+);
+defparam IntClrEn.INIT=16'h1000;
+// @11:143
+  CFG4 CtrlEn (
+	.A(CoreAPB3_C0_0_APBmslave0_PADDR[2]),
+	.B(CoreAPB3_C0_0_APBmslave0_PADDR[3]),
+	.C(un4_CtrlEn_Z),
+	.D(CoreAPB3_C0_0_APBmslave0_PADDR[4]),
+	.Y(CtrlEn_Z)
+);
+defparam CtrlEn.INIT=16'h0040;
+// @11:373
+  CFG2 DataOut_0_sqmuxa (
+	.A(PrdataNextEn_Z),
+	.B(un2_LoadEn_Z),
+	.Y(DataOut_0_sqmuxa_Z)
+);
+defparam DataOut_0_sqmuxa.INIT=4'h8;
+// @11:187
+  CFG2 LoadEn (
+	.A(un4_CtrlEn_Z),
+	.B(un2_LoadEn_Z),
+	.Y(LoadEn_Z)
+);
+defparam LoadEn.INIT=4'h8;
+// @11:170
+  CFG2 PrescaleEn (
+	.A(un4_CtrlEn_Z),
+	.B(un2_PrescaleEn_Z),
+	.Y(PrescaleEn_Z)
+);
+defparam PrescaleEn.INIT=4'h8;
+// @11:232
+  CFG3 NextCountPulse_0_sqmuxa_3 (
+	.A(TimerPre_Z[3]),
+	.B(NextCountPulse_0_sqmuxa_3_i_4),
+	.C(TimerPre_Z[2]),
+	.Y(NextCountPulse_0_sqmuxa_3_Z)
+);
+defparam NextCountPulse_0_sqmuxa_3.INIT=8'h04;
+// @11:225
+  CFG4 NextCountPulse_iv_5 (
+	.A(NextCountPulse_0_sqmuxa_3_Z),
+	.B(NextCountPulse_0_sqmuxa_5_Z),
+	.C(NextCountPulse_iv_3_Z),
+	.D(NextCountPulse_0_sqmuxa_4_Z),
+	.Y(NextCountPulse_iv_5_Z)
+);
+defparam NextCountPulse_iv_5.INIT=16'hFFFE;
+// @11:280
+  CFG4 un2_CountIsZero_29 (
+	.A(un2_CountIsZero_23_Z),
+	.B(un2_CountIsZero_22_Z),
+	.C(un2_CountIsZero_21_Z),
+	.D(un2_CountIsZero_20_Z),
+	.Y(un2_CountIsZero_29_Z)
+);
+defparam un2_CountIsZero_29.INIT=16'h8000;
+// @11:280
+  CFG4 un2_CountIsZero_28 (
+	.A(un2_CountIsZero_19_Z),
+	.B(un2_CountIsZero_18_Z),
+	.C(un2_CountIsZero_17_Z),
+	.D(un2_CountIsZero_16_Z),
+	.Y(un2_CountIsZero_28_Z)
+);
+defparam un2_CountIsZero_28.INIT=16'h8000;
+// @11:375
+  CFG3 \PrdataNext_1_0_iv_RNO[2]  (
+	.A(PrdataNextEn_Z),
+	.B(Load_Z[2]),
+	.C(un2_LoadEn_Z),
+	.Y(Load_m[2])
+);
+defparam \PrdataNext_1_0_iv_RNO[2] .INIT=8'h80;
+// @11:242
+  CFG3 NextCountPulse_0_sqmuxa_8 (
+	.A(NextCountPulse75),
+	.B(NextCountPulse_0_sqmuxa_7_i_3_0),
+	.C(PreScale_Z[8]),
+	.Y(NextCountPulse_0_sqmuxa_8_Z)
+);
+defparam NextCountPulse_0_sqmuxa_8.INIT=8'h80;
+// @11:225
+  CFG4 \p_NextCountPulseComb.NextCountPulse59_m  (
+	.A(un1_NextCountPulse75),
+	.B(NextCountPulse_0_sqmuxa_7_i_3_0),
+	.C(PreScale_Z[9]),
+	.D(PreScale_Z[8]),
+	.Y(NextCountPulse59_m)
+);
+defparam \p_NextCountPulseComb.NextCountPulse59_m .INIT=16'h4000;
+// @11:238
+  CFG4 NextCountPulse_0_sqmuxa_6 (
+	.A(TimerPre_Z[3]),
+	.B(NextCountPulse_0_sqmuxa_6_0),
+	.C(NextCountPulse_0_sqmuxa_5_i_3),
+	.D(NextCountPulse_0_sqmuxa_3_i_4),
+	.Y(NextCountPulse_0_sqmuxa_6_Z)
+);
+defparam NextCountPulse_0_sqmuxa_6.INIT=16'h4000;
+// @11:375
+  CFG2 \PrdataNext_1_0_iv_RNO[1]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(Load_Z[1]),
+	.Y(Load_m[1])
+);
+defparam \PrdataNext_1_0_iv_RNO[1] .INIT=4'h8;
+// @11:240
+  CFG2 NextCountPulse_0_sqmuxa_7 (
+	.A(NextCountPulse_0_sqmuxa_7_i_3_0),
+	.B(TimerPre_Z[3]),
+	.Y(NextCountPulse_0_sqmuxa_7_Z)
+);
+defparam NextCountPulse_0_sqmuxa_7.INIT=4'h2;
+// @11:375
+  CFG4 \PrdataNext_1_iv_1[0]  (
+	.A(TimerPre_m_0[0]),
+	.B(PrdataNextEn_Z),
+	.C(Load_Z[0]),
+	.D(un2_LoadEn_Z),
+	.Y(PrdataNext_1_iv_1_Z[0])
+);
+defparam \PrdataNext_1_iv_1[0] .INIT=16'hC888;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv_0[1]  (
+	.A(TimerPre_Z[1]),
+	.B(CtrlReg_m_0[1]),
+	.C(un2_PrescaleEn_Z),
+	.D(PrdataNextEn_Z),
+	.Y(PrdataNext_1_0_iv_0_Z[1])
+);
+defparam \PrdataNext_1_0_iv_0[1] .INIT=16'hEC00;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv_0[2]  (
+	.A(TimerPre_Z[2]),
+	.B(CtrlReg_m_0[2]),
+	.C(un2_PrescaleEn_Z),
+	.D(PrdataNextEn_Z),
+	.Y(PrdataNext_1_0_iv_0_Z[2])
+);
+defparam \PrdataNext_1_0_iv_0[2] .INIT=16'hEC00;
+// @11:280
+  CFG2 un2_CountIsZero (
+	.A(un2_CountIsZero_28_Z),
+	.B(un2_CountIsZero_29_Z),
+	.Y(un2_CountIsZero_Z)
+);
+defparam un2_CountIsZero.INIT=4'h8;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[19]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[19]),
+	.D(Count_Z[19]),
+	.Y(PrdataNext_1[19])
+);
+defparam \PrdataNext_1_0_iv[19] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[26]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[26]),
+	.D(Count_Z[26]),
+	.Y(PrdataNext_1[26])
+);
+defparam \PrdataNext_1_0_iv[26] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[17]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[17]),
+	.D(Count_Z[17]),
+	.Y(PrdataNext_1[17])
+);
+defparam \PrdataNext_1_0_iv[17] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[15]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[15]),
+	.D(Count_Z[15]),
+	.Y(PrdataNext_1[15])
+);
+defparam \PrdataNext_1_0_iv[15] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[13]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[13]),
+	.D(Count_Z[13]),
+	.Y(PrdataNext_1[13])
+);
+defparam \PrdataNext_1_0_iv[13] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[11]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[11]),
+	.D(Count_Z[11]),
+	.Y(PrdataNext_1[11])
+);
+defparam \PrdataNext_1_0_iv[11] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[9]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[9]),
+	.D(Count_Z[9]),
+	.Y(PrdataNext_1[9])
+);
+defparam \PrdataNext_1_0_iv[9] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[7]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[7]),
+	.D(Count_Z[7]),
+	.Y(PrdataNext_1[7])
+);
+defparam \PrdataNext_1_0_iv[7] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[5]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[5]),
+	.D(Count_Z[5]),
+	.Y(PrdataNext_1[5])
+);
+defparam \PrdataNext_1_0_iv[5] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[31]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[31]),
+	.D(Count_Z[31]),
+	.Y(PrdataNext_1[31])
+);
+defparam \PrdataNext_1_0_iv[31] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[30]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[30]),
+	.D(Count_Z[30]),
+	.Y(PrdataNext_1[30])
+);
+defparam \PrdataNext_1_0_iv[30] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[29]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[29]),
+	.D(Count_Z[29]),
+	.Y(PrdataNext_1[29])
+);
+defparam \PrdataNext_1_0_iv[29] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[28]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[28]),
+	.D(Count_Z[28]),
+	.Y(PrdataNext_1[28])
+);
+defparam \PrdataNext_1_0_iv[28] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[27]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[27]),
+	.D(Count_Z[27]),
+	.Y(PrdataNext_1[27])
+);
+defparam \PrdataNext_1_0_iv[27] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[25]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[25]),
+	.D(Count_Z[25]),
+	.Y(PrdataNext_1[25])
+);
+defparam \PrdataNext_1_0_iv[25] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[24]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[24]),
+	.D(Count_Z[24]),
+	.Y(PrdataNext_1[24])
+);
+defparam \PrdataNext_1_0_iv[24] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[23]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[23]),
+	.D(Count_Z[23]),
+	.Y(PrdataNext_1[23])
+);
+defparam \PrdataNext_1_0_iv[23] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[22]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[22]),
+	.D(Count_Z[22]),
+	.Y(PrdataNext_1[22])
+);
+defparam \PrdataNext_1_0_iv[22] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[21]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[21]),
+	.D(Count_Z[21]),
+	.Y(PrdataNext_1[21])
+);
+defparam \PrdataNext_1_0_iv[21] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[20]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[20]),
+	.D(Count_Z[20]),
+	.Y(PrdataNext_1[20])
+);
+defparam \PrdataNext_1_0_iv[20] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[18]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[18]),
+	.D(Count_Z[18]),
+	.Y(PrdataNext_1[18])
+);
+defparam \PrdataNext_1_0_iv[18] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[16]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[16]),
+	.D(Count_Z[16]),
+	.Y(PrdataNext_1[16])
+);
+defparam \PrdataNext_1_0_iv[16] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[14]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[14]),
+	.D(Count_Z[14]),
+	.Y(PrdataNext_1[14])
+);
+defparam \PrdataNext_1_0_iv[14] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[12]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[12]),
+	.D(Count_Z[12]),
+	.Y(PrdataNext_1[12])
+);
+defparam \PrdataNext_1_0_iv[12] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[10]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[10]),
+	.D(Count_Z[10]),
+	.Y(PrdataNext_1[10])
+);
+defparam \PrdataNext_1_0_iv[10] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[8]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[8]),
+	.D(Count_Z[8]),
+	.Y(PrdataNext_1[8])
+);
+defparam \PrdataNext_1_0_iv[8] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[6]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[6]),
+	.D(Count_Z[6]),
+	.Y(PrdataNext_1[6])
+);
+defparam \PrdataNext_1_0_iv[6] .INIT=16'hECA0;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[4]  (
+	.A(DataOut_0_sqmuxa_Z),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Load_Z[4]),
+	.D(Count_Z[4]),
+	.Y(PrdataNext_1[4])
+);
+defparam \PrdataNext_1_0_iv[4] .INIT=16'hECA0;
+// @11:163
+  CFG2 OneShotClr_2 (
+	.A(un2_CountIsZero_Z),
+	.B(OneShotClr_1_Z),
+	.Y(OneShotClr_2_Z)
+);
+defparam OneShotClr_2.INIT=4'h8;
+// @11:225
+  CFG4 NextCountPulse_iv (
+	.A(NextCountPulse_iv_5_Z),
+	.B(NextCountPulse_0_sqmuxa_7_Z),
+	.C(NextCountPulse59_m),
+	.D(NextCountPulse_0_sqmuxa_8_Z),
+	.Y(NextCountPulse)
+);
+defparam NextCountPulse_iv.INIT=16'hFFFE;
+  CFG4 CountPulse_RNIBEE97 (
+	.A(CountPulse_Z),
+	.B(CtrlReg_Z[0]),
+	.C(CtrlReg_Z[2]),
+	.D(un2_CountIsZero_Z),
+	.Y(Countlde_0)
+);
+defparam CountPulse_RNIBEE97.INIT=16'h0888;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[1]  (
+	.A(DataOut_1_sqmuxa_Z),
+	.B(Load_m[1]),
+	.C(Count_Z[1]),
+	.D(PrdataNext_1_0_iv_0_Z[1]),
+	.Y(PrdataNext_1[1])
+);
+defparam \PrdataNext_1_0_iv[1] .INIT=16'hFFEC;
+// @11:375
+  CFG4 \PrdataNext_1_0_iv[2]  (
+	.A(Load_m[2]),
+	.B(Count_Z[2]),
+	.C(DataOut_1_sqmuxa_Z),
+	.D(PrdataNext_1_0_iv_0_Z[2]),
+	.Y(PrdataNext_1[2])
+);
+defparam \PrdataNext_1_0_iv[2] .INIT=16'hFFEA;
+// @11:375
+  CFG4 \PrdataNext_1_iv[0]  (
+	.A(PrdataNext_1_iv_1_Z[0]),
+	.B(DataOut_1_sqmuxa_Z),
+	.C(Count_Z[0]),
+	.D(PrdataNext_1_iv_2_Z[0]),
+	.Y(PrdataNext_1[0])
+);
+defparam \PrdataNext_1_iv[0] .INIT=16'hFFEA;
+// @11:299
+  CFG4 NxtRawTimInt (
+	.A(CountIsZeroReg_Z),
+	.B(IntClr_Z),
+	.C(un2_CountIsZero_Z),
+	.D(RawTimInt_Z),
+	.Y(NxtRawTimInt_Z)
+);
+defparam NxtRawTimInt.INIT=16'h3310;
+// @11:211
+  CFG4 \PreScale_lm_0[9]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s_Z[9]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[9])
+);
+defparam \PreScale_lm_0[9] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[8]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[8]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[8])
+);
+defparam \PreScale_lm_0[8] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[7]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[7]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[7])
+);
+defparam \PreScale_lm_0[7] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[6]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[6]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[6])
+);
+defparam \PreScale_lm_0[6] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[5]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[5]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[5])
+);
+defparam \PreScale_lm_0[5] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[4]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[4]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[4])
+);
+defparam \PreScale_lm_0[4] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[3]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[3]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[3])
+);
+defparam \PreScale_lm_0[3] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[2]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[2]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[2])
+);
+defparam \PreScale_lm_0[2] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[1]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_s[1]),
+	.C(OneShotClr_2_Z),
+	.D(un4_CtrlEn_Z),
+	.Y(PreScale_lm[1])
+);
+defparam \PreScale_lm_0[1] .INIT=16'h0444;
+// @11:211
+  CFG4 \PreScale_lm_0[0]  (
+	.A(LoadEnReg_Z),
+	.B(PreScale_Z[0]),
+	.C(un4_CtrlEn_Z),
+	.D(OneShotClr_2_Z),
+	.Y(PreScale_lm[0])
+);
+defparam \PreScale_lm_0[0] .INIT=16'h0111;
+  CFG4 OneShotClr_2_RNI26F0M (
+	.A(Countlde_0),
+	.B(LoadEnReg_Z),
+	.C(un4_CtrlEn_Z),
+	.D(OneShotClr_2_Z),
+	.Y(Counte)
+);
+defparam OneShotClr_2_RNI26F0M.INIT=16'hFEEE;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* CoreTimer_32s_1s_19s_0s */
+
+module CoreTimer_C0 (
+  CoreAPB3_C0_0_APBmslave0_PWDATA,
+  CoreAPB3_C0_0_APBmslave0_PRDATA,
+  CoreAPB3_C0_0_APBmslave0_PADDR,
+  dff,
+  PF_CCC_C0_0_OUT0_FABCLK_0,
+  CoreTimer_C0_0_TIMINT,
+  CoreAPB3_C0_0_APBmslave0_PSELx,
+  CoreAPB3_C0_0_APBmslave0_PWRITE,
+  CoreAPB3_C0_0_APBmslave0_PENABLE
+)
+;
+input [31:0] CoreAPB3_C0_0_APBmslave0_PWDATA ;
+output [31:0] CoreAPB3_C0_0_APBmslave0_PRDATA ;
+input [4:2] CoreAPB3_C0_0_APBmslave0_PADDR ;
+input dff ;
+input PF_CCC_C0_0_OUT0_FABCLK_0 ;
+output CoreTimer_C0_0_TIMINT ;
+input CoreAPB3_C0_0_APBmslave0_PSELx ;
+input CoreAPB3_C0_0_APBmslave0_PWRITE ;
+input CoreAPB3_C0_0_APBmslave0_PENABLE ;
+wire dff ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire CoreTimer_C0_0_TIMINT ;
+wire CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire CoreAPB3_C0_0_APBmslave0_PWRITE ;
+wire CoreAPB3_C0_0_APBmslave0_PENABLE ;
+wire GND ;
+wire VCC ;
+  CoreTimer_32s_1s_19s_0s CoreTimer_C0_0 (
+	.CoreAPB3_C0_0_APBmslave0_PADDR(CoreAPB3_C0_0_APBmslave0_PADDR[4:2]),
+	.CoreAPB3_C0_0_APBmslave0_PRDATA(CoreAPB3_C0_0_APBmslave0_PRDATA[31:0]),
+	.CoreAPB3_C0_0_APBmslave0_PWDATA(CoreAPB3_C0_0_APBmslave0_PWDATA[31:0]),
+	.CoreAPB3_C0_0_APBmslave0_PENABLE(CoreAPB3_C0_0_APBmslave0_PENABLE),
+	.CoreAPB3_C0_0_APBmslave0_PWRITE(CoreAPB3_C0_0_APBmslave0_PWRITE),
+	.CoreAPB3_C0_0_APBmslave0_PSELx(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.CoreTimer_C0_0_TIMINT(CoreTimer_C0_0_TIMINT),
+	.PF_CCC_C0_0_OUT0_FABCLK_0(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.dff(dff)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* CoreTimer_C0 */
+
+module Top (
+  EXT_RST_N,
+  GPIO_2_F2M_30,
+  GPIO_2_F2M_31,
+  MMUART_1_RXD,
+  MMUART_2_RXD_F2M,
+  MMUART_4_RXD,
+  REFCLK,
+  REFCLK_N,
+  GPIO_2_M2F_16,
+  GPIO_2_M2F_17,
+  GPIO_2_M2F_18,
+  GPIO_2_M2F_19,
+  MMUART_1_TXD,
+  MMUART_2_TXD_M2F,
+  MMUART_4_TXD
+)
+;
+input EXT_RST_N ;
+input GPIO_2_F2M_30 ;
+input GPIO_2_F2M_31 ;
+input MMUART_1_RXD ;
+input MMUART_2_RXD_F2M ;
+input MMUART_4_RXD ;
+input REFCLK ;
+input REFCLK_N ;
+output GPIO_2_M2F_16 ;
+output GPIO_2_M2F_17 ;
+output GPIO_2_M2F_18 ;
+output GPIO_2_M2F_19 ;
+output MMUART_1_TXD ;
+output MMUART_2_TXD_M2F ;
+output MMUART_4_TXD ;
+wire EXT_RST_N ;
+wire GPIO_2_F2M_30 ;
+wire GPIO_2_F2M_31 ;
+wire MMUART_1_RXD ;
+wire MMUART_2_RXD_F2M ;
+wire MMUART_4_RXD ;
+wire REFCLK ;
+wire REFCLK_N ;
+wire GPIO_2_M2F_16 ;
+wire GPIO_2_M2F_17 ;
+wire GPIO_2_M2F_18 ;
+wire GPIO_2_M2F_19 ;
+wire MMUART_1_TXD ;
+wire MMUART_2_TXD_M2F ;
+wire MMUART_4_TXD ;
+wire [4:2] CoreAPB3_C0_0_APBmslave0_PADDR;
+wire [27:24] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR;
+wire [31:0] CoreAPB3_C0_0_APBmslave0_PRDATA;
+wire [31:0] CoreAPB3_C0_0_APBmslave0_PWDATA;
+wire [31:0] PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA;
+wire CoreAPB3_C0_0_APBmslave0_PENABLE ;
+wire VCC ;
+wire PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx ;
+wire CoreAPB3_C0_0_APBmslave0_PWRITE ;
+wire PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS ;
+wire PF_CCC_C0_0_OUT0_FABCLK_0 ;
+wire CORERESET_PF_C0_0_PLL_POWERDOWN_B ;
+wire PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE ;
+wire PF_CCC_C0_0_PLL_LOCK_0 ;
+wire CoreTimer_C0_0_TIMINT ;
+wire PF_OSC_C0_0_RCOSC_160MHZ_GL ;
+wire GND ;
+wire CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff ;
+wire CoreAPB3_C0_0_APBmslave0_PSELx ;
+wire EXT_RST_N_c ;
+wire GPIO_2_F2M_30_c ;
+wire GPIO_2_F2M_31_c ;
+wire MMUART_2_RXD_F2M_c ;
+wire GPIO_2_M2F_16_c ;
+wire GPIO_2_M2F_17_c ;
+wire GPIO_2_M2F_18_c ;
+wire GPIO_2_M2F_19_c ;
+wire MMUART_2_TXD_M2F_c ;
+// @21:32
+  INBUF EXT_RST_N_ibuf (
+	.Y(EXT_RST_N_c),
+	.PAD(EXT_RST_N)
+);
+// @21:33
+  INBUF GPIO_2_F2M_30_ibuf (
+	.Y(GPIO_2_F2M_30_c),
+	.PAD(GPIO_2_F2M_30)
+);
+// @21:34
+  INBUF GPIO_2_F2M_31_ibuf (
+	.Y(GPIO_2_F2M_31_c),
+	.PAD(GPIO_2_F2M_31)
+);
+// @21:36
+  INBUF MMUART_2_RXD_F2M_ibuf (
+	.Y(MMUART_2_RXD_F2M_c),
+	.PAD(MMUART_2_RXD_F2M)
+);
+// @21:43
+  OUTBUF GPIO_2_M2F_16_obuf (
+	.PAD(GPIO_2_M2F_16),
+	.D(GPIO_2_M2F_16_c)
+);
+// @21:44
+  OUTBUF GPIO_2_M2F_17_obuf (
+	.PAD(GPIO_2_M2F_17),
+	.D(GPIO_2_M2F_17_c)
+);
+// @21:45
+  OUTBUF GPIO_2_M2F_18_obuf (
+	.PAD(GPIO_2_M2F_18),
+	.D(GPIO_2_M2F_18_c)
+);
+// @21:46
+  OUTBUF GPIO_2_M2F_19_obuf (
+	.PAD(GPIO_2_M2F_19),
+	.D(GPIO_2_M2F_19_c)
+);
+// @21:48
+  OUTBUF MMUART_2_TXD_M2F_obuf (
+	.PAD(MMUART_2_TXD_M2F),
+	.D(MMUART_2_TXD_M2F_c)
+);
+// @21:147
+  CoreAPB3_C0 CoreAPB3_C0_0 (
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[27:24]),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[31:0]),
+	.CoreAPB3_C0_0_APBmslave0_PRDATA(CoreAPB3_C0_0_APBmslave0_PRDATA[31:0]),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx),
+	.CoreAPB3_C0_0_APBmslave0_PSELx(CoreAPB3_C0_0_APBmslave0_PSELx)
+);
+// @21:169
+  CORERESET_PF_C0 CORERESET_PF_C0_0 (
+	.PF_CCC_C0_0_OUT0_FABCLK_0(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.dff(CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff),
+	.PF_CCC_C0_0_PLL_LOCK_0(PF_CCC_C0_0_PLL_LOCK_0),
+	.PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE(PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE),
+	.PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS(PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS),
+	.EXT_RST_N_c(EXT_RST_N_c)
+);
+// @21:201
+  PF_CCC_C0 PF_CCC_C0_0 (
+	.PF_CCC_C0_0_OUT0_FABCLK_0(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.CORERESET_PF_C0_0_PLL_POWERDOWN_B(CORERESET_PF_C0_0_PLL_POWERDOWN_B),
+	.PF_CCC_C0_0_PLL_LOCK_0(PF_CCC_C0_0_PLL_LOCK_0),
+	.PF_OSC_C0_0_RCOSC_160MHZ_GL(PF_OSC_C0_0_RCOSC_160MHZ_GL)
+);
+// @21:211
+  PF_OSC_C0 PF_OSC_C0_0 (
+	.PF_OSC_C0_0_RCOSC_160MHZ_GL(PF_OSC_C0_0_RCOSC_160MHZ_GL)
+);
+// @21:217
+  PFSOC_INIT_MONITOR_C0 PFSOC_INIT_MONITOR_C0_0 (
+	.PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS(PFSOC_INIT_MONITOR_C0_0_BANK_0_VDDI_STATUS),
+	.CORERESET_PF_C0_0_PLL_POWERDOWN_B(CORERESET_PF_C0_0_PLL_POWERDOWN_B),
+	.PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE(PFSOC_INIT_MONITOR_C0_0_DEVICE_INIT_DONE)
+);
+// @21:236
+  PFSOC_MSS_C0 PFSOC_MSS_C0_0 (
+	.CoreAPB3_C0_0_APBmslave0_PWDATA(CoreAPB3_C0_0_APBmslave0_PWDATA[31:0]),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PADDR[27:24]),
+	.CoreAPB3_C0_0_APBmslave0_PADDR(CoreAPB3_C0_0_APBmslave0_PADDR[4:2]),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PRDATA[31:0]),
+	.GPIO_2_M2F_19_c(GPIO_2_M2F_19_c),
+	.GPIO_2_M2F_18_c(GPIO_2_M2F_18_c),
+	.GPIO_2_M2F_17_c(GPIO_2_M2F_17_c),
+	.GPIO_2_M2F_16_c(GPIO_2_M2F_16_c),
+	.MMUART_2_TXD_M2F_c(MMUART_2_TXD_M2F_c),
+	.CoreAPB3_C0_0_APBmslave0_PENABLE(CoreAPB3_C0_0_APBmslave0_PENABLE),
+	.CoreAPB3_C0_0_APBmslave0_PWRITE(CoreAPB3_C0_0_APBmslave0_PWRITE),
+	.PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx(PFSOC_MSS_C0_0_FIC_3_APB_INITIATOR_PSELx),
+	.dff(CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff),
+	.CoreTimer_C0_0_TIMINT(CoreTimer_C0_0_TIMINT),
+	.GPIO_2_F2M_31_c(GPIO_2_F2M_31_c),
+	.GPIO_2_F2M_30_c(GPIO_2_F2M_30_c),
+	.MMUART_2_RXD_F2M_c(MMUART_2_RXD_F2M_c),
+	.PF_CCC_C0_0_OUT0_FABCLK_0(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.REFCLK(REFCLK),
+	.REFCLK_N(REFCLK_N),
+	.MMUART_1_TXD(MMUART_1_TXD),
+	.MMUART_1_RXD(MMUART_1_RXD),
+	.MMUART_4_TXD(MMUART_4_TXD),
+	.MMUART_4_RXD(MMUART_4_RXD)
+);
+  CoreTimer_C0 CoreTimer_C0_0 (
+	.CoreAPB3_C0_0_APBmslave0_PWDATA(CoreAPB3_C0_0_APBmslave0_PWDATA[31:0]),
+	.CoreAPB3_C0_0_APBmslave0_PRDATA(CoreAPB3_C0_0_APBmslave0_PRDATA[31:0]),
+	.CoreAPB3_C0_0_APBmslave0_PADDR(CoreAPB3_C0_0_APBmslave0_PADDR[4:2]),
+	.dff(CORERESET_PF_C0_0_CORERESET_PF_C0_0_dff),
+	.PF_CCC_C0_0_OUT0_FABCLK_0(PF_CCC_C0_0_OUT0_FABCLK_0),
+	.CoreTimer_C0_0_TIMINT(CoreTimer_C0_0_TIMINT),
+	.CoreAPB3_C0_0_APBmslave0_PSELx(CoreAPB3_C0_0_APBmslave0_PSELx),
+	.CoreAPB3_C0_0_APBmslave0_PWRITE(CoreAPB3_C0_0_APBmslave0_PWRITE),
+	.CoreAPB3_C0_0_APBmslave0_PENABLE(CoreAPB3_C0_0_APBmslave0_PENABLE)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* Top */
+

@@ -1,0 +1,144 @@
+Compile Report
+Microchip Technology Inc. - Microchip Libero Software Release v2024.2 (Version 2024.2.0.13)
+Date: Sun Oct 12 16:43:42 2025
+
+Device Selection
++------------------------+--------------+
+| Family                 | PolarFireSoC |
+| Device                 | MPFS095T     |
+| Package                | FCSG325      |
+| Speed Grade            | -1           |
+| Core Voltage           | 1.0V         |
+| Part Range             | EXT          |
+| Default I/O technology | LVCMOS 1.8V  |
++------------------------+--------------+
+
+Source Files
++---------+-------------------------------------------------------------+
+| Topcell | Counter16                                                   |
+| Format  | Verilog                                                     |
+| Source  | C:\Microchip_Prj\Counter16\Counter16\synthesis\Counter16.vm |
++---------+-------------------------------------------------------------+
+
+Options
++----------------------------------------------------+----+
+| Limit the number of high fanout nets to display to | 10 |
++----------------------------------------------------+----+
+
+Resource Usage
++---------------------------+------+-------+------------+
+| Type                      | Used | Total | Percentage |
++---------------------------+------+-------+------------+
+| 4LUT                      | 18   | 93516 | 0.02       |
+| DFF                       | 16   | 93516 | 0.02       |
+| I/O Register              | 0    | 240   | 0.00       |
+| User I/O                  | 19   | 80    | 23.75      |
+| -- Single-ended I/O       | 19   | 80    | 23.75      |
+| -- Differential I/O Pairs | 0    | 40    | 0.00       |
+| uSRAM                     | 0    | 876   | 0.00       |
+| LSRAM                     | 0    | 308   | 0.00       |
+| Math                      | 0    | 292   | 0.00       |
+| H-Chip Global             | 1    | 48    | 2.08       |
+| PLL                       | 0    | 8     | 0.00       |
+| DLL                       | 0    | 8     | 0.00       |
+| Transceiver Lanes         | 0    | 2     | 0.00       |
+| Transceiver PCIe          | 0    | 2     | 0.00       |
+| MSS                       | 0    | 1     | 0.00       |
++---------------------------+------+-------+------------+
+
+Detailed Logic Resource Usage
++-----------------------+------+-----+
+| Type                  | 4LUT | DFF |
++-----------------------+------+-----+
+| Fabric Logic          | 18   | 16  |
+| uSRAM Interface Logic | 0    | 0   |
+| LSRAM Interface Logic | 0    | 0   |
+| Math Interface Logic  | 0    | 0   |
+| Total Used            | 18   | 16  |
++-----------------------+------+-----+
+
+Detailed Carry Chains Resource Usage
++--------+------+
+| Length | Used |
+| 16     | 1    |
+| Total  | 1    |
++--------+------+
+
+I/O Function
++-------------------------------+--------------+-------------+-----------------+
+| Type                          | w/o register | w/ register | w/ DDR register |
++-------------------------------+--------------+-------------+-----------------+
+| Input I/O                     | 3            | 0           | 0               |
+| Output I/O                    | 16           | 0           | 0               |
+| Bidirectional I/O             | 0            | 0           | 0               |
+| Differential Input I/O Pairs  | 0            | 0           | 0               |
+| Differential Output I/O Pairs | 0            | 0           | 0               |
++-------------------------------+--------------+-------------+-----------------+
+
+Nets assigned to chip global resources
++--------+---------+---------------------+
+| Fanout | Type    | Name                |
++--------+---------+---------------------+
+| 16     | INT_NET | Net   : NN_1        |
+|        |         | Driver: I_1/U0_RGB1 |
+|        |         | Source: NETLIST     |
++--------+---------+---------------------+
+
+Nets assigned to row global resources
++--------+------+------+
+| Fanout | Type | Name |
++--------+------+------+
++--------+------+------+
+
+High fanout nets
++--------+---------+----------------------------+
+| Fanout | Type    | Name                       |
++--------+---------+----------------------------+
+| 17     | INT_NET | Net   : rst_c              |
+|        |         | Driver: rst_ibuf           |
+| 16     | INT_NET | Net   : en_ibuf_RNIM99D8_Z |
+|        |         | Driver: en_ibuf_RNIM99D8   |
+| 3      | INT_NET | Net   : Q_c[0]             |
+|        |         | Driver: Q_Z[0]             |
+| 2      | INT_NET | Net   : Q_c[15]            |
+|        |         | Driver: Q_Z[15]            |
+| 2      | INT_NET | Net   : Q_c[14]            |
+|        |         | Driver: Q_Z[14]            |
+| 2      | INT_NET | Net   : Q_c[13]            |
+|        |         | Driver: Q_Z[13]            |
+| 2      | INT_NET | Net   : Q_c[12]            |
+|        |         | Driver: Q_Z[12]            |
+| 2      | INT_NET | Net   : Q_c[11]            |
+|        |         | Driver: Q_Z[11]            |
+| 2      | INT_NET | Net   : Q_c[10]            |
+|        |         | Driver: Q_Z[10]            |
+| 2      | INT_NET | Net   : Q_c[9]             |
+|        |         | Driver: Q_Z[9]             |
++--------+---------+----------------------------+
+
+High fanout nets (through buffer trees)
++--------+---------+----------------------------+
+| Fanout | Type    | Name                       |
++--------+---------+----------------------------+
+| 17     | INT_NET | Net   : rst_c              |
+|        |         | Driver: rst_ibuf           |
+| 16     | INT_NET | Net   : en_ibuf_RNIM99D8_Z |
+|        |         | Driver: en_ibuf_RNIM99D8   |
+| 3      | INT_NET | Net   : Q_c[0]             |
+|        |         | Driver: Q_Z[0]             |
+| 2      | INT_NET | Net   : Q_c[15]            |
+|        |         | Driver: Q_Z[15]            |
+| 2      | INT_NET | Net   : Q_c[14]            |
+|        |         | Driver: Q_Z[14]            |
+| 2      | INT_NET | Net   : Q_c[13]            |
+|        |         | Driver: Q_Z[13]            |
+| 2      | INT_NET | Net   : Q_c[12]            |
+|        |         | Driver: Q_Z[12]            |
+| 2      | INT_NET | Net   : Q_c[11]            |
+|        |         | Driver: Q_Z[11]            |
+| 2      | INT_NET | Net   : Q_c[10]            |
+|        |         | Driver: Q_Z[10]            |
+| 2      | INT_NET | Net   : Q_c[9]             |
+|        |         | Driver: Q_Z[9]             |
++--------+---------+----------------------------+
+

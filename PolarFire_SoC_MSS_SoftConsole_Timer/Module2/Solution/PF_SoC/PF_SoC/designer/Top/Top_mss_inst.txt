@@ -1,0 +1,2 @@
+MSS Configured: TRUE
+MSS Instance: PFSOC_MSS_C0_0/I_MSS

@@ -1,0 +1,165 @@
+# Microchip I/O Physical Design Constraints file
+
+# User I/O Constraints file 
+
+# Version: 2024.2 2024.2.0.13
+
+# Family: PolarFireSoC , Die: MPFS025T , Package: FCSG325
+
+# Date generated: Sun Oct 12 03:12:42 2025 
+
+
+# 
+# User Locked I/O Bank Settings
+# 
+
+
+# 
+# Unlocked I/O Bank Settings
+# The I/O Bank Settings can be locked by directly editing this file
+# or by making changes in the I/O Attribute Editor
+# 
+
+
+# 
+# User Locked I/O settings
+# 
+
+set_io -port_name Din  \
+    -pin_name Y16      \
+    -fixed true        \
+    -DIRECTION INPUT
+
+
+set_io -port_name {Qout[0]}  \
+    -pin_name U20            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[1]}  \
+    -pin_name U21            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[2]}  \
+    -pin_name T18            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[3]}  \
+    -pin_name T17            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[4]}  \
+    -pin_name V18            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[5]}  \
+    -pin_name Y19            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[6]}  \
+    -pin_name B20            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[7]}  \
+    -pin_name AA18           \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[8]}  \
+    -pin_name B19            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[9]}  \
+    -pin_name B10            \
+    -fixed true              \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[10]}  \
+    -pin_name Y15             \
+    -fixed true               \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[11]}  \
+    -pin_name U15             \
+    -fixed true               \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[12]}  \
+    -pin_name A10             \
+    -fixed true               \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[13]}  \
+    -pin_name V17             \
+    -fixed true               \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[14]}  \
+    -pin_name E10             \
+    -fixed true               \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {Qout[15]}  \
+    -pin_name E21             \
+    -fixed true               \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name clk  \
+    -pin_name R18      \
+    -fixed true        \
+    -DIRECTION INPUT
+
+
+set_io -port_name enable  \
+    -pin_name U17         \
+    -fixed true           \
+    -DIRECTION INPUT
+
+
+set_io -port_name reset  \
+    -pin_name T19        \
+    -fixed true          \
+    -DIRECTION INPUT
+
+
+
+# 
+# Dedicated Peripheral I/O Settings
+# 
+
+
+# 
+# Unlocked I/O settings
+# The I/Os in this section are unplaced or placed but are not locked
+# the other listed attributes have been applied
+# 
+
+
+#
+#Ports using Dedicated Pins
+
+#
+

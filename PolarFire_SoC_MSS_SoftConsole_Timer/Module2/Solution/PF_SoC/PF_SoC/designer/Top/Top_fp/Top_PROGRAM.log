@@ -1,0 +1,43 @@
+Software Version: 2024.1.0.3
+Programmer 'E20089U0F0' : JTAG TCK / SPI SCK frequency = 1 MHz
+programmer 'E20089U0F0' : FlashPro5
+Opened 'C:\PF_SoC_Discovery_kit_lab_2024.1\PF_SoC\PF_SoC\designer\Top\Top_fp\Top.pro'
+The 'open_project' command succeeded.
+Info: Programming is already enabled for device 'MPFS095T'.
+The 'enable_device' command succeeded.
+PPD file 'C:/PF_SoC_Discovery_kit_lab_2024.1/PF_SoC/PF_SoC/designer/Top/Top.ppd' has been loaded successfully.
+DESIGN : Top;  CHECKSUM : D11A;  PDB_VERSION : 1.0
+The 'set_programming_file' command succeeded.
+The 'set_programming_action' command succeeded.
+programmer 'E20089U0F0' : Scan Chain...
+Programmer 'E20089U0F0' : JTAG TCK / SPI SCK frequency = 1 MHz
+programmer 'E20089U0F0' : Check Chain...
+programmer 'E20089U0F0' : Scan and Check Chain PASSED.
+programmer 'E20089U0F0' : device 'MPFS095T' : Executing action PROGRAM
+Programmer 'E20089U0F0' : JTAG TCK / SPI SCK frequency = 4 MHz
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT Algo_version[16] = 0002
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT IDCODE[32] = 0f8181cf
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT ISC_ENABLE_RESULT[32] = 00000000
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT CRCERR[1] = 0
+programmer 'E20089U0F0' : device 'MPFS095T' : Programming Mode: JTAG
+programmer 'E20089U0F0' : device 'MPFS095T' : Programming sNVM and eNVM...
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT BITS component bitstream digest[256] = 25295f0d1d592a90b333e26e85149708208e9f8e8bc18f6c77bd62f8ad7a6866
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT eNVM component bitstream digest[256] = 2ea7c18ac39aa0168d08c51e64ed9bbefd5b4e27f28342ee9ff40479529af63d
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT sNVM component bitstream digest[256] = fb8994bd7d2ab270956f3257e634f776578f7fa6a4139c6d87f5a04034ec4acc
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT EOB component bitstream digest[256] = 55b852781b9995a44c939b64e441ae2724b96f99c8f4fb9a141cfc9842c4b0e3
+programmer 'E20089U0F0' : device 'MPFS095T' : ===================================================================================
+programmer 'E20089U0F0' : device 'MPFS095T' : EXPORT DSN[128] = 2382c44366b927601661da4eae3db5fc
+programmer 'E20089U0F0' : device 'MPFS095T' : ===================================================================================
+programmer 'E20089U0F0' : device 'MPFS095T' : Finished: Tue Jun  4 17:05:59 2024 (Elapsed time 00:00:03)
+programmer 'E20089U0F0' : device 'MPFS095T' : Executing action PROGRAM PASSED.
+programmer 'E20089U0F0' : Chain programming PASSED.
+Chain Programming Finished: Tue Jun  4 17:05:59 2024 (Elapsed time 00:00:03)
+
+                        o - o - o - o - o - o
+
+The 'run_selected_actions' command succeeded.
+Project saved.
+The 'save_project' command succeeded.
+Project closed.
+The 'close_project' command succeeded.
+The Execute Script command succeeded.

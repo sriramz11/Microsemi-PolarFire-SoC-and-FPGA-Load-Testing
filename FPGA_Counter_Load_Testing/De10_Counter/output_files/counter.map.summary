@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Sun Oct 26 20:29:34 2025
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : counter
+Top-level Entity Name : counter_chain
+Family : MAX 10
+Total logic elements : 47,924
+    Total combinational functions : 47,924
+    Dedicated logic registers : 30,640
+Total registers : 30640
+Total pins : 19
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

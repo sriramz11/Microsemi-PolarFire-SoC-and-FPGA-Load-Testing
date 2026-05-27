@@ -1,0 +1,17 @@
+Selecting top level module counter_chain
+@N: CG364 :"C:\Microchip_Prj\Module3\counter_polarfire\hdl\counter_chain.v":4:7:4:19|Synthesizing module counter_chain in library work.
+@N: CG364 :"C:\Microchip_Prj\Module3\counter_polarfire\hdl\counter.v":4:7:4:20|Synthesizing module counter_simple in library work.
+Running optimization stage 1 on counter_simple .......
+Finished optimization stage 1 on counter_simple (CPU Time 0h:00m:00s, Memory Used current: 106MB peak: 107MB)
+Running optimization stage 1 on counter_chain .......
+Finished optimization stage 1 on counter_chain (CPU Time 0h:00m:00s, Memory Used current: 125MB peak: 126MB)
+Running optimization stage 2 on counter_simple .......
+Finished optimization stage 2 on counter_simple (CPU Time 0h:00m:00s, Memory Used current: 121MB peak: 126MB)
+Running optimization stage 2 on counter_chain .......
+Finished optimization stage 2 on counter_chain (CPU Time 0h:00m:00s, Memory Used current: 121MB peak: 126MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\Microchip_Prj\Module3\counter_polarfire\synthesis\synwork\layer0.duruntime
+
+
